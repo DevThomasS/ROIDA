@@ -251,15 +251,15 @@ msgid "Polotsk"
 msgstr ""
 
 msgctxt "content.factions.plt.Description"
-msgid "Vseslav has ruled Polotsk for more than half a century, surviving defeat, imprisonment and a brief spell on the throne of Kyiv. His principality profits from river routes leading toward the Baltic and keeps its independence from the southern princes. His many sons belong to the same dynasty, but each has a claim on the inheritance."
+msgid "Vseslav has ruled Polotsk for more than half a century, surviving defeat, imprisonment and a brief spell on the throne of Kiev. His principality profits from river routes leading toward the Baltic and keeps its independence from the southern princes. His many sons belong to the same dynasty, but each has a claim on the inheritance."
 msgstr ""
 
-msgctxt "content.factions.kiv.Name"
+msgctxt "content.factions.rus.Name"
 msgid "Grand Principality of Kiev"
 msgstr ""
 
-msgctxt "content.factions.kiv.Description"
-msgid "The princes of Rus share a dynasty and a Christian faith, but each guards his own towns and inheritance. At Liubech in 1097 they agreed to respect their ancestral lands and act together against the Cumans. The agreement has not ended their feuds, and Kyiv's senior prince cannot simply command the obedience of his relatives."
+msgctxt "content.factions.rus.Description"
+msgid "The princes of Rus share a dynasty and a Christian faith, but each guards his own towns and inheritance. At Liubech in 1097 they agreed to respect their ancestral lands and act together against the Cumans. The agreement has not ended their feuds, and Kiev's senior prince cannot simply command the obedience of his relatives."
 msgstr ""
 
 msgctxt "content.factions.nov.Name"

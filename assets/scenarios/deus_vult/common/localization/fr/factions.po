@@ -251,15 +251,15 @@ msgid "Polotsk"
 msgstr "Polotsk"
 
 msgctxt "content.factions.plt.Description"
-msgid "Vseslav has ruled Polotsk for more than half a century, surviving defeat, imprisonment and a brief spell on the throne of Kyiv. His principality profits from river routes leading toward the Baltic and keeps its independence from the southern princes. His many sons belong to the same dynasty, but each has a claim on the inheritance."
+msgid "Vseslav has ruled Polotsk for more than half a century, surviving defeat, imprisonment and a brief spell on the throne of Kiev. His principality profits from river routes leading toward the Baltic and keeps its independence from the southern princes. His many sons belong to the same dynasty, but each has a claim on the inheritance."
 msgstr "Vseslav règne sur Polotsk depuis plus d'un demi-siècle. Il a survécu à la défaite et à l'emprisonnement, et a brièvement occupé le trône de Kiev. Sa principauté profite des voies fluviales menant à la Baltique et conserve son indépendance face aux princes du sud. Ses nombreux fils appartiennent à la même dynastie, mais chacun a des droits sur l'héritage."
 
-msgctxt "content.factions.kiv.Name"
+msgctxt "content.factions.rus.Name"
 msgid "Grand Principality of Kiev"
 msgstr "Grande Principauté de Kiev"
 
-msgctxt "content.factions.kiv.Description"
-msgid "The princes of Rus share a dynasty and a Christian faith, but each guards his own towns and inheritance. At Liubech in 1097 they agreed to respect their ancestral lands and act together against the Cumans. The agreement has not ended their feuds, and Kyiv's senior prince cannot simply command the obedience of his relatives."
+msgctxt "content.factions.rus.Description"
+msgid "The princes of Rus share a dynasty and a Christian faith, but each guards his own towns and inheritance. At Liubech in 1097 they agreed to respect their ancestral lands and act together against the Cumans. The agreement has not ended their feuds, and Kiev's senior prince cannot simply command the obedience of his relatives."
 msgstr "Les princes de la Rus' partagent une dynastie et la foi chrétienne, mais chacun défend ses propres villes et son patrimoine. À Lioubetch, en 1097, ils se sont engagés à respecter leurs domaines ancestraux et à agir ensemble contre les Coumans. L'accord n'a pas mis fin à leurs querelles, et le prince de Kiev, malgré sa prééminence, ne peut simplement exiger l'obéissance de ses parents."
 
 msgctxt "content.factions.nov.Name"

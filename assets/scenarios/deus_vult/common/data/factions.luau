@@ -804,14 +804,14 @@ data:extend({
     },
     {
         type = "faction",
-        id = "kiv",
+        id = "rus",
         color = "#182B5A",
         rebellion_color = "#00F5D4",
         icon_path = "common/heraldry/rus/rus.ktx2",
-        menu_flag_path = "common/heraldry/rus/rus.png", -- KIV is just a rename of Rus; we can extend use of grand campaign pngs
+        menu_flag_path = "common/heraldry/rus/rus.png",
         rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2",
         uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2",
-        uprising_menu_flag_path = "common/heraldry/rus/rus_uprising.png", -- KIV is just a rename of Rus; we can extend use of grand campaign pngs
+        uprising_menu_flag_path = "common/heraldry/rus/rus_uprising.png",
         start_territories = { "dnieper", "trubizh", "severia", "upper_dnieper" },
         capital = "dnieper",
         starting_money = 5000,

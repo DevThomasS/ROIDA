@@ -954,7 +954,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_rus",
         template = "spearmen",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             {
                 left_attachment = "kiteshield_slavic_common",
@@ -1248,7 +1248,7 @@ data:extend({
         type = "land_unit",
         id = "halberdiers_rus",
         template = "halberdiers",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
     },
     {
         type = "land_unit",
@@ -1701,7 +1701,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_dm_rus",
         template = "men_at_arms_dm",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic",
@@ -2155,7 +2155,7 @@ data:extend({
         type = "land_unit",
         id = "two_handed_swordsmen_rus",
         template = "two_handed_swordsmen",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
     },
     {
         type = "land_unit",
@@ -2636,7 +2636,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_rus",
         template = "longbowmen",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
             {
@@ -3181,7 +3181,7 @@ data:extend({
         type = "land_unit",
         id = "crossbowmen_rus",
         template = "crossbowmen",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
             {
@@ -3796,7 +3796,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_rus",
         template = "men_at_arms",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic_fine",
@@ -4698,7 +4698,7 @@ data:extend({
         type = "land_unit",
         id = "bodyguards_rus",
         template = "bodyguards",
-        factions = { "kiv", "nov", "trv", "ryz" },
+        factions = { "rus", "nov", "trv", "ryz" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic_fine",

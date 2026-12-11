@@ -1619,7 +1619,7 @@ msgid "Dnieper"
 msgstr "Dniepr"
 
 msgctxt "content.places.dnieper.City"
-msgid "Kyiv"
+msgid "Kiev"
 msgstr "Kiev"
 
 msgctxt "content.places.trubizh.Name"
