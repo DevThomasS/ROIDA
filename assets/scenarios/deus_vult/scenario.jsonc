@@ -1,0 +1,7 @@
+{
+	// Name and description are the text keys content.scenarios.<id>.Name and .Description in the
+	// core localization (assets/core/main_menu/localization), so the menu lists every scenario.
+	"id": "deus_vult",
+	"version": 1,
+    "extends": "assets/scenarios/grand_campaign/scenario.jsonc"
+}

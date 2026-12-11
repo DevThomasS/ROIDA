@@ -1,0 +1,311 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.factions.sco.Name"
+msgid "Scotland"
+msgstr "Шотландия"
+
+msgctxt "content.factions.sco.Description"
+msgid "Edgar owes his throne to the English army that drove out his uncle Donald in 1097. His family has survived years of exile and civil war, but William Rufus expects a friendly king on his northern border. In the west, Magnus of Norway has asserted his claim to the islands, limiting Edgar's authority beyond the mainland."
+msgstr "Эдгар обязан престолом английскому войску, изгнавшему его дядю Дональда в 1097 году. Его семья пережила годы изгнания и междоусобиц, но Вильгельм Рыжий рассчитывает видеть у своей северной границы дружественного короля. На западе Магнус Норвежский утвердил свои притязания на острова, ограничив власть Эдгара за пределами материковой части страны."
+
+msgctxt "content.factions.ail.Name"
+msgid "Ailech"
+msgstr "Айлех"
+
+msgctxt "content.factions.ail.Description"
+msgid "Domnall Ua Lochlainn has made Ailech the strongest obstacle to Munster's claim over all Ireland. His authority rests on hostages, alliances and repeated campaigns against neighbouring kings; in 1099 he cut down the inauguration tree of the Ulaid. The abbot of Armagh has twice brokered peace with Munster, giving the northern king time to hold his coalition together."
+msgstr "Домналл Уа Лохлайн превратил Айлех в главное препятствие для притязаний Мунстера на власть над всей Ирландией. Его власть держится на заложниках, союзах и постоянных походах против соседних королей; в 1099 году он срубил дерево, под которым совершалось возведение на престол королей Улада. Аббат Армы уже дважды добивался мира с Мунстером, давая северному королю время удержать союзников вместе."
+
+msgctxt "content.factions.mun.Name"
+msgid "Munster"
+msgstr "Мунстер"
+
+msgctxt "content.factions.mun.Description"
+msgid "Muirchertach Ua Briain controls much of southern Ireland and has recovered Dublin from the king of Man. As Brian Boru's great-grandson, he claims an authority that Domnall Ua Lochlainn in the north refuses to concede. Dublin also draws him into the politics of the Irish Sea, where Welsh exiles seek his protection and island kings compete for influence."
+msgstr "Муйрхертах Уа Бриайн владеет значительной частью южной Ирландии и отнял Дублин у короля Мэна. Как правнук Бриана Бору, он претендует на верховенство, которое северный правитель Домналл Уа Лохлайн признавать отказывается. Дублин также втягивает его в политику Ирландского моря, где валлийские изгнанники ищут его защиты, а островные короли соперничают за влияние."
+
+msgctxt "content.factions.gwy.Name"
+msgid "Gwynedd"
+msgstr "Гвинед"
+
+msgctxt "content.factions.gwy.Description"
+msgid "Gruffudd ap Cynan has only recently returned from another exile in Ireland. Norman attacks drove him from Anglesey in 1098, and his return the following year depended on an agreement with his enemies. His family ties across the Irish Sea have supplied refuge and soldiers, but recovering the rest of Gwynedd remains unfinished business."
+msgstr "Грифид ап Кинан лишь недавно вернулся из очередного изгнания в Ирландии. В 1098 году норманнские нападения заставили его покинуть Англси, а возвращение в следующем году стало возможным благодаря соглашению с врагами. Родственные связи по ту сторону Ирландского моря давали ему приют и воинов, но остальную часть Гвинеда ему ещё предстоит вернуть."
+
+msgctxt "content.factions.eng.Name"
+msgid "England"
+msgstr "Англия"
+
+msgctxt "content.factions.eng.Description"
+msgid "William Rufus rules England and holds Normandy while his elder brother Robert is away on crusade. Royal money pays for campaigns on both sides of the Channel, but the king's habit of collecting the revenues of vacant bishoprics has brought bitter disputes with the Church. Archbishop Anselm has left England, and the quarrel remains unsettled."
+msgstr "Вильгельм Рыжий правит Англией и удерживает Нормандию, пока его старший брат Роберт участвует в крестовом походе. Королевская казна оплачивает войны по обе стороны Ла-Манша, но привычка короля присваивать доходы епископств, оставшихся без епископа, привела к ожесточённым спорам с церковью. Архиепископ Ансельм покинул Англию, и конфликт так и не разрешён."
+
+msgctxt "content.factions.fra.Name"
+msgid "France"
+msgstr "Франция"
+
+msgctxt "content.factions.fra.Description"
+msgid "Philippe I is king of the Franks, but the great dukes and counts command much of the kingdom's land and wealth. His son Louis is already fighting to defend the royal domain against William Rufus and troublesome local lords. Philippe's union with Bertrade de Montfort has meanwhile provoked excommunication, leaving even the royal household at odds with the Church."
+msgstr "Филипп I носит титул короля франков, но большая часть земель и богатств королевства находится в руках могущественных герцогов и графов. Его сын Людовик уже защищает королевский домен от Вильгельма Рыжего и непокорных местных сеньоров. Между тем союз Филиппа с Бертрадой де Монфор привёл к его отлучению, втянув в конфликт с церковью и саму королевскую семью."
+
+msgctxt "content.factions.lca.Name"
+msgid "León-Castile"
+msgstr "Леон и Кастилия"
+
+msgctxt "content.factions.lca.Description"
+msgid "Alfonso VI's capture of Toledo in 1085 brought an old royal capital under his rule and pushed his frontier to the Tagus. The Almoravids then defeated him at Sagrajas, ending his easy domination of the Muslim courts through tribute. León and Castile still possess Toledo, but holding the new frontier now demands more than the threats that once filled the royal treasury."
+msgstr "Взяв Толедо в 1085 году, Альфонсо VI подчинил старую королевскую столицу и выдвинул границу к Тахо. Затем Альморавиды разбили его при Саграхасе, положив конец господству над мусульманскими дворами, с которых прежде было легко собирать дань. Леон и Кастилия по-прежнему владеют Толедо, но удержание новой границы теперь требует большего, чем угрозы, некогда наполнявшие королевскую казну."
+
+msgctxt "content.factions.bar.Name"
+msgid "Barcelona"
+msgstr "Барселона"
+
+msgctxt "content.factions.bar.Description"
+msgid "Ramon Berenguer III has ruled alone since his uncle's departure in 1097, after a judicial duel over the murder of the young count's father. His unsuccessful attacks towards Tortosa show the limits of Barcelona's reach. Marriage to the Cid's daughter María has tied him to Valencia, while the count's ambitions still depend on bargains with powerful local families."
+msgstr "Рамон Беренгер III правит единолично с 1097 года, когда его дядя покинул страну после судебного поединка по обвинению в убийстве отца молодого графа. Неудачные походы на Тортосу показали пределы могущества Барселоны. Брак с Марией, дочерью Сида, связал его с Валенсией, но осуществление графских замыслов по-прежнему зависит от соглашений с влиятельными местными родами."
+
+msgctxt "content.factions.port.Name"
+msgid "Portugal"
+msgstr "Португалия"
+
+msgctxt "content.factions.port.Description"
+msgid "Henrique I has ruled since 1095, consolidating his power after a period of instability. His reign has been marked by military campaigns and diplomatic efforts to secure the kingdom's borders. The integration of various regions under his rule has strengthened the central authority, though being recognized as an independent kingdom by the papacy has yet to come."
+msgstr "Генрике I правит с 1095 года, укрепляя свою власть после периода нестабильности. Его правление было отмечено военными кампаниями и дипломатическими усилиями по обеспечению границ королевства. Интеграция различных регионов под его властью укрепила центральную авторитет, хотя признание королевства как независимого государства папой ещё не состоялось."
+
+msgctxt "content.factions.nor.Name"
+msgid "Norway"
+msgstr "Норвегия"
+
+msgctxt "content.factions.nor.Description"
+msgid "Magnus Barefoot has returned from a fleet expedition through Orkney, the Hebrides and Man. His men also fought the Normans at Anglesey, carrying Norwegian royal ambitions deep into the Irish Sea. The island rulers have not become obedient servants, and Magnus's claims to lands west of Lake Vänern give him another quarrel with the king of Sweden."
+msgstr "Магнус Голоногий вернулся из морского похода к Оркнейским и Гебридским островам и Мэну. Его воины сражались с норманнами и на Англси, распространяя притязания норвежского короля далеко в Ирландское море. Островные правители не стали покорными слугами, а притязания Магнуса на земли к западу от озера Венерн дают ему ещё один повод для вражды со шведским королём."
+
+msgctxt "content.factions.den.Name"
+msgid "Denmark"
+msgstr "Дания"
+
+msgctxt "content.factions.den.Description"
+msgid "Erik Ejegod returned from exile to take the Danish throne in 1095, as the years of famine were ending. He has brought monks from England to support the cult of his murdered brother Knud and pressed Rome to recognise him as a saint. Campaigns against the Wends accompany this effort to strengthen a dynasty whose last generation fought bitterly over the crown."
+msgstr "Эрик Добрый вернулся из изгнания и занял датский престол в 1095 году, когда голодные годы подходили к концу. Он привёз монахов из Англии, чтобы поддержать почитание своего убитого брата Кнуда, и добивался от Рима признания его святым. Походы против вендов дополняют эти усилия по укреплению династии, ещё в прошлом поколении ожесточённо боровшейся за корону."
+
+msgctxt "content.factions.swe.Name"
+msgid "Sweden"
+msgstr "Швеция"
+
+msgctxt "content.factions.swe.Description"
+msgid "Inge the Elder's support for Christianity has brought his court into direct correspondence with Rome. Yet royal authority is uneven, and memories of rival kings and resistance to the new faith are recent. To the west, Magnus of Norway claims lands around Lake Vänern, placing the border districts at the centre of a dispute between the two kings."
+msgstr "Поддерживая христианство, Инге Старший наладил прямую переписку своего двора с Римом. Однако королевская власть далеко не везде прочна, а память о соперничающих королях и сопротивлении новой вере ещё свежа. На западе Магнус Норвежский претендует на земли вокруг озера Венерн, и приграничные области становятся предметом спора двух королей."
+
+msgctxt "content.factions.hre.Name"
+msgid "Holy Roman Empire"
+msgstr "Священная Римская империя"
+
+msgctxt "content.factions.hre.Description"
+msgid "Henry IV has survived rebellion, excommunication and years of war over who may appoint the Church's bishops. Back from Italy, he has secured the succession for his younger son Henry after the elder, Conrad, joined his enemies. Across Germany and Italy, imperial authority still depends on bargaining with princes, bishops and cities."
+msgstr "Генрих IV пережил мятежи, отлучения от церкви и годы войны за право назначать епископов. Вернувшись из Италии, он закрепил наследование престола за младшим сыном Генрихом после того, как старший, Конрад, перешёл на сторону его врагов. В Германии и Италии императорская власть по-прежнему зависит от договорённостей с князьями, епископами и городами."
+
+msgctxt "content.factions.ven.Name"
+msgid "Venice"
+msgstr "Венеция"
+
+msgctxt "content.factions.ven.Description"
+msgid "Venice's merchants enjoy privileges in Byzantine ports earned by supplying ships against the Normans. From their lagoon, they carry goods between Constantinople, the Adriatic and the markets of northern Italy. The crusade has opened another scramble for harbours and trading rights, with Pisa and Genoa eager to claim their share."
+msgstr "Венецианские купцы пользуются привилегиями в византийских портах, полученными за помощь кораблями в борьбе с норманнами. Из своей лагуны они перевозят товары между Константинополем, Адриатикой и рынками северной Италии. Крестовый поход разжёг новую борьбу за гавани и торговые права, в которой Пиза и Генуя тоже стремятся получить свою долю."
+
+msgctxt "content.factions.pis.Name"
+msgid "Pisa"
+msgstr "Пиза"
+
+msgctxt "content.factions.pis.Description"
+msgid "Pisa's ships have raided Palermo and Mahdia, and the wealth won at Palermo helped fund its new cathedral. Merchants and churchmen extend the city's influence across the western Mediterranean. Genoa is both a rival and an occasional ally, while Sardinia's local rulers make their own bargains with the Pisans and their competitors."
+msgstr "Пизанские корабли совершили набеги на Палермо и Махдию, а добыча из Палермо помогла оплатить строительство нового собора. Купцы и духовенство расширяют влияние города в западном Средиземноморье. Генуя выступает то соперником, то союзником, а местные правители Сардинии заключают собственные соглашения с пизанцами и их конкурентами."
+
+msgctxt "content.factions.pap.Name"
+msgid "Papal States"
+msgstr "Папская область"
+
+msgctxt "content.factions.pap.Description"
+msgid "Paschal II became pope in 1099, inheriting Urban II's quarrel with Emperor Henry IV over the appointment of bishops. The emperor's rival pope, Clement III, still has supporters, despite the prestige the crusade's success has brought to Urban's cause. In Rome, noble families and their fortified strongholds make even the pope's own city difficult to govern."
+msgstr "Пасхалий II стал папой в 1099 году, унаследовав спор Урбана II с императором Генрихом IV о назначении епископов. Поддерживаемый императором антипапа Климент III ещё сохраняет сторонников, несмотря на престиж, который успех крестового похода принёс делу Урбана. В Риме знатные роды и их укреплённые владения затрудняют управление даже собственным городом понтифика."
+
+msgctxt "content.factions.apu.Name"
+msgid "Apulia-Calabria"
+msgstr "Апулия и Калабрия"
+
+msgctxt "content.factions.apu.Description"
+msgid "Norman southern Italy is divided among relatives whose titles conceal very unequal power. Duke Roger Borsa holds Apulia, while his uncle Roger I governs Sicily and much of Calabria, often supplying the help his nephew needs. Their conquests have brought Latin, Greek and Muslim communities under Norman lords, with older laws and local officials still shaping daily life."
+msgstr "Норманнский юг Италии разделён между родственниками, чьи титулы скрывают огромную разницу в могуществе. Герцог Рожер Борса владеет Апулией, тогда как его дядя Рожер I правит Сицилией и значительной частью Калабрии, нередко оказывая племяннику необходимую помощь. Их завоевания подчинили латинские, греческие и мусульманские общины норманнским сеньорам, но прежние законы и местные чиновники по-прежнему во многом определяют повседневную жизнь."
+
+msgctxt "content.factions.hun.Name"
+msgid "Hungary"
+msgstr "Венгрия"
+
+msgctxt "content.factions.hun.Description"
+msgid "Coloman was educated for the Church before becoming king, and his learning has become part of his reputation. Hungary has recently seen crusading armies cross its lands and defeated a rival king in Croatia. The Croatian settlement is still unfinished, while Coloman's brother Álmos holds a powerful duchy and his own claim to the succession."
+msgstr "Прежде чем стать королём, Кальман получил образование для церковной службы. Теперь он известен своей учёностью. Недавно через венгерские земли прошли армии крестоносцев, а в Хорватии был разбит соперничающий король. Хорватский вопрос ещё не решён окончательно, тогда как брат Кальмана Альмош сохраняет сильное герцогство и собственные притязания на наследование престола."
+
+msgctxt "content.factions.byz.Name"
+msgid "Byzantine Empire"
+msgstr "Византийская империя"
+
+msgctxt "content.factions.byz.Description"
+msgid "Alexios Komnenos has recovered Nicaea and much of western Anatolia in the wake of the First Crusade. Constantinople still commands the empire's wealth and government, but the recovery has brought difficult neighbours: crusader leaders who promised to return imperial lands now hold principalities of their own. Antioch is the most bitter point of dispute."
+msgstr "После Первого крестового похода Алексей Комнин вернул Никею и значительную часть западной Анатолии. Константинополь по-прежнему остаётся средоточием богатства и власти империи, но отвоёванные земли соседствуют с владениями ненадёжных союзников: вожди крестоносцев, обещавшие вернуть императорские земли, теперь правят собственными княжествами. Самый острый спор идёт об Антиохии."
+
+msgctxt "content.factions.rum.Name"
+msgid "Sultanate of Rûm"
+msgstr "Румский султанат"
+
+msgctxt "content.factions.rum.Description"
+msgid "Kilij Arslan has lost Nicaea and been driven inland by the armies of the First Crusade. From Konya, his sultanate survives among the towns and pastures of central Anatolia. Byzantine advances threaten it from the west, while the Danishmend rulers to the east are sometimes allies against the crusaders and sometimes competitors for the same cities."
+msgstr "Кылыч-Арслан потерял Никею и под натиском армий Первого крестового похода отступил в глубь страны. Его султанат с центром в Конье уцелел среди городов и пастбищ центральной Анатолии. С запада ему угрожает наступление Византии, а правители из династии Данишмендидов на востоке то выступают союзниками против крестоносцев, то соперничают с ним за одни и те же города."
+
+msgctxt "content.factions.alm.Name"
+msgid "Almoravids"
+msgstr "Альморавиды"
+
+msgctxt "content.factions.alm.Description"
+msgid "Yusuf ibn Tashfin's movement began among the Sanhaja peoples of the Sahara and now rules from Marrakesh across the straits into al-Andalus. Invited to help the Muslim princes against Alfonso VI, the Almoravids have since deposed many of those same princes. Valencia remains outside their control, held by the household of the recently deceased Cid."
+msgstr "Движение Юсуфа ибн Ташфина зародилось среди народов санхаджа в Сахаре. Теперь его власть простирается от Марракеша до аль-Андалуса по другую сторону пролива. Призванные помочь мусульманским князьям против Альфонсо VI, Альморавиды впоследствии свергли многих из тех же князей. Валенсия остаётся вне их власти, в руках семьи и приближённых недавно умершего Сида."
+
+msgctxt "content.factions.ham.Name"
+msgid "Hammadites"
+msgstr "Хаммадиды"
+
+msgctxt "content.factions.ham.Description"
+msgid "The Hammadid court now looks to Béjaïa, a coastal capital with room for new palaces and access to Mediterranean shipping. Pressure from the Banu Hilal has made the old inland capital harder to defend. Al-Mansur rules a dynasty descended from the Zirids, but shared ancestry offers little protection against rival courts, rebellious kinsmen or the advancing Almoravids."
+msgstr "Хаммадидский двор теперь обосновался в Беджае, приморской столице, где есть место для новых дворцов и выход к морским путям Средиземноморья. Давление Бану Хилаль затруднило защиту прежней столицы в глубине страны. Аль-Мансур возглавляет династию, происходящую от Зиридов, но общее происхождение мало защищает от соперничающих дворов, мятежных родственников или наступающих Альморавидов."
+
+msgctxt "content.factions.zir.Name"
+msgid "Zirids"
+msgstr "Зириды"
+
+msgctxt "content.factions.zir.Description"
+msgid "Tamim's dynasty once governed much of the central Maghreb, but the loss of Kairouan has shifted its centre to the coast. Mahdia's walls and harbour now shelter a court whose reach inland is contested by Arab tribal powers. The Pisan and Genoese attack of 1087 showed that the sea could bring enemies as readily as merchants."
+msgstr "Династия Тамима некогда правила значительной частью центрального Магриба, но потеря Кайруана переместила её центр к побережью. Стены и гавань Махдии теперь укрывают двор, чью власть во внутренних областях оспаривают арабские племена. Нападение пизанцев и генуэзцев в 1087 году показало, что море может принести врагов не менее легко, чем купцов."
+
+msgctxt "content.factions.bsu.Name"
+msgid "Banū Sulaym"
+msgstr "Бану Сулайм"
+
+msgctxt "content.factions.bsu.Description"
+msgid "Sulaymi clans have moved west from Egypt into Cyrenaica during the great Arab migrations of the eleventh century. Their chiefs lead separate tribal groups, whose herds and households move between pastures. The Banū Sulaym name covers these related communities; the towns and oases of Libya do not answer to a single Sulaymi ruler."
+msgstr "Во время великих арабских переселений XI века роды Бану Сулайм продвинулись из Египта на запад, в Киренаику. Их вожди возглавляют отдельные племенные группы, чьи стада и семьи кочуют между пастбищами. Название Бану Сулайм объединяет эти родственные общины; города и оазисы Ливии не подчиняются единому правителю из Бану Сулайм."
+
+msgctxt "content.factions.fat.Name"
+msgid "Fatimids"
+msgstr "Фатимиды"
+
+msgctxt "content.factions.fat.Description"
+msgid "Cairo remains the seat of the Fatimid caliphate, but the vizier al-Afdal commands its armies and directs its government. The loss of Jerusalem and defeat at Ascalon in 1099 have broken its hold on the holy city. Egypt's wealth and the surviving coastal garrisons give al-Afdal the means to renew the struggle with the Franks."
+msgstr "Каир остаётся столицей Фатимидского халифата, но армиями командует и государством управляет визирь аль-Афдаль. Потеря Иерусалима и поражение при Аскалоне в 1099 году положили конец власти Фатимидов над святым городом. Богатство Египта и сохранившиеся прибрежные гарнизоны дают аль-Афдалю средства для возобновления борьбы с франками."
+
+msgctxt "content.factions.ant.Name"
+msgid "Antioch"
+msgstr "Антиохия"
+
+msgctxt "content.factions.ant.Description"
+msgid "Bohemond has kept Antioch for himself after the siege of 1098, despite his oath to return former imperial lands to Alexios. His Norman followers now govern a city with Greek, Armenian and Syriac Christian communities. Muslim rulers contest its hinterland, while the emperor still demands the return of a city lost to the Turks only a generation ago."
+msgstr "После осады 1098 года Боэмунд оставил Антиохию за собой, вопреки клятве вернуть Алексею прежние имперские земли. Его норманнские сторонники теперь правят городом с греческими, армянскими и сирийскими христианскими общинами. Мусульманские правители оспаривают окрестные земли, а император по-прежнему требует вернуть город, захваченный турками всего поколение назад."
+
+msgctxt "content.factions.jer.Name"
+msgid "Jerusalem"
+msgstr "Иерусалим"
+
+msgctxt "content.factions.jer.Description"
+msgid "Only months have passed since the crusaders took Jerusalem and massacred many of its inhabitants. Godfrey of Bouillon governs the conquest, while most of the surviving crusaders have gone home. His remaining knights hold a small cluster of towns, with Egyptian armies nearby and much of the coast still outside Frankish control."
+msgstr "Прошло лишь несколько месяцев с тех пор, как крестоносцы взяли Иерусалим и перебили многих его жителей. Готфрид Бульонский управляет завоёванными землями, но большинство уцелевших крестоносцев уже отправилось домой. Оставшиеся у него рыцари удерживают лишь несколько соседних городов; рядом стоят египетские армии, а значительная часть побережья всё ещё не подчиняется франкам."
+
+msgctxt "content.factions.sel.Name"
+msgid "Seljuks"
+msgstr "Сельджуки"
+
+msgctxt "content.factions.sel.Description"
+msgid "Malik-Shah's death in 1092 left his heirs fighting over an empire stretching from Iran into Iraq and Syria. Barkiyaruq now faces his half-brother Muhammad, while powerful commanders change sides to protect their own positions. Repeated civil wars consume the revenues of wealthy cities and give provincial rulers increasing freedom to act for themselves."
+msgstr "После смерти Мелик-шаха в 1092 году его наследники начали борьбу за империю, простиравшуюся от Ирана до Ирака и Сирии. Теперь Баркиярук противостоит своему единокровному брату Мухаммеду, а влиятельные военачальники переходят из одного лагеря в другой, стремясь сохранить своё положение. Постоянные междоусобицы поглощают доходы богатых городов и дают областным правителям всё больше свободы действовать самостоятельно."
+
+msgctxt "content.factions.pom.Name"
+msgid "Pomerania"
+msgstr "Померания"
+
+msgctxt "content.factions.pom.Description"
+msgid "Pomerania's ports bring merchants from across the Baltic into a region where most communities still worship local gods. Power is divided among rulers and towns, with Wolin and Szczecin among the important centres. Polish princes have repeatedly tried to impose their authority here, but conquest has brought neither lasting obedience nor widespread conversion."
+msgstr "Порты Померании привлекают купцов со всей Балтики в край, где большинство общин ещё поклоняется местным богам. Власть разделена между правителями и городами; важнейшие центры: Волин и Щецин. Польские князья не раз пытались подчинить эти земли, но завоевания не принесли ни прочного повиновения, ни широкого распространения христианства."
+
+msgctxt "content.factions.pol.Name"
+msgid "Poland"
+msgstr "Польша"
+
+msgctxt "content.factions.pol.Description"
+msgid "Władysław Herman has divided much of Poland between his sons Zbigniew and Bolesław, while retaining his own lands and senior authority. The brothers have challenged both their father and his powerful palatine, Sieciech. Beyond the family dispute lie the Pomeranian strongholds, where repeated Polish campaigns have failed to establish secure rule."
+msgstr "Владислав Герман разделил значительную часть Польши между сыновьями Збигневом и Болеславом, сохранив собственные земли и старшинство. Братья выступали против отца и его могущественного воеводы Сецеха. Помимо семейных распрей, остаётся и борьба за померанские крепости: неоднократные польские походы так и не позволили установить там прочную власть."
+
+msgctxt "content.factions.plt.Name"
+msgid "Polotsk"
+msgstr "Полоцк"
+
+msgctxt "content.factions.plt.Description"
+msgid "Vseslav has ruled Polotsk for more than half a century, surviving defeat, imprisonment and a brief spell on the throne of Kyiv. His principality profits from river routes leading toward the Baltic and keeps its independence from the southern princes. His many sons belong to the same dynasty, but each has a claim on the inheritance."
+msgstr "Всеслав правит Полоцком уже более полувека. Он пережил поражение и заточение, а также недолго занимал киевский престол. Его княжество получает выгоду от речных путей к Балтике и сохраняет независимость от южных князей. Его многочисленные сыновья принадлежат к одной династии, но каждый имеет право на долю наследства."
+
+msgctxt "content.factions.kiv.Name"
+msgid "Grand Principality of Kiev"
+msgstr "Киевское великое княжество"
+
+msgctxt "content.factions.kiv.Description"
+msgid "The princes of Rus share a dynasty and a Christian faith, but each guards his own towns and inheritance. At Liubech in 1097 they agreed to respect their ancestral lands and act together against the Cumans. The agreement has not ended their feuds, and Kiev's senior prince cannot simply command the obedience of his relatives."
+msgstr "Князья Руси разделяют одну династию и христианскую веру, но каждый бережёт свои города и наследие. В Любече в 1097 году они договорились уважать родовые земли и совместно действовать против половцев. Это соглашение не прекратило их распрей, и князь Киева, как старший, не может просто повелевать родичами."
+
+msgctxt "content.factions.nov.Name"
+msgid "Republic of Novgorod"
+msgstr "Новгородская республика"
+
+msgctxt "content.factions.nov.Description"
+msgid "While still a part of the Rus, the merchants of Novgorod have built a powerful republic on the trade routes between the Baltic and the Black Sea. Their city-state is governed by a council of boyars and is known for its independence and prosperity."
+msgstr "Входя всё ещё в состав Руси, новгородские купцы построили могущественную республику на торговых путях между Балтийским и Чёрным морями. Их город-государство управляется советом бояр и славится независимостью и процветанием."
+
+msgctxt "content.factions.ryz.Name"
+msgid "Principality of Ryzan"
+msgstr "Рязанское княжество"
+
+msgctxt "content.factions.ryz.Description"
+msgid "A frontier principality on the edge of the Rus lands, Ryazan stands as a bulwark against the steppe nomads. Its princes are warriors as much as rulers, and the town's strongholds are among the best fortified in all Rus."
+msgstr "Граничное княжество на краю русских земель, Рязань стоит как оплот против степных кочевников. Её князья — воины не меньше, чем правители, а крепости города входят в число самых сильных во всей Руси."
+
+msgctxt "content.factions.trv.Name"
+msgid "Principality of Turov"
+msgstr "Туровское княжество"
+
+msgctxt "content.factions.trv.Description"
+msgid "One of the oldest seats of Christianity in the Rus, Turov claims a heritage that rivals even Kiev's. Its princes draw authority from the church as well as the sword, and the principality's western position places it at the crossroads of Rus and Poland."
+msgstr "Как один из древнейших центров христианства на Руси, Туров по праву соперничает с самим Киевом. Его князья черпают власть не только в мече, но и в церкви, а западное положение княжества делает его перекрёстком между Русью и Польшей."
+
+msgctxt "content.factions.cum.Name"
+msgid "Cumans"
+msgstr "Половцы"
+
+msgctxt "content.factions.cum.Description"
+msgid "Cuman herds and encampments spread across the steppe from the Don toward the lower Danube, under the authority of separate khans. Boniak's recent raids have reached the heart of Rus, but Rus princes also hire Cuman allies against their own relatives. Horses, pasture and kinship bind these communities more closely than any permanent capital."
+msgstr "Половецкие стада и кочевья раскинулись по степи от Дона к низовьям Дуная под властью отдельных ханов. Недавние набеги Боняка достигли самого сердца Руси, но русские князья и сами нанимают половецких союзников против своих родственников. Кони, пастбища и родственные узы связывают эти общины теснее, чем любая постоянная столица."
+
+msgctxt "content.factions.vbg.Name"
+msgid "Volga Bulgaria"
+msgstr "Волжская Булгария"
+
+msgctxt "content.factions.vbg.Description"
+msgid "At the meeting of the Volga and Kama trade routes, Bulgar merchants deal with the northern forests and the Muslim markets to the south. Their rulers accepted Islam in 922, and their towns are known for skilled leatherworkers and other craftsmen. Fields, workshops and river markets sustain a society with close connections to both its northern and southern neighbours."
+msgstr "На пересечении торговых путей Волги и Камы булгарские купцы торгуют с лесными землями севера и мусульманскими рынками юга. Их правители приняли ислам в 922 году, а города славятся искусными кожевниками и другими ремесленниками. Поля, мастерские и речные торги обеспечивают жизнь общества, тесно связанного как с северными, так и с южными соседями."
+
+msgctxt "content.factions.kha.Name"
+msgid "Khazars"
+msgstr "Хазары"
+
+msgctxt "content.factions.kha.Description"
+msgid "The Khazar khaganate once controlled the lower Volga trade routes and ruled over peoples of several faiths. Rus attacks in the tenth century broke that power, but Khazar communities survived around the Black Sea and Caucasus. By 1100 the name belongs to those scattered survivors, not to an intact empire with its old borders and authority."
+msgstr "Хазарский каганат некогда контролировал торговые пути нижней Волги и правил народами разных вероисповеданий. Нападения Руси в X веке сокрушили его могущество, но хазарские общины сохранились у Чёрного моря и на Кавказе. К 1100 году это имя относится к разрозненным уцелевшим общинам, а не к целой империи с прежними границами и властью."

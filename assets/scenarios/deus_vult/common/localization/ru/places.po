@@ -1,0 +1,1759 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.places.moray.Name"
+msgid "Moray"
+msgstr "Морей"
+
+msgctxt "content.places.moray.City"
+msgid "Inverness"
+msgstr "Инвернесс"
+
+msgctxt "content.places.gowrie.Name"
+msgid "Gowrie"
+msgstr "Гоури"
+
+msgctxt "content.places.gowrie.City"
+msgid "Perth"
+msgstr "Перт"
+
+msgctxt "content.places.lothian.Name"
+msgid "Lothian"
+msgstr "Лотиан"
+
+msgctxt "content.places.lothian.City"
+msgid "Edinburgh"
+msgstr "Эдинбург"
+
+msgctxt "content.places.strathclyde.Name"
+msgid "Strathclyde"
+msgstr "Стратклайд"
+
+msgctxt "content.places.strathclyde.City"
+msgid "Glasgow"
+msgstr "Глазго"
+
+msgctxt "content.places.tir_eoghain.Name"
+msgid "Tir Eoghain"
+msgstr "Тир Эогайн"
+
+msgctxt "content.places.tir_eoghain.City"
+msgid "Derry"
+msgstr "Дерри"
+
+msgctxt "content.places.tipperary.Name"
+msgid "Tipperary"
+msgstr "Типперэри"
+
+msgctxt "content.places.tipperary.City"
+msgid "Cashel"
+msgstr "Кашел"
+
+msgctxt "content.places.deise.Name"
+msgid "Deise"
+msgstr "Дейсе"
+
+msgctxt "content.places.deise.City"
+msgid "Waterford"
+msgstr "Уотерфорд"
+
+msgctxt "content.places.wales.Name"
+msgid "Wales"
+msgstr "Уэльс"
+
+msgctxt "content.places.wales.City"
+msgid "Caernarfon"
+msgstr "Карнарвон"
+
+msgctxt "content.places.iceland.Name"
+msgid "Iceland"
+msgstr "Исланд"
+
+msgctxt "content.places.iceland.City"
+msgid "Skálholt"
+msgstr "Скáльхольт"
+
+msgctxt "content.places.man.Name"
+msgid "Isle of Man"
+msgstr "Остров Мэн"
+
+msgctxt "content.places.man.City"
+msgid "Peel"
+msgstr "Пил"
+
+msgctxt "content.places.orkney.Name"
+msgid "Orkney"
+msgstr "Оркней"
+
+msgctxt "content.places.orkney.City"
+msgid "Kirkwall"
+msgstr "Керкуолл"
+
+msgctxt "content.places.hebrides.Name"
+msgid "Hebrides"
+msgstr "Гебриды"
+
+msgctxt "content.places.hebrides.City"
+msgid "Stornoway"
+msgstr "Сторноуэй"
+
+msgctxt "content.places.gotland.Name"
+msgid "Gotland"
+msgstr "Готланд"
+
+msgctxt "content.places.gotland.City"
+msgid "Visby"
+msgstr "Висбю"
+
+msgctxt "content.places.saaremaa.Name"
+msgid "Saaremaa"
+msgstr "Сарема"
+
+msgctxt "content.places.saaremaa.City"
+msgid "Kastre"
+msgstr "Кастре"
+
+msgctxt "content.places.deira.Name"
+msgid "Deira"
+msgstr "Дейра"
+
+msgctxt "content.places.deira.City"
+msgid "York"
+msgstr "Йорк"
+
+msgctxt "content.places.middlesex.Name"
+msgid "Middlesex"
+msgstr "Мидлсекс"
+
+msgctxt "content.places.middlesex.City"
+msgid "London"
+msgstr "Лондон"
+
+msgctxt "content.places.wessex.Name"
+msgid "Wessex"
+msgstr "Уэссекс"
+
+msgctxt "content.places.wessex.City"
+msgid "Winchester"
+msgstr "Винчестер"
+
+msgctxt "content.places.east_anglia.Name"
+msgid "East Anglia"
+msgstr "Восточная Англия"
+
+msgctxt "content.places.east_anglia.City"
+msgid "Norwich"
+msgstr "Норидж"
+
+msgctxt "content.places.kent.Name"
+msgid "Kent"
+msgstr "Кент"
+
+msgctxt "content.places.kent.City"
+msgid "Canterbury"
+msgstr "Кентербери"
+
+msgctxt "content.places.devon.Name"
+msgid "Devon"
+msgstr "Девон"
+
+msgctxt "content.places.devon.City"
+msgid "Exeter"
+msgstr "Эксетер"
+
+msgctxt "content.places.cheshire.Name"
+msgid "Cheshire"
+msgstr "Чешир"
+
+msgctxt "content.places.cheshire.City"
+msgid "Chester"
+msgstr "Честер"
+
+msgctxt "content.places.lindsey.Name"
+msgid "Lindsey"
+msgstr "Линдси"
+
+msgctxt "content.places.lindsey.City"
+msgid "Lincoln"
+msgstr "Линкольн"
+
+msgctxt "content.places.normandy.Name"
+msgid "Normandy"
+msgstr "Нормандия"
+
+msgctxt "content.places.normandy.City"
+msgid "Rouen"
+msgstr "Руан"
+
+msgctxt "content.places.ile_de_france.Name"
+msgid "Île-de-France"
+msgstr "Иль-де-Франс"
+
+msgctxt "content.places.ile_de_france.City"
+msgid "Paris"
+msgstr "Париж"
+
+msgctxt "content.places.aisne.Name"
+msgid "Aisne"
+msgstr "Эна"
+
+msgctxt "content.places.aisne.City"
+msgid "Laon"
+msgstr "Лан"
+
+msgctxt "content.places.champagne.Name"
+msgid "Champagne"
+msgstr "Шампань"
+
+msgctxt "content.places.champagne.City"
+msgid "Reims"
+msgstr "Реймс"
+
+msgctxt "content.places.orleanais.Name"
+msgid "Orléanais"
+msgstr "Орлеане"
+
+msgctxt "content.places.orleanais.City"
+msgid "Orléans"
+msgstr "Орлеан"
+
+msgctxt "content.places.touraine.Name"
+msgid "Touraine"
+msgstr "Турень"
+
+msgctxt "content.places.touraine.City"
+msgid "Tours"
+msgstr "Тур"
+
+msgctxt "content.places.poitou.Name"
+msgid "Poitou"
+msgstr "Пуату"
+
+msgctxt "content.places.poitou.City"
+msgid "Poitiers"
+msgstr "Пуатье"
+
+msgctxt "content.places.brittany.Name"
+msgid "Brittany"
+msgstr "Бретань"
+
+msgctxt "content.places.brittany.City"
+msgid "Rennes"
+msgstr "Ренн"
+
+msgctxt "content.places.flanders.Name"
+msgid "Flanders"
+msgstr "Фландрия"
+
+msgctxt "content.places.flanders.City"
+msgid "Bruges"
+msgstr "Брюгге"
+
+msgctxt "content.places.scheldt.Name"
+msgid "Scheldt"
+msgstr "Шельда"
+
+msgctxt "content.places.scheldt.City"
+msgid "Ghent"
+msgstr "Гент"
+
+msgctxt "content.places.sticht.Name"
+msgid "Sticht"
+msgstr "Стихт"
+
+msgctxt "content.places.sticht.City"
+msgid "Utrecht"
+msgstr "Утрехт"
+
+msgctxt "content.places.guyenne.Name"
+msgid "Guyenne"
+msgstr "Гиень"
+
+msgctxt "content.places.guyenne.City"
+msgid "Bordeaux"
+msgstr "Бордо"
+
+msgctxt "content.places.labourd.Name"
+msgid "Labourd"
+msgstr "Лабур"
+
+msgctxt "content.places.labourd.City"
+msgid "Bayonne"
+msgstr "Байонна"
+
+msgctxt "content.places.languedoc.Name"
+msgid "Languedoc"
+msgstr "Лангедок"
+
+msgctxt "content.places.languedoc.City"
+msgid "Toulouse"
+msgstr "Тулуза"
+
+msgctxt "content.places.melgueil.Name"
+msgid "Melgueil"
+msgstr "Мельгёй"
+
+msgctxt "content.places.melgueil.City"
+msgid "Montpellier"
+msgstr "Монпелье"
+
+msgctxt "content.places.septimania.Name"
+msgid "Septimania"
+msgstr "Септимания"
+
+msgctxt "content.places.septimania.City"
+msgid "Narbonne"
+msgstr "Нарбонна"
+
+msgctxt "content.places.provence.Name"
+msgid "Provence"
+msgstr "Прованс"
+
+msgctxt "content.places.provence.City"
+msgid "Marseille"
+msgstr "Марсель"
+
+msgctxt "content.places.rhodania.Name"
+msgid "Rhodania"
+msgstr "Родания"
+
+msgctxt "content.places.rhodania.City"
+msgid "Lyon"
+msgstr "Лион"
+
+msgctxt "content.places.bourgogne.Name"
+msgid "Bourgogne"
+msgstr "Бургундия"
+
+msgctxt "content.places.bourgogne.City"
+msgid "Dijon"
+msgstr "Дижон"
+
+msgctxt "content.places.franche_comte.Name"
+msgid "Franche-Comté"
+msgstr "Франш-Конте"
+
+msgctxt "content.places.franche_comte.City"
+msgid "Besançon"
+msgstr "Безансон"
+
+msgctxt "content.places.galicia.Name"
+msgid "Galicia"
+msgstr "Галисия"
+
+msgctxt "content.places.galicia.City"
+msgid "Santiago de Compostela"
+msgstr "Сантьяго-де-Компостела"
+
+msgctxt "content.places.entre_douro.Name"
+msgid "Entre-Douro"
+msgstr "Междуречье Дору"
+
+msgctxt "content.places.entre_douro.City"
+msgid "Porto"
+msgstr "Порту"
+
+msgctxt "content.places.tierra_de_campos.Name"
+msgid "Tierra de Campos"
+msgstr "Тьерра-де-Кампос"
+
+msgctxt "content.places.tierra_de_campos.City"
+msgid "León"
+msgstr "Леон"
+
+msgctxt "content.places.castile.Name"
+msgid "Castile"
+msgstr "Кастилия"
+
+msgctxt "content.places.castile.City"
+msgid "Burgos"
+msgstr "Бургос"
+
+msgctxt "content.places.aragon.Name"
+msgid "Aragón"
+msgstr "Арагон"
+
+msgctxt "content.places.aragon.City"
+msgid "Zaragoza"
+msgstr "Сарагоса"
+
+msgctxt "content.places.catalonia.Name"
+msgid "Catalonia"
+msgstr "Каталония"
+
+msgctxt "content.places.catalonia.City"
+msgid "Barcelona"
+msgstr "Барселона"
+
+msgctxt "content.places.levante.Name"
+msgid "Levante"
+msgstr "Левант"
+
+msgctxt "content.places.levante.City"
+msgid "Valencia"
+msgstr "Валенсия"
+
+msgctxt "content.places.lower_guadalquivir.Name"
+msgid "Lower Guadalquivir"
+msgstr "Нижний Гвадалквивир"
+
+msgctxt "content.places.lower_guadalquivir.City"
+msgid "Seville"
+msgstr "Севилья"
+
+msgctxt "content.places.baetica.Name"
+msgid "Baetica"
+msgstr "Бетика"
+
+msgctxt "content.places.baetica.City"
+msgid "Córdoba"
+msgstr "Кордова"
+
+msgctxt "content.places.andarax.Name"
+msgid "Andarax"
+msgstr "Андаракс"
+
+msgctxt "content.places.andarax.City"
+msgid "Almería"
+msgstr "Альмерия"
+
+msgctxt "content.places.lower_guadiana.Name"
+msgid "Lower Guadiana"
+msgstr "Нижняя Гвадиана"
+
+msgctxt "content.places.lower_guadiana.City"
+msgid "Badajoz"
+msgstr "Бадахос"
+
+msgctxt "content.places.estremadura.Name"
+msgid "Estremadura"
+msgstr "Эстремадура"
+
+msgctxt "content.places.estremadura.City"
+msgid "Lishbuna"
+msgstr "Лишбуна"
+
+msgctxt "content.places.elvira.Name"
+msgid "Elvira"
+msgstr "Эльвира"
+
+msgctxt "content.places.elvira.City"
+msgid "Granada"
+msgstr "Гранада"
+
+msgctxt "content.places.tagus_march.Name"
+msgid "Tagus March"
+msgstr "Марка на Тахо"
+
+msgctxt "content.places.tagus_march.City"
+msgid "Toledo"
+msgstr "Толедо"
+
+msgctxt "content.places.balearics.Name"
+msgid "Balearics"
+msgstr "Балеарские острова"
+
+msgctxt "content.places.balearics.City"
+msgid "Mallorca"
+msgstr "Мальорка"
+
+msgctxt "content.places.hordaland.Name"
+msgid "Hordaland"
+msgstr "Хордаланн"
+
+msgctxt "content.places.hordaland.City"
+msgid "Bergen"
+msgstr "Берген"
+
+msgctxt "content.places.viken.Name"
+msgid "Viken"
+msgstr "Викен"
+
+msgctxt "content.places.viken.City"
+msgid "Oslo"
+msgstr "Осло"
+
+msgctxt "content.places.zealand.Name"
+msgid "Zealand"
+msgstr "Зеландия"
+
+msgctxt "content.places.zealand.City"
+msgid "Roskilde"
+msgstr "Роскилле"
+
+msgctxt "content.places.jutland.Name"
+msgid "Jutland"
+msgstr "Ютландия"
+
+msgctxt "content.places.jutland.City"
+msgid "Århus"
+msgstr "Орхус"
+
+msgctxt "content.places.south_jutland.Name"
+msgid "South Jutland"
+msgstr "Южная Ютландия"
+
+msgctxt "content.places.south_jutland.City"
+msgid "Ribe"
+msgstr "Рибе"
+
+msgctxt "content.places.north_jutland.Name"
+msgid "North Jutland"
+msgstr "Северная Ютландия"
+
+msgctxt "content.places.north_jutland.City"
+msgid "Viborg"
+msgstr "Виборг"
+
+msgctxt "content.places.scania.Name"
+msgid "Scania"
+msgstr "Сконе"
+
+msgctxt "content.places.scania.City"
+msgid "Lund"
+msgstr "Лунд"
+
+msgctxt "content.places.uppland.Name"
+msgid "Uppland"
+msgstr "Уппланд"
+
+msgctxt "content.places.uppland.City"
+msgid "Sigtuna"
+msgstr "Сигтуна"
+
+msgctxt "content.places.vastergotland.Name"
+msgid "Västergötland"
+msgstr "Вестергётланд"
+
+msgctxt "content.places.vastergotland.City"
+msgid "Skara"
+msgstr "Скара"
+
+msgctxt "content.places.smaland.Name"
+msgid "Småland"
+msgstr "Смоланд"
+
+msgctxt "content.places.smaland.City"
+msgid "Kalmar"
+msgstr "Кальмар"
+
+msgctxt "content.places.gota_alv.Name"
+msgid "Göta Älv"
+msgstr "Гёта-Эльв"
+
+msgctxt "content.places.gota_alv.City"
+msgid "Lödöse"
+msgstr "Лёдёсе"
+
+msgctxt "content.places.finland.Name"
+msgid "Finland"
+msgstr "Финляндия"
+
+msgctxt "content.places.finland.City"
+msgid "Aura"
+msgstr "Аура"
+
+msgctxt "content.places.lower_rhine.Name"
+msgid "Lower Rhine"
+msgstr "Нижний Рейн"
+
+msgctxt "content.places.lower_rhine.City"
+msgid "Köln"
+msgstr "Кёльн"
+
+msgctxt "content.places.rheingau.Name"
+msgid "Rheingau"
+msgstr "Рейнгау"
+
+msgctxt "content.places.rheingau.City"
+msgid "Mainz"
+msgstr "Майнц"
+
+msgctxt "content.places.franconia.Name"
+msgid "Franconia"
+msgstr "Франкония"
+
+msgctxt "content.places.franconia.City"
+msgid "Speyer"
+msgstr "Шпайер"
+
+msgctxt "content.places.rhenish_franconia.Name"
+msgid "Rhenish Franconia"
+msgstr "Рейнская Франкония"
+
+msgctxt "content.places.rhenish_franconia.City"
+msgid "Worms"
+msgstr "Вормс"
+
+msgctxt "content.places.mainfranken.Name"
+msgid "Mainfranken"
+msgstr "Майнская Франкония"
+
+msgctxt "content.places.mainfranken.City"
+msgid "Würzburg"
+msgstr "Вюрцбург"
+
+msgctxt "content.places.upper_franconia.Name"
+msgid "Upper Franconia"
+msgstr "Верхняя Франкония"
+
+msgctxt "content.places.upper_franconia.City"
+msgid "Bamberg"
+msgstr "Бамберг"
+
+msgctxt "content.places.nordgau.Name"
+msgid "Nordgau"
+msgstr "Нордгау"
+
+msgctxt "content.places.nordgau.City"
+msgid "Nürnberg"
+msgstr "Нюрнберг"
+
+msgctxt "content.places.bavaria.Name"
+msgid "Bavaria"
+msgstr "Бавария"
+
+msgctxt "content.places.bavaria.City"
+msgid "Regensburg"
+msgstr "Регенсбург"
+
+msgctxt "content.places.swabia.Name"
+msgid "Swabia"
+msgstr "Швабия"
+
+msgctxt "content.places.swabia.City"
+msgid "Augsburg"
+msgstr "Аугсбург"
+
+msgctxt "content.places.alemannia.Name"
+msgid "Alemannia"
+msgstr "Алеманния"
+
+msgctxt "content.places.alemannia.City"
+msgid "Ulm"
+msgstr "Ульм"
+
+msgctxt "content.places.saxony.Name"
+msgid "Saxony"
+msgstr "Саксония"
+
+msgctxt "content.places.saxony.City"
+msgid "Magdeburg"
+msgstr "Магдебург"
+
+msgctxt "content.places.eastphalia.Name"
+msgid "Eastphalia"
+msgstr "Остфалия"
+
+msgctxt "content.places.eastphalia.City"
+msgid "Hildesheim"
+msgstr "Хильдесхайм"
+
+msgctxt "content.places.lower_saxony.Name"
+msgid "Lower Saxony"
+msgstr "Нижняя Саксония"
+
+msgctxt "content.places.lower_saxony.City"
+msgid "Bremen"
+msgstr "Бремен"
+
+msgctxt "content.places.stormarn.Name"
+msgid "Stormarn"
+msgstr "Штормарн"
+
+msgctxt "content.places.stormarn.City"
+msgid "Hamburg"
+msgstr "Гамбург"
+
+msgctxt "content.places.holstein.Name"
+msgid "Holstein"
+msgstr "Гольштейн"
+
+msgctxt "content.places.holstein.City"
+msgid "Lübeck"
+msgstr "Любек"
+
+msgctxt "content.places.bohemia.Name"
+msgid "Bohemia"
+msgstr "Богемия"
+
+msgctxt "content.places.bohemia.City"
+msgid "Prague"
+msgstr "Прага"
+
+msgctxt "content.places.milceni.Name"
+msgid "Milceni"
+msgstr "Мильчане"
+
+msgctxt "content.places.milceni.City"
+msgid "Meissen"
+msgstr "Мейсен"
+
+msgctxt "content.places.salzach.Name"
+msgid "Salzach"
+msgstr "Зальцах"
+
+msgctxt "content.places.salzach.City"
+msgid "Salzburg"
+msgstr "Зальцбург"
+
+msgctxt "content.places.styria.Name"
+msgid "Styria"
+msgstr "Штирия"
+
+msgctxt "content.places.styria.City"
+msgid "Ptuj"
+msgstr "Птуй"
+
+msgctxt "content.places.carniola.Name"
+msgid "Carniola"
+msgstr "Крайна"
+
+msgctxt "content.places.carniola.City"
+msgid "Kranj"
+msgstr "Крань"
+
+msgctxt "content.places.dogado.Name"
+msgid "Dogado"
+msgstr "Догадо"
+
+msgctxt "content.places.dogado.City"
+msgid "Venice"
+msgstr "Венеция"
+
+msgctxt "content.places.lombardy.Name"
+msgid "Lombardy"
+msgstr "Ломбардия"
+
+msgctxt "content.places.lombardy.City"
+msgid "Milan"
+msgstr "Милан"
+
+msgctxt "content.places.po_plain.Name"
+msgid "Po Plain"
+msgstr "Паданская равнина"
+
+msgctxt "content.places.po_plain.City"
+msgid "Cremona"
+msgstr "Кремона"
+
+msgctxt "content.places.adige.Name"
+msgid "Adige"
+msgstr "Адидже"
+
+msgctxt "content.places.adige.City"
+msgid "Verona"
+msgstr "Верона"
+
+msgctxt "content.places.emilia.Name"
+msgid "Emilia"
+msgstr "Эмилия"
+
+msgctxt "content.places.emilia.City"
+msgid "Bologna"
+msgstr "Болонья"
+
+msgctxt "content.places.liguria.Name"
+msgid "Liguria"
+msgstr "Лигурия"
+
+msgctxt "content.places.liguria.City"
+msgid "Genoa"
+msgstr "Генуя"
+
+msgctxt "content.places.arno_coast.Name"
+msgid "Arno Coast"
+msgstr "Побережье Арно"
+
+msgctxt "content.places.arno_coast.City"
+msgid "Pisa"
+msgstr "Пиза"
+
+msgctxt "content.places.tuscany.Name"
+msgid "Tuscany"
+msgstr "Тоскана"
+
+msgctxt "content.places.tuscany.City"
+msgid "Florence"
+msgstr "Флоренция"
+
+msgctxt "content.places.latium.Name"
+msgid "Latium"
+msgstr "Лаций"
+
+msgctxt "content.places.latium.City"
+msgid "Rome"
+msgstr "Рим"
+
+msgctxt "content.places.marches.Name"
+msgid "Marches"
+msgstr "Марчес"
+
+msgctxt "content.places.marches.City"
+msgid "Ancona"
+msgstr "Анкона"
+
+msgctxt "content.places.sardinia.Name"
+msgid "Sardinia"
+msgstr "Сардиния"
+
+msgctxt "content.places.sardinia.City"
+msgid "Cagliari"
+msgstr "Кальяри"
+
+msgctxt "content.places.corsica.Name"
+msgid "Corsica"
+msgstr "Корсика"
+
+msgctxt "content.places.corsica.City"
+msgid "Bonifacio"
+msgstr "Бонифачо"
+
+msgctxt "content.places.liburia.Name"
+msgid "Liburia"
+msgstr "Либурия"
+
+msgctxt "content.places.liburia.City"
+msgid "Naples"
+msgstr "Неаполь"
+
+msgctxt "content.places.lucania.Name"
+msgid "Lucania"
+msgstr "Лукания"
+
+msgctxt "content.places.lucania.City"
+msgid "Salerno"
+msgstr "Салерно"
+
+msgctxt "content.places.samnium.Name"
+msgid "Samnium"
+msgstr "Самний"
+
+msgctxt "content.places.samnium.City"
+msgid "Benevento"
+msgstr "Беневенто"
+
+msgctxt "content.places.apulia.Name"
+msgid "Apulia"
+msgstr "Апулия"
+
+msgctxt "content.places.apulia.City"
+msgid "Bari"
+msgstr "Бари"
+
+msgctxt "content.places.sicily.Name"
+msgid "Sicily"
+msgstr "Сицилия"
+
+msgctxt "content.places.sicily.City"
+msgid "Palermo"
+msgstr "Палермо"
+
+msgctxt "content.places.val_demone.Name"
+msgid "Val Demone"
+msgstr "Валь-Демоне"
+
+msgctxt "content.places.val_demone.City"
+msgid "Messina"
+msgstr "Мессина"
+
+msgctxt "content.places.val_di_mazara.Name"
+msgid "Val di Mazara"
+msgstr "Валь-ди-Мадзара"
+
+msgctxt "content.places.val_di_mazara.City"
+msgid "Agrigento"
+msgstr "Агридженто"
+
+msgctxt "content.places.val_di_noto.Name"
+msgid "Val di Noto"
+msgstr "Валь-ди-Ното"
+
+msgctxt "content.places.val_di_noto.City"
+msgid "Syracuse"
+msgstr "Сиракузы"
+
+msgctxt "content.places.macva.Name"
+msgid "Mačva"
+msgstr "Мачва"
+
+msgctxt "content.places.macva.City"
+msgid "Belgrade"
+msgstr "Белград"
+
+msgctxt "content.places.shopluk.Name"
+msgid "Shopluk"
+msgstr "Шоплук"
+
+msgctxt "content.places.shopluk.City"
+msgid "Sofia"
+msgstr "София"
+
+msgctxt "content.places.dardania.Name"
+msgid "Dardania"
+msgstr "Дардания"
+
+msgctxt "content.places.dardania.City"
+msgid "Skopje"
+msgstr "Скопье"
+
+msgctxt "content.places.prespa.Name"
+msgid "Prespa"
+msgstr "Преспа"
+
+msgctxt "content.places.prespa.City"
+msgid "Ohrid"
+msgstr "Охрид"
+
+msgctxt "content.places.travunia.Name"
+msgid "Travunia"
+msgstr "Травуния"
+
+msgctxt "content.places.travunia.City"
+msgid "Dubrovnik"
+msgstr "Дубровник"
+
+msgctxt "content.places.usora.Name"
+msgid "Usora"
+msgstr "Усора"
+
+msgctxt "content.places.usora.City"
+msgid "Soli"
+msgstr "Соли"
+
+msgctxt "content.places.dalmatia.Name"
+msgid "Dalmatia"
+msgstr "Далмация"
+
+msgctxt "content.places.dalmatia.City"
+msgid "Zadar"
+msgstr "Задар"
+
+msgctxt "content.places.slavonia.Name"
+msgid "Slavonia"
+msgstr "Славония"
+
+msgctxt "content.places.slavonia.City"
+msgid "Zagreb"
+msgstr "Загреб"
+
+msgctxt "content.places.baranya.Name"
+msgid "Baranya"
+msgstr "Баранья"
+
+msgctxt "content.places.baranya.City"
+msgid "Pécs"
+msgstr "Печ"
+
+msgctxt "content.places.balaton.Name"
+msgid "Balaton"
+msgstr "Балатон"
+
+msgctxt "content.places.balaton.City"
+msgid "Veszprém"
+msgstr "Веспрем"
+
+msgctxt "content.places.pannonia.Name"
+msgid "Pannonia"
+msgstr "Паннония"
+
+msgctxt "content.places.pannonia.City"
+msgid "Esztergom"
+msgstr "Эстергом"
+
+msgctxt "content.places.transylvania.Name"
+msgid "Transylvania"
+msgstr "Трансильвания"
+
+msgctxt "content.places.transylvania.City"
+msgid "Kolozsvár"
+msgstr "Коложвар"
+
+msgctxt "content.places.mures.Name"
+msgid "Mures"
+msgstr "Муреш"
+
+msgctxt "content.places.mures.City"
+msgid "Alba Iulia"
+msgstr "Алба-Юлия"
+
+msgctxt "content.places.szekely_land.Name"
+msgid "Székely Land"
+msgstr "Земля секеев"
+
+msgctxt "content.places.szekely_land.City"
+msgid "Brasov"
+msgstr "Брашов"
+
+msgctxt "content.places.dobruja.Name"
+msgid "Dobruja"
+msgstr "Добруджа"
+
+msgctxt "content.places.dobruja.City"
+msgid "Constanta"
+msgstr "Констанца"
+
+msgctxt "content.places.haemimontus.Name"
+msgid "Haemimontus"
+msgstr "Гемимонт"
+
+msgctxt "content.places.haemimontus.City"
+msgid "Adrianople"
+msgstr "Адрианополь"
+
+msgctxt "content.places.thrace.Name"
+msgid "Thrace"
+msgstr "Фракия"
+
+msgctxt "content.places.thrace.City"
+msgid "Constantinople"
+msgstr "Константинополь"
+
+msgctxt "content.places.macedonia.Name"
+msgid "Macedonia"
+msgstr "Македония"
+
+msgctxt "content.places.macedonia.City"
+msgid "Thessalonica"
+msgstr "Фессалоники"
+
+msgctxt "content.places.thessaly.Name"
+msgid "Thessaly"
+msgstr "Фессалия"
+
+msgctxt "content.places.thessaly.City"
+msgid "Larissa"
+msgstr "Лариса"
+
+msgctxt "content.places.boeotia.Name"
+msgid "Boeotia"
+msgstr "Беотия"
+
+msgctxt "content.places.boeotia.City"
+msgid "Thebes"
+msgstr "Фивы"
+
+msgctxt "content.places.peloponnese.Name"
+msgid "Peloponnese"
+msgstr "Пелопоннес"
+
+msgctxt "content.places.peloponnese.City"
+msgid "Corinth"
+msgstr "Коринф"
+
+msgctxt "content.places.crete.Name"
+msgid "Crete"
+msgstr "Крит"
+
+msgctxt "content.places.crete.City"
+msgid "Chandax"
+msgstr "Хандак"
+
+msgctxt "content.places.crimea.Name"
+msgid "Crimea"
+msgstr "Крым"
+
+msgctxt "content.places.crimea.City"
+msgid "Sudak"
+msgstr "Судак"
+
+msgctxt "content.places.bithynia.Name"
+msgid "Bithynia"
+msgstr "Вифиния"
+
+msgctxt "content.places.bithynia.City"
+msgid "Nicaea"
+msgstr "Никея"
+
+msgctxt "content.places.optimatoi.Name"
+msgid "Optimatoi"
+msgstr "Оптиматы"
+
+msgctxt "content.places.optimatoi.City"
+msgid "Heraclea Pontica"
+msgstr "Гераклея Понтийская"
+
+msgctxt "content.places.ionia.Name"
+msgid "Ionia"
+msgstr "Иония"
+
+msgctxt "content.places.ionia.City"
+msgid "Smyrna"
+msgstr "Смирна"
+
+msgctxt "content.places.aeolis.Name"
+msgid "Aeolis"
+msgstr "Эолида"
+
+msgctxt "content.places.aeolis.City"
+msgid "Pergamon"
+msgstr "Пергам"
+
+msgctxt "content.places.pamphylia.Name"
+msgid "Pamphylia"
+msgstr "Памфилия"
+
+msgctxt "content.places.pamphylia.City"
+msgid "Attaleia"
+msgstr "Атталия"
+
+msgctxt "content.places.cibyrrhaeots.Name"
+msgid "Cibyrrhaeots"
+msgstr "Кивирреоты"
+
+msgctxt "content.places.cibyrrhaeots.City"
+msgid "Side"
+msgstr "Сиде"
+
+msgctxt "content.places.chaldia.Name"
+msgid "Chaldia"
+msgstr "Халдия"
+
+msgctxt "content.places.chaldia.City"
+msgid "Trebizond"
+msgstr "Трапезунд"
+
+msgctxt "content.places.paphlagonia.Name"
+msgid "Paphlagonia"
+msgstr "Пафлагония"
+
+msgctxt "content.places.paphlagonia.City"
+msgid "Sinope"
+msgstr "Синоп"
+
+msgctxt "content.places.honoriade.Name"
+msgid "Honoriade"
+msgstr "Онориада"
+
+msgctxt "content.places.honoriade.City"
+msgid "Amastris"
+msgstr "Амастрида"
+
+msgctxt "content.places.pontus.Name"
+msgid "Pontus"
+msgstr "Понт"
+
+msgctxt "content.places.pontus.City"
+msgid "Amisus"
+msgstr "Амис"
+
+msgctxt "content.places.armeniakon.Name"
+msgid "Armeniakon"
+msgstr "Армениакон"
+
+msgctxt "content.places.armeniakon.City"
+msgid "Amaseia"
+msgstr "Амасия"
+
+msgctxt "content.places.galatia.Name"
+msgid "Galatia"
+msgstr "Галатия"
+
+msgctxt "content.places.galatia.City"
+msgid "Ancyra"
+msgstr "Анкира"
+
+msgctxt "content.places.lycaonia.Name"
+msgid "Lycaonia"
+msgstr "Ликаония"
+
+msgctxt "content.places.lycaonia.City"
+msgid "Iconium"
+msgstr "Иконий"
+
+msgctxt "content.places.cappadocia.Name"
+msgid "Cappadocia"
+msgstr "Каппадокия"
+
+msgctxt "content.places.cappadocia.City"
+msgid "Caesarea Mazaca"
+msgstr "Кесария Мазака"
+
+msgctxt "content.places.cyprus.Name"
+msgid "Cyprus"
+msgstr "Кипр"
+
+msgctxt "content.places.cyprus.City"
+msgid "Nicosia"
+msgstr "Никосия"
+
+msgctxt "content.places.kartli.Name"
+msgid "Kartli"
+msgstr "Картли"
+
+msgctxt "content.places.kartli.City"
+msgid "Tbilisi"
+msgstr "Тбилиси"
+
+msgctxt "content.places.morocco.Name"
+msgid "Morocco"
+msgstr "Марокко"
+
+msgctxt "content.places.morocco.City"
+msgid "Marrakech"
+msgstr "Марракеш"
+
+msgctxt "content.places.maghreb.Name"
+msgid "Maghreb"
+msgstr "Магриб"
+
+msgctxt "content.places.maghreb.City"
+msgid "Fez"
+msgstr "Фес"
+
+msgctxt "content.places.tingitana.Name"
+msgid "Tingitana"
+msgstr "Тингитана"
+
+msgctxt "content.places.tingitana.City"
+msgid "Ceuta"
+msgstr "Сеута"
+
+msgctxt "content.places.central_maghreb.Name"
+msgid "Central Maghreb"
+msgstr "Центральный Магриб"
+
+msgctxt "content.places.central_maghreb.City"
+msgid "Tlemcen"
+msgstr "Тлемсен"
+
+msgctxt "content.places.chelif.Name"
+msgid "Chelif"
+msgstr "Шелиф"
+
+msgctxt "content.places.chelif.City"
+msgid "Oran"
+msgstr "Оран"
+
+msgctxt "content.places.mitidja.Name"
+msgid "Mitidja"
+msgstr "Митиджа"
+
+msgctxt "content.places.mitidja.City"
+msgid "Algiers"
+msgstr "Алжир"
+
+msgctxt "content.places.kabylia.Name"
+msgid "Kabylia"
+msgstr "Кабилия"
+
+msgctxt "content.places.kabylia.City"
+msgid "Bougie"
+msgstr "Беджая"
+
+msgctxt "content.places.ifriqiya.Name"
+msgid "Ifriqiya"
+msgstr "Ифрикия"
+
+msgctxt "content.places.ifriqiya.City"
+msgid "Tunis"
+msgstr "Тунис"
+
+msgctxt "content.places.tunisian_sahel.Name"
+msgid "Tunisian Sahel"
+msgstr "Тунисский Сахель"
+
+msgctxt "content.places.tunisian_sahel.City"
+msgid "Sfax"
+msgstr "Сфакс"
+
+msgctxt "content.places.byzacena.Name"
+msgid "Byzacena"
+msgstr "Бизацена"
+
+msgctxt "content.places.byzacena.City"
+msgid "Kairouan"
+msgstr "Кайруан"
+
+msgctxt "content.places.jafara.Name"
+msgid "Jafara"
+msgstr "Джафара"
+
+msgctxt "content.places.jafara.City"
+msgid "Tripolis"
+msgstr "Триполи"
+
+msgctxt "content.places.sidra.Name"
+msgid "Sidra"
+msgstr "Сидра"
+
+msgctxt "content.places.sidra.City"
+msgid "Sirte"
+msgstr "Сирт"
+
+msgctxt "content.places.syrtica.Name"
+msgid "Syrtica"
+msgstr "Сиртика"
+
+msgctxt "content.places.syrtica.City"
+msgid "Ajdabiya"
+msgstr "Адждабия"
+
+msgctxt "content.places.cyrenaica.Name"
+msgid "Cyrenaica"
+msgstr "Киренаика"
+
+msgctxt "content.places.cyrenaica.City"
+msgid "Benghazi"
+msgstr "Бенгази"
+
+msgctxt "content.places.misr.Name"
+msgid "Misr"
+msgstr "Миср"
+
+msgctxt "content.places.misr.City"
+msgid "Cairo"
+msgstr "Каир"
+
+msgctxt "content.places.lower_egypt.Name"
+msgid "Lower Egypt"
+msgstr "Нижний Египет"
+
+msgctxt "content.places.lower_egypt.City"
+msgid "Alexandria"
+msgstr "Александрия"
+
+msgctxt "content.places.nile_delta.Name"
+msgid "Nile Delta"
+msgstr "Дельта Нила"
+
+msgctxt "content.places.nile_delta.City"
+msgid "Damietta"
+msgstr "Дамиетта"
+
+msgctxt "content.places.manzala.Name"
+msgid "Manzala"
+msgstr "Манзала"
+
+msgctxt "content.places.manzala.City"
+msgid "Tinnis"
+msgstr "Тиннис"
+
+msgctxt "content.places.upper_egypt.Name"
+msgid "Upper Egypt"
+msgstr "Верхний Египет"
+
+msgctxt "content.places.upper_egypt.City"
+msgid "Aswan"
+msgstr "Асуан"
+
+msgctxt "content.places.hejaz.Name"
+msgid "Hejaz"
+msgstr "Хиджаз"
+
+msgctxt "content.places.hejaz.City"
+msgid "Medina"
+msgstr "Медина"
+
+msgctxt "content.places.makkah.Name"
+msgid "Makkah"
+msgstr "Мекка"
+
+msgctxt "content.places.makkah.City"
+msgid "Mecca"
+msgstr "Мекка"
+
+msgctxt "content.places.sinai.Name"
+msgid "Sinai"
+msgstr "Синай"
+
+msgctxt "content.places.sinai.City"
+msgid "Al Aqaba"
+msgstr "Акаба"
+
+msgctxt "content.places.amuq.Name"
+msgid "Amuq"
+msgstr "Амук"
+
+msgctxt "content.places.amuq.City"
+msgid "Antioch"
+msgstr "Антиохия"
+
+msgctxt "content.places.osroene.Name"
+msgid "Osroene"
+msgstr "Осроена"
+
+msgctxt "content.places.osroene.City"
+msgid "Edessa"
+msgstr "Эдесса"
+
+msgctxt "content.places.northern_syria.Name"
+msgid "Northern Syria"
+msgstr "Северная Сирия"
+
+msgctxt "content.places.northern_syria.City"
+msgid "Aleppo"
+msgstr "Алеппо"
+
+msgctxt "content.places.orontes.Name"
+msgid "Orontes"
+msgstr "Оронт"
+
+msgctxt "content.places.orontes.City"
+msgid "Homs"
+msgstr "Хомс"
+
+msgctxt "content.places.lebanon.Name"
+msgid "Lebanon"
+msgstr "Ливан"
+
+msgctxt "content.places.lebanon.City"
+msgid "Tripoli"
+msgstr "Триполи"
+
+msgctxt "content.places.galilee.Name"
+msgid "Galilee"
+msgstr "Галилея"
+
+msgctxt "content.places.galilee.City"
+msgid "Acre"
+msgstr "Акко"
+
+msgctxt "content.places.judea.Name"
+msgid "Judea"
+msgstr "Иудея"
+
+msgctxt "content.places.judea.City"
+msgid "Jerusalem"
+msgstr "Иерусалим"
+
+msgctxt "content.places.philistia.Name"
+msgid "Philistia"
+msgstr "Филистия"
+
+msgctxt "content.places.philistia.City"
+msgid "Gaza"
+msgstr "Газу"
+
+msgctxt "content.places.syria.Name"
+msgid "Syria"
+msgstr "Сирия"
+
+msgctxt "content.places.syria.City"
+msgid "Damascus"
+msgstr "Дамаск"
+
+msgctxt "content.places.jazira.Name"
+msgid "Jazira"
+msgstr "Джазира"
+
+msgctxt "content.places.jazira.City"
+msgid "Mosul"
+msgstr "Мосул"
+
+msgctxt "content.places.mesopotamia.Name"
+msgid "Mesopotamia"
+msgstr "Месопотамия"
+
+msgctxt "content.places.mesopotamia.City"
+msgid "Baghdad"
+msgstr "Багдад"
+
+msgctxt "content.places.sawad.Name"
+msgid "Sawad"
+msgstr "Савад"
+
+msgctxt "content.places.sawad.City"
+msgid "Kufa"
+msgstr "Куфа"
+
+msgctxt "content.places.lower_mesopotamia.Name"
+msgid "Lower Mesopotamia"
+msgstr "Нижняя Месопотамия"
+
+msgctxt "content.places.lower_mesopotamia.City"
+msgid "Basra"
+msgstr "Басра"
+
+msgctxt "content.places.jibal.Name"
+msgid "Jibal"
+msgstr "Джибаль"
+
+msgctxt "content.places.jibal.City"
+msgid "Isfahān"
+msgstr "Исфахан"
+
+msgctxt "content.places.pomerelia.Name"
+msgid "Pomerelia"
+msgstr "Поморье"
+
+msgctxt "content.places.pomerelia.City"
+msgid "Gdańsk"
+msgstr "Гданьск"
+
+msgctxt "content.places.western_pomerania.Name"
+msgid "Western Pomerania"
+msgstr "Западная Померания"
+
+msgctxt "content.places.western_pomerania.City"
+msgid "Kołobrzeg"
+msgstr "Колобжег"
+
+msgctxt "content.places.obotrite_lands.Name"
+msgid "Obotrite Lands"
+msgstr "Земли ободритов"
+
+msgctxt "content.places.obotrite_lands.City"
+msgid "Roztoc"
+msgstr "Росток"
+
+msgctxt "content.places.greater_poland.Name"
+msgid "Greater Poland"
+msgstr "Великая Польша"
+
+msgctxt "content.places.greater_poland.City"
+msgid "Gniezno"
+msgstr "Гнезно"
+
+msgctxt "content.places.polans.Name"
+msgid "Polans"
+msgstr "Поляне"
+
+msgctxt "content.places.polans.City"
+msgid "Poznań"
+msgstr "Познань"
+
+msgctxt "content.places.mazovia.Name"
+msgid "Mazovia"
+msgstr "Мазовия"
+
+msgctxt "content.places.mazovia.City"
+msgid "Płock"
+msgstr "Плоцк"
+
+msgctxt "content.places.lesser_poland.Name"
+msgid "Lesser Poland"
+msgstr "Малая Польша"
+
+msgctxt "content.places.lesser_poland.City"
+msgid "Kraków"
+msgstr "Краков"
+
+msgctxt "content.places.vistula.Name"
+msgid "Vistula"
+msgstr "Висла"
+
+msgctxt "content.places.vistula.City"
+msgid "Sandomierz"
+msgstr "Сандомир"
+
+msgctxt "content.places.silesia.Name"
+msgid "Silesia"
+msgstr "Силезия"
+
+msgctxt "content.places.silesia.City"
+msgid "Wrocław"
+msgstr "Вроцлав"
+
+msgctxt "content.places.lithuania.Name"
+msgid "Lithuania"
+msgstr "Литва"
+
+msgctxt "content.places.lithuania.City"
+msgid "Vilnius"
+msgstr "Вильнюс"
+
+msgctxt "content.places.lower_daugava.Name"
+msgid "Lower Daugava"
+msgstr "Нижняя Даугава"
+
+msgctxt "content.places.lower_daugava.City"
+msgid "Riga Port"
+msgstr "Рижский порт"
+
+msgctxt "content.places.dvina.Name"
+msgid "Dvina"
+msgstr "Двина"
+
+msgctxt "content.places.dvina.City"
+msgid "Polotsk"
+msgstr "Полоцк"
+
+msgctxt "content.places.berestia.Name"
+msgid "Berestia"
+msgstr "Берестье"
+
+msgctxt "content.places.berestia.City"
+msgid "Brest"
+msgstr "Брест"
+
+msgctxt "content.places.pripyat.Name"
+msgid "Pripyat"
+msgstr "Припять"
+
+msgctxt "content.places.pripyat.City"
+msgid "Turov"
+msgstr "Туров"
+
+msgctxt "content.places.polesia.Name"
+msgid "Polesia"
+msgstr "Полесье"
+
+msgctxt "content.places.polesia.City"
+msgid "Pinsk"
+msgstr "Пинск"
+
+msgctxt "content.places.volhynia.Name"
+msgid "Volhynia"
+msgstr "Волынь"
+
+msgctxt "content.places.volhynia.City"
+msgid "Lutsk"
+msgstr "Луцк"
+
+msgctxt "content.places.podolia.Name"
+msgid "Podolia"
+msgstr "Подолье"
+
+msgctxt "content.places.podolia.City"
+msgid "Medzhybizh"
+msgstr "Меджибож"
+
+msgctxt "content.places.dnieper.Name"
+msgid "Dnieper"
+msgstr "Днепр"
+
+msgctxt "content.places.dnieper.City"
+msgid "Kyiv"
+msgstr "Киев"
+
+msgctxt "content.places.trubizh.Name"
+msgid "Trubizh"
+msgstr "Трубеж"
+
+msgctxt "content.places.trubizh.City"
+msgid "Pereiaslav"
+msgstr "Переяслав"
+
+msgctxt "content.places.porossia.Name"
+msgid "Porossia"
+msgstr "Поросье"
+
+msgctxt "content.places.porossia.City"
+msgid "Korsun"
+msgstr "Корсунь"
+
+msgctxt "content.places.severia.Name"
+msgid "Severia"
+msgstr "Северщина"
+
+msgctxt "content.places.severia.City"
+msgid "Chernigov"
+msgstr "Чернигов"
+
+msgctxt "content.places.upper_dnieper.Name"
+msgid "Upper Dnieper"
+msgstr "Верхний Днепр"
+
+msgctxt "content.places.upper_dnieper.City"
+msgid "Smolensk"
+msgstr "Смоленск"
+
+msgctxt "content.places.peipus.Name"
+msgid "Peipus"
+msgstr "Чудское озеро"
+
+msgctxt "content.places.peipus.City"
+msgid "Pskov"
+msgstr "Псков"
+
+msgctxt "content.places.ilmen.Name"
+msgid "Ilmen"
+msgstr "Ильмень"
+
+msgctxt "content.places.ilmen.City"
+msgid "Novgorod"
+msgstr "Новгород"
+
+msgctxt "content.places.torzhok.Name"
+msgid "Torzhok"
+msgstr "Торжок"
+
+msgctxt "content.places.torzhok.City"
+msgid "Torzhok"
+msgstr "Торжок"
+
+msgctxt "content.places.novosil.Name"
+msgid "Novosil"
+msgstr "Новосиль"
+
+msgctxt "content.places.novosil.City"
+msgid "Novosil"
+msgstr "Новосиль"
+
+msgctxt "content.places.sarkel.Name"
+msgid "Sarkel"
+msgstr "Саркел"
+
+msgctxt "content.places.sarkel.City"
+msgid "Sarkel"
+msgstr "Саркел"
+
+msgctxt "content.places.circassia.Name"
+msgid "Circassia"
+msgstr "Циркасия"
+
+msgctxt "content.places.circassia.City"
+msgid "Tmutarakan"
+msgstr "Тмутаракань"
+
+msgctxt "content.places.mordovia.Name"
+msgid "Mordovia"
+msgstr "Мордовия"
+
+msgctxt "content.places.mordovia.City"
+msgid "Arzamas"
+msgstr "Арзамас"
+
+msgctxt "content.places.zavolochye.Name"
+msgid "Zavolochye"
+msgstr "Заволочье"
+
+msgctxt "content.places.zavolochye.City"
+msgid "Vologda"
+msgstr "Вологда"
+
+msgctxt "content.places.zalesye.Name"
+msgid "Zalesye"
+msgstr "Залесье"
+
+msgctxt "content.places.zalesye.City"
+msgid "Rostov"
+msgstr "Ростов"
+
+msgctxt "content.places.meshchera.Name"
+msgid "Meshchera"
+msgstr "Мещёра"
+
+msgctxt "content.places.meshchera.City"
+msgid "Ryazan"
+msgstr "Рязань"
+
+msgctxt "content.places.volga_bulgaria.Name"
+msgid "Volga Bulgaria"
+msgstr "Волжская Булгария"
+
+msgctxt "content.places.volga_bulgaria.City"
+msgid "Bulgar"
+msgstr "Булгар"
+
+msgctxt "content.places.volgadon_portage.Name"
+msgid "Volga-Don portage"
+msgstr "Волго-Донская переволока"
+
+msgctxt "content.places.volgadon_portage.City"
+msgid "Volga-Don encampment"
+msgstr "Волго-Донская стоянка"
+
+msgctxt "content.places.middle_volga.Name"
+msgid "Middle Volga"
+msgstr "Средняя Волга"
+
+msgctxt "content.places.middle_volga.City"
+msgid "Middle Volga encampment"
+msgstr "Средневолжская стоянка"

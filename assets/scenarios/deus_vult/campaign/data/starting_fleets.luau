@@ -1,0 +1,38 @@
+data:extend({
+    {
+        type = "starting_fleet",
+        id = "eng_fleet_1",
+        faction = "eng",
+        grid_x = 131,
+        grid_y = 107,
+        units = { "cog" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "den_fleet_1",
+        faction = "den",
+        grid_x = 177,
+        grid_y = 67,
+        units = { "longship" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "nor_fleet_1",
+        faction = "nor",
+        grid_x = 86,
+        grid_y = 29,
+        units = { "longship" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "ven_fleet_1",
+        faction = "ven",
+        grid_x = 206,
+        grid_y = 167,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
+})
