@@ -12,3 +12,17 @@ profile.svg
 
 # Time trace
 trace.json
+
+# Visual Studio Code
+.vs/
+
+# Unmoddable assets
+assets/assets.egapkg
+assets/shaders.egspkg
+assets/core/
+assets/scenarios/grand_campaign/
+mods/README.txt
+EULA.txt
+licenses.txt
+RuleOfIronDarkAge.exe
+steam_api64.dll
