@@ -1,0 +1,535 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.buildings.motte_and_bailey.Name"
+msgid "Motte and Bailey"
+msgstr "Деревянно-земляной замок"
+
+msgctxt "content.buildings.motte_and_bailey.Description"
+msgid "A timber and earthwork stronghold that shelters the local garrison."
+msgstr "Деревянно-земляное укрепление, где размещается местный гарнизон."
+
+msgctxt "content.buildings.castle.Name"
+msgid "Castle"
+msgstr "Замок"
+
+msgctxt "content.buildings.castle.Description"
+msgid "A stone stronghold with room for a larger garrison."
+msgstr "Каменная крепость, способная вместить более крупный гарнизон."
+
+msgctxt "content.buildings.fortress.Name"
+msgid "Fortress"
+msgstr "Крепость"
+
+msgctxt "content.buildings.fortress.Description"
+msgid "An extensive fortification built to withstand a prolonged siege."
+msgstr "Мощные укрепления, способные выдержать долгую осаду."
+
+msgctxt "content.buildings.citadel.Name"
+msgid "Citadel"
+msgstr "Цитадель"
+
+msgctxt "content.buildings.citadel.Description"
+msgid "A commanding fortified center for the city and its garrison."
+msgstr "Укреплённый центр города и оплот его гарнизона."
+
+msgctxt "content.buildings.dirt_track.Name"
+msgid "Dirt Track"
+msgstr "Грунтовая дорога"
+
+msgctxt "content.buildings.dirt_track.Description"
+msgid "A worn land route connecting nearby settlements."
+msgstr "Протоптанный путь между соседними поселениями."
+
+msgctxt "content.buildings.maintained_road.Name"
+msgid "Maintained Road"
+msgstr "Ухоженная дорога"
+
+msgctxt "content.buildings.maintained_road.Description"
+msgid "A regularly maintained route for travelers and trade."
+msgstr "Дорога для путников и купцов, которую регулярно приводят в порядок."
+
+msgctxt "content.buildings.metalled_road.Name"
+msgid "Metalled Road"
+msgstr "Щебёночная дорога"
+
+msgctxt "content.buildings.metalled_road.Description"
+msgid "A reinforced road that carries heavier traffic in poor weather."
+msgstr "Усиленное покрытие выдерживает тяжёлые повозки даже в непогоду."
+
+msgctxt "content.buildings.cobbled_road.Name"
+msgid "Cobbled Road"
+msgstr "Мощёная дорога"
+
+msgctxt "content.buildings.cobbled_road.Description"
+msgid "A paved route that supports steady travel and trade."
+msgstr "Мощёный путь для постоянного движения и торговли."
+
+msgctxt "content.buildings.merchants_dock.Name"
+msgid "Merchant's Dock"
+msgstr "Купеческая пристань"
+
+msgctxt "content.buildings.merchants_dock.Description"
+msgid "A small dock for merchants and coastal shipping."
+msgstr "Небольшая пристань для торговцев и прибрежных судов."
+
+msgctxt "content.buildings.port.Name"
+msgid "Port"
+msgstr "Порт"
+
+msgctxt "content.buildings.port.Description"
+msgid "A harbor with facilities for fleets and sea trade."
+msgstr "Гавань с сооружениями для флота и морской торговли."
+
+msgctxt "content.buildings.trade_warf.Name"
+msgid "Trade Warf"
+msgstr "Торговая гавань"
+
+msgctxt "content.buildings.trade_warf.Description"
+msgid "A broad waterfront for busy commercial shipping."
+msgstr "Просторная гавань для оживлённой морской торговли."
+
+msgctxt "content.buildings.peasant_plots.Name"
+msgid "Peasant Plots"
+msgstr "Крестьянские наделы"
+
+msgctxt "content.buildings.peasant_plots.Description"
+msgid "Small cultivated plots that supply the settlement with food."
+msgstr "Небольшие обрабатываемые участки снабжают поселение пищей."
+
+msgctxt "content.buildings.medium_farm.Name"
+msgid "Medium Farm"
+msgstr "Средняя ферма"
+
+msgctxt "content.buildings.medium_farm.Description"
+msgid "Organized fields that support a growing population."
+msgstr "Налаженное земледелие обеспечивает пищей растущее население."
+
+msgctxt "content.buildings.large_farm.Name"
+msgid "Large Farm"
+msgstr "Большая ферма"
+
+msgctxt "content.buildings.large_farm.Description"
+msgid "Extensive farmland worked to supply the city."
+msgstr "Обширные угодья снабжают город продовольствием."
+
+msgctxt "content.buildings.landed_estate.Name"
+msgid "Landed Estate"
+msgstr "Поместье"
+
+msgctxt "content.buildings.landed_estate.Description"
+msgid "A managed estate with substantial cultivated land."
+msgstr "Ухоженное имение с обширными пахотными землями."
+
+msgctxt "content.buildings.royal_estates.Name"
+msgid "Royal Estates"
+msgstr "Королевские имения"
+
+msgctxt "content.buildings.royal_estates.Description"
+msgid "Large crown estates devoted to agricultural production."
+msgstr "Крупные коронные владения для сельского хозяйства."
+
+msgctxt "content.buildings.hawker_stalls.Name"
+msgid "Hawker Stalls"
+msgstr "Торговые лавки"
+
+msgctxt "content.buildings.hawker_stalls.Description"
+msgid "Small stalls where local traders sell everyday goods."
+msgstr "Мелкие торговцы продают здесь товары повседневного спроса."
+
+msgctxt "content.buildings.market_square.Name"
+msgid "Market Square"
+msgstr "Рыночная площадь"
+
+msgctxt "content.buildings.market_square.Description"
+msgid "A central marketplace for regular exchange."
+msgstr "Центральный рынок для постоянной торговли."
+
+msgctxt "content.buildings.mercantile_district.Name"
+msgid "Mercantile District"
+msgstr "Торговый квартал"
+
+msgctxt "content.buildings.mercantile_district.Description"
+msgid "A district of merchants and workshops serving regional trade."
+msgstr "Квартал купцов и мастерских, обслуживающий торговлю области."
+
+msgctxt "content.buildings.grand_district.Name"
+msgid "Grand District"
+msgstr "Большой торговый квартал"
+
+msgctxt "content.buildings.grand_district.Description"
+msgid "A large commercial district drawing traders from afar."
+msgstr "Крупный торговый район, привлекающий купцов издалека."
+
+msgctxt "content.buildings.grand_exchange.Name"
+msgid "Grand Exchange"
+msgstr "Торговая биржа"
+
+msgctxt "content.buildings.grand_exchange.Description"
+msgid "A major exchange for merchants and long-distance trade."
+msgstr "Крупная биржа, где купцы торгуют с дальними землями."
+
+msgctxt "content.buildings.chapel.Name"
+msgid "Chapel"
+msgstr "Часовня"
+
+msgctxt "content.buildings.chapel.Description"
+msgid "A small place of worship serving the local community."
+msgstr "Небольшой храм, где собирается местная община."
+
+msgctxt "content.buildings.church.Name"
+msgid "Church"
+msgstr "Церковь"
+
+msgctxt "content.buildings.church.Description"
+msgid "A parish church for worship and the local clergy."
+msgstr "Приходская церковь, где местное духовенство проводит богослужения."
+
+msgctxt "content.buildings.large_church.Name"
+msgid "Large Church"
+msgstr "Большая церковь"
+
+msgctxt "content.buildings.large_church.Description"
+msgid "A larger church that serves the surrounding district."
+msgstr "Крупная церковь для жителей всей округи."
+
+msgctxt "content.buildings.cathedral.Name"
+msgid "Cathedral"
+msgstr "Собор"
+
+msgctxt "content.buildings.cathedral.Description"
+msgid "A cathedral that anchors religious life across the region."
+msgstr "Собор, центр религиозной жизни области."
+
+msgctxt "content.buildings.grand_cathedral.Name"
+msgid "Grand Cathedral"
+msgstr "Великий собор"
+
+msgctxt "content.buildings.grand_cathedral.Description"
+msgid "A great cathedral that draws clergy and pilgrims from afar."
+msgstr "Величественный собор, привлекающий духовенство и паломников издалека."
+
+msgctxt "content.buildings.orthodox_chapel.Name"
+msgid "Orthodox Chapel"
+msgstr "Православная часовня"
+
+msgctxt "content.buildings.orthodox_chapel.Description"
+msgid "A small place of worship serving the local community."
+msgstr "Небольшой храм, где собирается местная община."
+
+msgctxt "content.buildings.orthodox_church.Name"
+msgid "Orthodox Church"
+msgstr "Православная церковь"
+
+msgctxt "content.buildings.orthodox_church.Description"
+msgid "A parish church for worship and the local clergy."
+msgstr "Приходская церковь, где местное духовенство проводит богослужения."
+
+msgctxt "content.buildings.katholikon.Name"
+msgid "Katholikon"
+msgstr "Кафоликон"
+
+msgctxt "content.buildings.katholikon.Description"
+msgid "A larger church that serves the surrounding district."
+msgstr "Большая церковь для жителей всей округи."
+
+msgctxt "content.buildings.orthodox_cathedral.Name"
+msgid "Orthodox Cathedral"
+msgstr "Православный собор"
+
+msgctxt "content.buildings.orthodox_cathedral.Description"
+msgid "A cathedral that anchors religious life across the region."
+msgstr "Собор, центр религиозной жизни области."
+
+msgctxt "content.buildings.patriarchal_cathedral.Name"
+msgid "Patriarchal Cathedral"
+msgstr "Патриарший собор"
+
+msgctxt "content.buildings.patriarchal_cathedral.Description"
+msgid "A major cathedral and seat of senior clergy."
+msgstr "Главный собор и кафедра высшего духовенства."
+
+msgctxt "content.buildings.sunni_musalla.Name"
+msgid "Sunni Musalla"
+msgstr "Суннитская мусалла"
+
+msgctxt "content.buildings.sunni_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Место общей молитвы рядом с поселением."
+
+msgctxt "content.buildings.shia_musalla.Name"
+msgid "Shia Musalla"
+msgstr "Шиитская мусалла"
+
+msgctxt "content.buildings.shia_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Место общей молитвы рядом с поселением."
+
+msgctxt "content.buildings.mosque.Name"
+msgid "Mosque"
+msgstr "Мечеть"
+
+msgctxt "content.buildings.mosque.Description"
+msgid "A mosque for regular worship and religious instruction."
+msgstr "Мечеть для регулярных молитв и религиозного обучения."
+
+msgctxt "content.buildings.jami_mosque.Name"
+msgid "Jami Mosque"
+msgstr "Соборная мечеть"
+
+msgctxt "content.buildings.jami_mosque.Description"
+msgid "A congregational mosque serving the wider district."
+msgstr "Большая мечеть для всей округи."
+
+msgctxt "content.buildings.great_mosque.Name"
+msgid "Great Mosque"
+msgstr "Великая мечеть"
+
+msgctxt "content.buildings.great_mosque.Description"
+msgid "A major mosque for worship and public gathering."
+msgstr "Главная мечеть для молитв и общих собраний."
+
+msgctxt "content.buildings.grand_mosque.Name"
+msgid "Grand Mosque"
+msgstr "Главная мечеть"
+
+msgctxt "content.buildings.grand_mosque.Description"
+msgid "A prominent center of worship and religious learning."
+msgstr "Важный центр богослужения и религиозного образования."
+
+msgctxt "content.buildings.shrine.Name"
+msgid "Shrine"
+msgstr "Святилище"
+
+msgctxt "content.buildings.shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Местное святилище для поклонения и общих обрядов."
+
+msgctxt "content.buildings.sacred_grove.Name"
+msgid "Sacred Grove"
+msgstr "Священная роща"
+
+msgctxt "content.buildings.sacred_grove.Description"
+msgid "A larger sacred site where neighboring communities gather."
+msgstr "Крупное святилище, где собираются жители соседних общин."
+
+msgctxt "content.buildings.fairground.Name"
+msgid "Fairground"
+msgstr "Ярмарочная площадь"
+
+msgctxt "content.buildings.fairground.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Место народных праздников и состязаний."
+
+msgctxt "content.buildings.tournament_grounds.Name"
+msgid "Tournament Grounds"
+msgstr "Ристалище"
+
+msgctxt "content.buildings.tournament_grounds.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Большая площадка для турниров и зрелищ."
+
+msgctxt "content.buildings.festival_square.Name"
+msgid "Festival Square"
+msgstr "Праздничная площадь"
+
+msgctxt "content.buildings.festival_square.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Место народных праздников и состязаний."
+
+msgctxt "content.buildings.hippodrome.Name"
+msgid "Hippodrome"
+msgstr "Ипподром"
+
+msgctxt "content.buildings.hippodrome.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Большая арена для состязаний и зрелищ."
+
+msgctxt "content.buildings.gathering_ground.Name"
+msgid "Gathering Ground"
+msgstr "Место собраний"
+
+msgctxt "content.buildings.gathering_ground.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Место народных праздников и состязаний."
+
+msgctxt "content.buildings.feasting_hall.Name"
+msgid "Feasting Hall"
+msgstr "Пиршественный зал"
+
+msgctxt "content.buildings.feasting_hall.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Место общих пиров, праздников и состязаний."
+
+msgctxt "content.buildings.maydan.Name"
+msgid "Maydan"
+msgstr "Майдан"
+
+msgctxt "content.buildings.maydan.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Большая площадь для состязаний и зрелищ."
+
+msgctxt "content.buildings.gathering_camp.Name"
+msgid "Gathering Camp"
+msgstr "Общий стан"
+
+msgctxt "content.buildings.gathering_camp.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Место народных праздников и состязаний."
+
+msgctxt "content.buildings.bathhouse.Name"
+msgid "Bathhouse"
+msgstr "Баня"
+
+msgctxt "content.buildings.bathhouse.Description"
+msgid "A place for bathing and everyday public hygiene."
+msgstr "Баня, где жители могут помыться и позаботиться о чистоте."
+
+msgctxt "content.buildings.infirmary.Name"
+msgid "Infirmary"
+msgstr "Лечебница"
+
+msgctxt "content.buildings.infirmary.Description"
+msgid "A small facility for treating illness and injury."
+msgstr "Небольшое учреждение для лечения болезней и ран."
+
+msgctxt "content.buildings.hospital.Name"
+msgid "Hospital"
+msgstr "Больница"
+
+msgctxt "content.buildings.hospital.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Крупное учреждение для длительного ухода за больными."
+
+msgctxt "content.buildings.public_bath.Name"
+msgid "Public Bath"
+msgstr "Общественные бани"
+
+msgctxt "content.buildings.public_bath.Description"
+msgid "A place for bathing and everyday public hygiene."
+msgstr "Баня, где жители могут помыться и позаботиться о чистоте."
+
+msgctxt "content.buildings.xenon.Name"
+msgid "Xenon"
+msgstr "Ксенон"
+
+msgctxt "content.buildings.xenon.Description"
+msgid "A house that offers care and shelter to the sick."
+msgstr "Приют, где больные получают уход и кров."
+
+msgctxt "content.buildings.nosokomeion.Name"
+msgid "Nosokomeion"
+msgstr "Носокомий"
+
+msgctxt "content.buildings.nosokomeion.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Крупное учреждение для длительного ухода за больными."
+
+msgctxt "content.buildings.hammam.Name"
+msgid "Hammam"
+msgstr "Хаммам"
+
+msgctxt "content.buildings.hammam.Description"
+msgid "A communal bath that supports everyday public hygiene."
+msgstr "Общественная баня для повседневной гигиены."
+
+msgctxt "content.buildings.bimaristan.Name"
+msgid "Bimaristan"
+msgstr "Бимаристан"
+
+msgctxt "content.buildings.bimaristan.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Крупная больница для длительного ухода за больными."
+
+msgctxt "content.buildings.hospice.Name"
+msgid "Hospice"
+msgstr "Приют"
+
+msgctxt "content.buildings.hospice.Description"
+msgid "A house that offers care and shelter to the sick."
+msgstr "Место, где больные получают уход и кров."
+
+msgctxt "content.buildings.healers_tent.Name"
+msgid "Healer's Tent"
+msgstr "Шатёр целителя"
+
+msgctxt "content.buildings.healers_tent.Description"
+msgid "A local place where healers treat illness and injury."
+msgstr "Местные целители лечат здесь болезни и раны."
+
+msgctxt "content.buildings.healing_camp.Name"
+msgid "Healing Camp"
+msgstr "Лагерь целителей"
+
+msgctxt "content.buildings.healing_camp.Description"
+msgid "A camp where healers care for the sick and injured."
+msgstr "Здесь целители ухаживают за больными и ранеными."
+
+msgctxt "content.buildings.monastic_school.Name"
+msgid "Monastic School"
+msgstr "Монастырская школа"
+
+msgctxt "content.buildings.monastic_school.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "Школа, где обучают грамоте и основам веры."
+
+msgctxt "content.buildings.university.Name"
+msgid "University"
+msgstr "Университет"
+
+msgctxt "content.buildings.university.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Заведение для углублённого обучения и научных занятий."
+
+msgctxt "content.buildings.academy.Name"
+msgid "Academy"
+msgstr "Академия"
+
+msgctxt "content.buildings.academy.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Заведение для углублённого обучения и научных занятий."
+
+msgctxt "content.buildings.madrasa.Name"
+msgid "Madrasa"
+msgstr "Медресе"
+
+msgctxt "content.buildings.madrasa.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "Школа, где обучают грамоте и основам веры."
+
+msgctxt "content.buildings.higher_madrasa.Name"
+msgid "Higher Madrasa"
+msgstr "Высшее медресе"
+
+msgctxt "content.buildings.higher_madrasa.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Заведение для углублённого обучения и научных занятий."
+
+msgctxt "content.buildings.shrine_school.Name"
+msgid "Shrine School"
+msgstr "Школа при святилище"
+
+msgctxt "content.buildings.shrine_school.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "Школа, где обучают грамоте и основам веры."
+
+msgctxt "content.buildings.house_of_learning.Name"
+msgid "House of Learning"
+msgstr "Дом учения"
+
+msgctxt "content.buildings.house_of_learning.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Заведение для углублённого обучения и научных занятий."
+
+msgctxt "content.buildings.armorsmith.Name"
+msgid "Armorsmith"
+msgstr "Бронник"
+
+msgctxt "content.buildings.armorsmith.Description"
+msgid "A forge that outfits new recruits with better armor."
+msgstr "Кузница, снаряжающая новобранцев более прочными доспехами."

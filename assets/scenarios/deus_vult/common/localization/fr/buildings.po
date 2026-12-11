@@ -1,0 +1,535 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgctxt "content.buildings.motte_and_bailey.Name"
+msgid "Motte and Bailey"
+msgstr "Motte castrale"
+
+msgctxt "content.buildings.motte_and_bailey.Description"
+msgid "A timber and earthwork stronghold that shelters the local garrison."
+msgstr "Fortification de terre et de bois qui abrite la garnison locale."
+
+msgctxt "content.buildings.castle.Name"
+msgid "Castle"
+msgstr "Château"
+
+msgctxt "content.buildings.castle.Description"
+msgid "A stone stronghold with room for a larger garrison."
+msgstr "Place forte en pierre pouvant accueillir une garnison plus nombreuse."
+
+msgctxt "content.buildings.fortress.Name"
+msgid "Fortress"
+msgstr "Forteresse"
+
+msgctxt "content.buildings.fortress.Description"
+msgid "An extensive fortification built to withstand a prolonged siege."
+msgstr "Vaste ouvrage défensif conçu pour résister à un long siège."
+
+msgctxt "content.buildings.citadel.Name"
+msgid "Citadel"
+msgstr "Citadelle"
+
+msgctxt "content.buildings.citadel.Description"
+msgid "A commanding fortified center for the city and its garrison."
+msgstr "Centre fortifié dominant la ville et protégeant sa garnison."
+
+msgctxt "content.buildings.dirt_track.Name"
+msgid "Dirt Track"
+msgstr "Chemin de terre"
+
+msgctxt "content.buildings.dirt_track.Description"
+msgid "A worn land route connecting nearby settlements."
+msgstr "Voie de terre battue reliant les localités voisines."
+
+msgctxt "content.buildings.maintained_road.Name"
+msgid "Maintained Road"
+msgstr "Route entretenue"
+
+msgctxt "content.buildings.maintained_road.Description"
+msgid "A regularly maintained route for travelers and trade."
+msgstr "Route régulièrement entretenue pour les voyageurs et le commerce."
+
+msgctxt "content.buildings.metalled_road.Name"
+msgid "Metalled Road"
+msgstr "Route empierrée"
+
+msgctxt "content.buildings.metalled_road.Description"
+msgid "A reinforced road that carries heavier traffic in poor weather."
+msgstr "Route renforcée pouvant supporter un trafic plus important, même par mauvais temps."
+
+msgctxt "content.buildings.cobbled_road.Name"
+msgid "Cobbled Road"
+msgstr "Route pavée"
+
+msgctxt "content.buildings.cobbled_road.Description"
+msgid "A paved route that supports steady travel and trade."
+msgstr "Route pavée assurant des déplacements et un commerce réguliers."
+
+msgctxt "content.buildings.merchants_dock.Name"
+msgid "Merchant's Dock"
+msgstr "Quai des marchands"
+
+msgctxt "content.buildings.merchants_dock.Description"
+msgid "A small dock for merchants and coastal shipping."
+msgstr "Petit quai pour les marchands et le cabotage."
+
+msgctxt "content.buildings.port.Name"
+msgid "Port"
+msgstr "Port"
+
+msgctxt "content.buildings.port.Description"
+msgid "A harbor with facilities for fleets and sea trade."
+msgstr "Port équipé pour les flottes et le commerce maritime."
+
+msgctxt "content.buildings.trade_warf.Name"
+msgid "Trade Warf"
+msgstr "Quai commercial"
+
+msgctxt "content.buildings.trade_warf.Description"
+msgid "A broad waterfront for busy commercial shipping."
+msgstr "Vaste quai accueillant un trafic marchand intense."
+
+msgctxt "content.buildings.peasant_plots.Name"
+msgid "Peasant Plots"
+msgstr "Parcelles paysannes"
+
+msgctxt "content.buildings.peasant_plots.Description"
+msgid "Small cultivated plots that supply the settlement with food."
+msgstr "Petites parcelles cultivées qui nourrissent la population locale."
+
+msgctxt "content.buildings.medium_farm.Name"
+msgid "Medium Farm"
+msgstr "Ferme moyenne"
+
+msgctxt "content.buildings.medium_farm.Description"
+msgid "Organized fields that support a growing population."
+msgstr "Champs organisés qui nourrissent une population croissante."
+
+msgctxt "content.buildings.large_farm.Name"
+msgid "Large Farm"
+msgstr "Grande ferme"
+
+msgctxt "content.buildings.large_farm.Description"
+msgid "Extensive farmland worked to supply the city."
+msgstr "Vastes terres agricoles cultivées pour approvisionner la ville."
+
+msgctxt "content.buildings.landed_estate.Name"
+msgid "Landed Estate"
+msgstr "Domaine foncier"
+
+msgctxt "content.buildings.landed_estate.Description"
+msgid "A managed estate with substantial cultivated land."
+msgstr "Domaine administré comprenant de vastes terres cultivées."
+
+msgctxt "content.buildings.royal_estates.Name"
+msgid "Royal Estates"
+msgstr "Domaines royaux"
+
+msgctxt "content.buildings.royal_estates.Description"
+msgid "Large crown estates devoted to agricultural production."
+msgstr "Grands domaines de la couronne consacrés à l'agriculture."
+
+msgctxt "content.buildings.hawker_stalls.Name"
+msgid "Hawker Stalls"
+msgstr "Échoppes"
+
+msgctxt "content.buildings.hawker_stalls.Description"
+msgid "Small stalls where local traders sell everyday goods."
+msgstr "Petites échoppes où les marchands locaux vendent des biens courants."
+
+msgctxt "content.buildings.market_square.Name"
+msgid "Market Square"
+msgstr "Place du marché"
+
+msgctxt "content.buildings.market_square.Description"
+msgid "A central marketplace for regular exchange."
+msgstr "Place centrale où marchands et habitants viennent faire leurs échanges."
+
+msgctxt "content.buildings.mercantile_district.Name"
+msgid "Mercantile District"
+msgstr "Quartier marchand"
+
+msgctxt "content.buildings.mercantile_district.Description"
+msgid "A district of merchants and workshops serving regional trade."
+msgstr "Quartier de marchands et d'ateliers au service du commerce régional."
+
+msgctxt "content.buildings.grand_district.Name"
+msgid "Grand District"
+msgstr "Grand quartier"
+
+msgctxt "content.buildings.grand_district.Description"
+msgid "A large commercial district drawing traders from afar."
+msgstr "Vaste quartier commercial attirant des marchands venus de loin."
+
+msgctxt "content.buildings.grand_exchange.Name"
+msgid "Grand Exchange"
+msgstr "Grande halle"
+
+msgctxt "content.buildings.grand_exchange.Description"
+msgid "A major exchange for merchants and long-distance trade."
+msgstr "Haut lieu d'échanges pour les marchands et le commerce au long cours."
+
+msgctxt "content.buildings.chapel.Name"
+msgid "Chapel"
+msgstr "Chapelle"
+
+msgctxt "content.buildings.chapel.Description"
+msgid "A small place of worship serving the local community."
+msgstr "Petit lieu de culte pour la communauté locale."
+
+msgctxt "content.buildings.church.Name"
+msgid "Church"
+msgstr "Église"
+
+msgctxt "content.buildings.church.Description"
+msgid "A parish church for worship and the local clergy."
+msgstr "Église paroissiale accueillant les fidèles et le clergé local."
+
+msgctxt "content.buildings.large_church.Name"
+msgid "Large Church"
+msgstr "Grande église"
+
+msgctxt "content.buildings.large_church.Description"
+msgid "A larger church that serves the surrounding district."
+msgstr "Grande église desservant les environs."
+
+msgctxt "content.buildings.cathedral.Name"
+msgid "Cathedral"
+msgstr "Cathédrale"
+
+msgctxt "content.buildings.cathedral.Description"
+msgid "A cathedral that anchors religious life across the region."
+msgstr "Cathédrale au cœur de la vie religieuse de la région."
+
+msgctxt "content.buildings.grand_cathedral.Name"
+msgid "Grand Cathedral"
+msgstr "Grande cathédrale"
+
+msgctxt "content.buildings.grand_cathedral.Description"
+msgid "A great cathedral that draws clergy and pilgrims from afar."
+msgstr "Grande cathédrale attirant clercs et pèlerins venus de loin."
+
+msgctxt "content.buildings.orthodox_chapel.Name"
+msgid "Orthodox Chapel"
+msgstr "Chapelle orthodoxe"
+
+msgctxt "content.buildings.orthodox_chapel.Description"
+msgid "A small place of worship serving the local community."
+msgstr "Petit lieu de culte pour la communauté locale."
+
+msgctxt "content.buildings.orthodox_church.Name"
+msgid "Orthodox Church"
+msgstr "Église orthodoxe"
+
+msgctxt "content.buildings.orthodox_church.Description"
+msgid "A parish church for worship and the local clergy."
+msgstr "Église paroissiale accueillant les fidèles et le clergé local."
+
+msgctxt "content.buildings.katholikon.Name"
+msgid "Katholikon"
+msgstr "Catholicon"
+
+msgctxt "content.buildings.katholikon.Description"
+msgid "A larger church that serves the surrounding district."
+msgstr "Grande église desservant les environs."
+
+msgctxt "content.buildings.orthodox_cathedral.Name"
+msgid "Orthodox Cathedral"
+msgstr "Cathédrale orthodoxe"
+
+msgctxt "content.buildings.orthodox_cathedral.Description"
+msgid "A cathedral that anchors religious life across the region."
+msgstr "Cathédrale au cœur de la vie religieuse de la région."
+
+msgctxt "content.buildings.patriarchal_cathedral.Name"
+msgid "Patriarchal Cathedral"
+msgstr "Cathédrale patriarcale"
+
+msgctxt "content.buildings.patriarchal_cathedral.Description"
+msgid "A major cathedral and seat of senior clergy."
+msgstr "Grande cathédrale servant de siège au haut clergé."
+
+msgctxt "content.buildings.sunni_musalla.Name"
+msgid "Sunni Musalla"
+msgstr "Musallā sunnique"
+
+msgctxt "content.buildings.sunni_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Lieu de prière collective proche de la localité."
+
+msgctxt "content.buildings.shia_musalla.Name"
+msgid "Shia Musalla"
+msgstr "Musallā chiite"
+
+msgctxt "content.buildings.shia_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Lieu de prière collective proche de la localité."
+
+msgctxt "content.buildings.mosque.Name"
+msgid "Mosque"
+msgstr "Mosquée"
+
+msgctxt "content.buildings.mosque.Description"
+msgid "A mosque for regular worship and religious instruction."
+msgstr "Mosquée accueillant les prières régulières et l'enseignement religieux."
+
+msgctxt "content.buildings.jami_mosque.Name"
+msgid "Jami Mosque"
+msgstr "Mosquée du vendredi"
+
+msgctxt "content.buildings.jami_mosque.Description"
+msgid "A congregational mosque serving the wider district."
+msgstr "Mosquée du vendredi desservant les environs."
+
+msgctxt "content.buildings.great_mosque.Name"
+msgid "Great Mosque"
+msgstr "Grande mosquée"
+
+msgctxt "content.buildings.great_mosque.Description"
+msgid "A major mosque for worship and public gathering."
+msgstr "Grande mosquée pour la prière et les rassemblements publics."
+
+msgctxt "content.buildings.grand_mosque.Name"
+msgid "Grand Mosque"
+msgstr "Mosquée monumentale"
+
+msgctxt "content.buildings.grand_mosque.Description"
+msgid "A prominent center of worship and religious learning."
+msgstr "Grand centre de prière et d'enseignement religieux."
+
+msgctxt "content.buildings.shrine.Name"
+msgid "Shrine"
+msgstr "Sanctuaire"
+
+msgctxt "content.buildings.shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Lieu de culte et de rites pour la communauté locale."
+
+msgctxt "content.buildings.sacred_grove.Name"
+msgid "Sacred Grove"
+msgstr "Bois sacré"
+
+msgctxt "content.buildings.sacred_grove.Description"
+msgid "A larger sacred site where neighboring communities gather."
+msgstr "Grand site sacré où se réunissent les communautés voisines."
+
+msgctxt "content.buildings.fairground.Name"
+msgid "Fairground"
+msgstr "Champ de foire"
+
+msgctxt "content.buildings.fairground.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Lieu de rassemblement pour les fêtes et les concours publics."
+
+msgctxt "content.buildings.tournament_grounds.Name"
+msgid "Tournament Grounds"
+msgstr "Lices de tournoi"
+
+msgctxt "content.buildings.tournament_grounds.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Vaste enceinte accueillant des concours organisés et des spectacles."
+
+msgctxt "content.buildings.festival_square.Name"
+msgid "Festival Square"
+msgstr "Place des fêtes"
+
+msgctxt "content.buildings.festival_square.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Lieu de rassemblement pour les fêtes et les concours publics."
+
+msgctxt "content.buildings.hippodrome.Name"
+msgid "Hippodrome"
+msgstr "Hippodrome"
+
+msgctxt "content.buildings.hippodrome.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Vaste enceinte accueillant des concours organisés et des spectacles."
+
+msgctxt "content.buildings.gathering_ground.Name"
+msgid "Gathering Ground"
+msgstr "Lieu de rassemblement"
+
+msgctxt "content.buildings.gathering_ground.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Lieu de rassemblement pour les fêtes et les concours publics."
+
+msgctxt "content.buildings.feasting_hall.Name"
+msgid "Feasting Hall"
+msgstr "Salle des banquets"
+
+msgctxt "content.buildings.feasting_hall.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Lieu de rassemblement pour les fêtes et les concours publics."
+
+msgctxt "content.buildings.maydan.Name"
+msgid "Maydan"
+msgstr "Maydan"
+
+msgctxt "content.buildings.maydan.Description"
+msgid "A large venue for organized contests and public spectacle."
+msgstr "Vaste enceinte accueillant des concours organisés et des spectacles."
+
+msgctxt "content.buildings.gathering_camp.Name"
+msgid "Gathering Camp"
+msgstr "Campement des fêtes"
+
+msgctxt "content.buildings.gathering_camp.Description"
+msgid "A gathering place for public festivals and contests."
+msgstr "Lieu de rassemblement pour les fêtes et les concours publics."
+
+msgctxt "content.buildings.bathhouse.Name"
+msgid "Bathhouse"
+msgstr "Étuves"
+
+msgctxt "content.buildings.bathhouse.Description"
+msgid "A place for bathing and everyday public hygiene."
+msgstr "Lieu de bains contribuant à l'hygiène publique quotidienne."
+
+msgctxt "content.buildings.infirmary.Name"
+msgid "Infirmary"
+msgstr "Infirmerie"
+
+msgctxt "content.buildings.infirmary.Description"
+msgid "A small facility for treating illness and injury."
+msgstr "Petit établissement où l'on soigne maladies et blessures."
+
+msgctxt "content.buildings.hospital.Name"
+msgid "Hospital"
+msgstr "Hôpital"
+
+msgctxt "content.buildings.hospital.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Grand établissement offrant des soins médicaux suivis."
+
+msgctxt "content.buildings.public_bath.Name"
+msgid "Public Bath"
+msgstr "Bains publics"
+
+msgctxt "content.buildings.public_bath.Description"
+msgid "A place for bathing and everyday public hygiene."
+msgstr "Lieu de bains contribuant à l'hygiène publique quotidienne."
+
+msgctxt "content.buildings.xenon.Name"
+msgid "Xenon"
+msgstr "Xénon"
+
+msgctxt "content.buildings.xenon.Description"
+msgid "A house that offers care and shelter to the sick."
+msgstr "Maison qui soigne et abrite les malades."
+
+msgctxt "content.buildings.nosokomeion.Name"
+msgid "Nosokomeion"
+msgstr "Nosokoméion"
+
+msgctxt "content.buildings.nosokomeion.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Grand établissement offrant des soins médicaux suivis."
+
+msgctxt "content.buildings.hammam.Name"
+msgid "Hammam"
+msgstr "Hammam"
+
+msgctxt "content.buildings.hammam.Description"
+msgid "A communal bath that supports everyday public hygiene."
+msgstr "Bains collectifs contribuant à l'hygiène publique quotidienne."
+
+msgctxt "content.buildings.bimaristan.Name"
+msgid "Bimaristan"
+msgstr "Bimaristan"
+
+msgctxt "content.buildings.bimaristan.Description"
+msgid "A larger institution for sustained medical care."
+msgstr "Grand établissement offrant des soins médicaux suivis."
+
+msgctxt "content.buildings.hospice.Name"
+msgid "Hospice"
+msgstr "Hospice"
+
+msgctxt "content.buildings.hospice.Description"
+msgid "A house that offers care and shelter to the sick."
+msgstr "Maison qui soigne et abrite les malades."
+
+msgctxt "content.buildings.healers_tent.Name"
+msgid "Healer's Tent"
+msgstr "Tente des guérisseurs"
+
+msgctxt "content.buildings.healers_tent.Description"
+msgid "A local place where healers treat illness and injury."
+msgstr "Lieu où les guérisseurs locaux soignent maladies et blessures."
+
+msgctxt "content.buildings.healing_camp.Name"
+msgid "Healing Camp"
+msgstr "Camp de soins"
+
+msgctxt "content.buildings.healing_camp.Description"
+msgid "A camp where healers care for the sick and injured."
+msgstr "Camp où les guérisseurs prennent soin des malades et des blessés."
+
+msgctxt "content.buildings.monastic_school.Name"
+msgid "Monastic School"
+msgstr "École monastique"
+
+msgctxt "content.buildings.monastic_school.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "École où l'on apprend à lire et où l'on reçoit un enseignement religieux."
+
+msgctxt "content.buildings.university.Name"
+msgid "University"
+msgstr "Université"
+
+msgctxt "content.buildings.university.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Établissement consacré aux hautes études et à l'érudition."
+
+msgctxt "content.buildings.academy.Name"
+msgid "Academy"
+msgstr "Académie"
+
+msgctxt "content.buildings.academy.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Établissement consacré aux hautes études et à l'érudition."
+
+msgctxt "content.buildings.madrasa.Name"
+msgid "Madrasa"
+msgstr "Médersa"
+
+msgctxt "content.buildings.madrasa.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "École où l'on apprend à lire et où l'on reçoit un enseignement religieux."
+
+msgctxt "content.buildings.higher_madrasa.Name"
+msgid "Higher Madrasa"
+msgstr "Grande médersa"
+
+msgctxt "content.buildings.higher_madrasa.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Établissement consacré aux hautes études et à l'érudition."
+
+msgctxt "content.buildings.shrine_school.Name"
+msgid "Shrine School"
+msgstr "École du sanctuaire"
+
+msgctxt "content.buildings.shrine_school.Description"
+msgid "A school that teaches reading and religious learning."
+msgstr "École où l'on apprend à lire et où l'on reçoit un enseignement religieux."
+
+msgctxt "content.buildings.house_of_learning.Name"
+msgid "House of Learning"
+msgstr "Maison du savoir"
+
+msgctxt "content.buildings.house_of_learning.Description"
+msgid "An institution for advanced study and scholarship."
+msgstr "Établissement consacré aux hautes études et à l'érudition."
+
+msgctxt "content.buildings.armorsmith.Name"
+msgid "Armorsmith"
+msgstr "Forge d'armures"
+
+msgctxt "content.buildings.armorsmith.Description"
+msgid "A forge that outfits new recruits with better armor."
+msgstr "Forge qui dote les nouvelles recrues de meilleures armures."
