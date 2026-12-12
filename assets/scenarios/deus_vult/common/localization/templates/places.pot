@@ -1190,6 +1190,62 @@ msgctxt "content.places.kartli.City"
 msgid "Tbilisi"
 msgstr ""
 
+msgctxt "content.places.shirvan.Name"
+msgid "Shirvan"
+msgstr ""
+
+msgctxt "content.places.shirvan.City"
+msgid "Derbent"
+msgstr ""
+
+msgctxt "content.places.cilicia.Name"
+msgid "Cilicia"
+msgstr ""
+
+msgctxt "content.places.cilicia.City"
+msgid "Sis"
+msgstr ""
+
+msgctxt "content.places.armenia.Name"
+msgid "Armenia"
+msgstr ""
+
+msgctxt "content.places.armenia.City"
+msgid "Yerevan"
+msgstr ""
+
+msgctxt "content.places.azerbaijan.Name"
+msgid "Azarbaykan"
+msgstr ""
+
+msgctxt "content.places.azerbaijan.City"
+msgid "Ardabil"
+msgstr ""
+
+msgctxt "content.places.qazvin.Name"
+msgid "Qazvin"
+msgstr ""
+
+msgctxt "content.places.qazvin.City"
+msgid "Qazvin"
+msgstr ""
+
+msgctxt "content.places.rayy.Name"
+msgid "Rayy"
+msgstr ""
+
+msgctxt "content.places.rayy.City"
+msgid "Rayy"
+msgstr ""
+
+msgctxt "content.places.yazd.Name"
+msgid "Yazd"
+msgstr ""
+
+msgctxt "content.places.yazd.City"
+msgid "Yazd"
+msgstr ""
+
 msgctxt "content.places.morocco.Name"
 msgid "Morocco"
 msgstr ""

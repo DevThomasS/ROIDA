@@ -349,3 +349,27 @@ msgstr "Oman"
 msgctxt "content.factions.oma.Description"
 msgid "Oman is a maritime Muslim power on the southeastern Arabian coast. Its ports command the entrance to the Persian Gulf and the Indian Ocean trade routes, while Ibadi traditions and tribal alliances shape its unique political character."
 msgstr "L'Oman est une puissance maritime musulmane sur la côte sud-est de l'Arabie. Ses ports dominent l'entrée du golfe Persique et les routes commerciales de l'océan Indien, tandis que les traditions ibadites et les alliances tribales façonnent son caractère politique unique."
+
+msgctxt "content.factions.aba.Name"
+msgid "Abbasid Caliphate"
+msgstr "Califat abbasside"
+
+msgctxt "content.factions.aba.Description"
+msgid "The Abbasid Caliphate rules from Baghdad, seat of the Islamic world's greatest libraries and observatories. Though the Seljuk sultains hold the sword, the caliph's spiritual authority still commands loyalty across the Muslim world, and the House of Wisdom's legacy endures in the scholars, poets, and merchants who flow through the Tigris."
+msgstr "Le Califat abbasside règne depuis Bagdad, siège des plus grandes bibliothèques et observatoires du monde islamique. Bien que les sultans seldjoukides détiennent l'épée, l'autorité spirituelle du calife commande encore la loyauté à travers le monde musulman, et l'héritage de la Maison de la Sagesse perdure chez les savants, poètes et marchands qui affluent par le Tigre."
+
+msgctxt "content.factions.arm.Name"
+msgid "Armenia"
+msgstr "Arménie"
+
+msgctxt "content.factions.arm.Description"
+msgid "Driven from the Armenian Highlands by the Seljuk conquest, the Armenians have rebuilt their realm in the mountain passes of Cilicia. Small in territory but fierce in pride, they serve as a Christian buffer between the Byzantine Empire and the Seljuk heartland — a kingdom that has survived by outlasting every empire that tried to swallow it."
+msgstr "Chassés des hautes terres arméniennes par la conquête seldjoukide, les Arméniens ont reconstruit leur royaume dans les cols montagneux de Cilicie. Peu étendus mais ardents de fierté, ils servent de tampon chrétien entre l'Empire byzantin et le cœur du territoire seldjoukide — un royaume qui a survécu à chaque empire qui a tenté de l'avaler."
+
+msgctxt "content.factions.grg.Name"
+msgid "Georgia"
+msgstr "Géorgie"
+
+msgctxt "content.factions.grg.Description"
+msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
+msgstr "Sous la couronne des Bagrationides, la Géorgie a secoué le joug seldjoukide et se dresse comme la puissance chrétienne dominante du Caucase. Son roi commande une armée réformée et la loyauté des seigneurs cavaliers kumanes, et ses marchands et moines portent l'influence géorgienne de la mer Noire jusqu'à la Route de la Soie. Un âge d'or des lettres, du droit et des armes a commencé."

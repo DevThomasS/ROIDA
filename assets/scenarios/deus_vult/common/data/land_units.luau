@@ -725,7 +725,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_fat",
         template = "spearmen",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "spearman_eastern",
         armour_upgrade_visuals = { mail = "spearman_upgraded_eastern" },
         loadouts = {
@@ -1131,7 +1131,7 @@ data:extend({
         id = "halberdiers_fat",
         template = "halberdiers",
         icon_path = "common/cards/units/halberdier_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "halberdier_eastern",
         armour_upgrade_visuals = { mail = "halberdier_upgraded_eastern" },
     },
@@ -1461,7 +1461,7 @@ data:extend({
         id = "men_at_arms_dm_fat",
         template = "men_at_arms_dm",
         icon_path = "common/cards/units/men_at_arms_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "men_at_arms_dm_eastern",
         loadouts = {
             {
@@ -1850,7 +1850,7 @@ data:extend({
         id = "knights_dm_fat",
         template = "knights_dm",
         icon_path = "common/cards/units/dismounted_knight_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "knight_dm_eastern",
         armour_upgrade_visuals = { mail = "knight_dm_upgraded_eastern" },
     },
@@ -2042,7 +2042,7 @@ data:extend({
         id = "two_handed_swordsmen_fat",
         template = "two_handed_swordsmen",
         icon_path = "common/cards/units/two_handed_swordsman_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "two_handed_swordsman_eastern",
         armour_upgrade_visuals = { mail = "two_handed_swordsman_upgraded_eastern" },
     },
@@ -2381,7 +2381,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_fat",
         template = "longbowmen",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "longbowman_eastern",
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
@@ -2918,7 +2918,7 @@ data:extend({
         id = "crossbowmen_fat",
         template = "crossbowmen",
         icon_path = "common/cards/units/crossbowman_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "crossbowman_eastern",
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
@@ -3491,7 +3491,7 @@ data:extend({
         id = "men_at_arms_fat",
         template = "men_at_arms",
         icon_path = "common/cards/units/mounted_men_at_arms_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "mounted_men_at_arms_eastern",
         loadouts = {
             {
@@ -4022,7 +4022,7 @@ data:extend({
         id = "knights_fat",
         template = "knights",
         icon_path = "common/cards/units/mounted_knight_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "mounted_knight_eastern",
         armour_upgrade_visuals = { mail = "mounted_knight_eastern_upgraded" },
         loadouts = {
@@ -4448,7 +4448,7 @@ data:extend({
         id = "bodyguards_fat",
         template = "bodyguards",
         icon_path = "common/cards/units/bodyguard_eastern.png",
-        factions = { "fat", "mak", "eth", "dam", "yem", "oma" },
+        factions = { "fat", "aba", "arm", "grg", "mak", "eth", "dam", "yem", "oma" },
         unit_visual = "mounted_knight_eastern",
         armour_upgrade_visuals = { mail = "mounted_knight_eastern_upgraded" },
         loadouts = {

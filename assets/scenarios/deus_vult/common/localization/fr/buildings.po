@@ -78,11 +78,11 @@ msgctxt "content.buildings.merchants_dock.Description"
 msgid "A small dock for merchants and coastal shipping."
 msgstr "Petit quai pour les marchands et le cabotage."
 
-msgctxt "content.buildings.prt.Name"
+msgctxt "content.buildings.port.Name"
 msgid "Port"
 msgstr "Port"
 
-msgctxt "content.buildings.prt.Description"
+msgctxt "content.buildings.port.Description"
 msgid "A harbor with facilities for fleets and sea trade."
 msgstr "Port équipé pour les flottes et le commerce maritime."
 
@@ -174,83 +174,123 @@ msgctxt "content.buildings.grand_exchange.Description"
 msgid "A major exchange for merchants and long-distance trade."
 msgstr "Haut lieu d'échanges pour les marchands et le commerce au long cours."
 
-msgctxt "content.buildings.chapel.Name"
-msgid "Chapel"
-msgstr "Chapelle"
+msgctxt "content.buildings.christian_latin_chapel.Name"
+msgid "Latin Chapel"
+msgstr "Chapelle latine"
 
-msgctxt "content.buildings.chapel.Description"
+msgctxt "content.buildings.christian_latin_chapel.Description"
 msgid "A small place of worship serving the local community."
 msgstr "Petit lieu de culte pour la communauté locale."
 
-msgctxt "content.buildings.church.Name"
-msgid "Church"
-msgstr "Église"
+msgctxt "content.buildings.christian_latin_church.Name"
+msgid "Latin Church"
+msgstr "Église latine"
 
-msgctxt "content.buildings.church.Description"
+msgctxt "content.buildings.christian_latin_church.Description"
 msgid "A parish church for worship and the local clergy."
 msgstr "Église paroissiale accueillant les fidèles et le clergé local."
 
-msgctxt "content.buildings.large_church.Name"
-msgid "Large Church"
-msgstr "Grande église"
+msgctxt "content.buildings.christian_latin_large_church.Name"
+msgid "Latin Large Church"
+msgstr "Grande église latine"
 
-msgctxt "content.buildings.large_church.Description"
+msgctxt "content.buildings.christian_latin_large_church.Description"
 msgid "A larger church that serves the surrounding district."
 msgstr "Grande église desservant les environs."
 
-msgctxt "content.buildings.cathedral.Name"
-msgid "Cathedral"
-msgstr "Cathédrale"
+msgctxt "content.buildings.christian_latin_cathedral.Name"
+msgid "Latin Cathedral"
+msgstr "Cathédrale latine"
 
-msgctxt "content.buildings.cathedral.Description"
+msgctxt "content.buildings.christian_latin_cathedral.Description"
 msgid "A cathedral that anchors religious life across the region."
 msgstr "Cathédrale au cœur de la vie religieuse de la région."
 
-msgctxt "content.buildings.grand_cathedral.Name"
-msgid "Grand Cathedral"
-msgstr "Grande cathédrale"
+msgctxt "content.buildings.christian_latin_grand_cathedral.Name"
+msgid "Latin Grand Cathedral"
+msgstr "Grande cathédrale latine"
 
-msgctxt "content.buildings.grand_cathedral.Description"
+msgctxt "content.buildings.christian_latin_grand_cathedral.Description"
 msgid "A great cathedral that draws clergy and pilgrims from afar."
 msgstr "Grande cathédrale attirant clercs et pèlerins venus de loin."
 
 msgctxt "content.buildings.christian_byzantine_chapel.Name"
-msgid "christian_byzantine Chapel"
-msgstr "Chapelle christian_byzantinee"
+msgid "Byzantine Chapel"
+msgstr "Chapelle byzantine"
 
 msgctxt "content.buildings.christian_byzantine_chapel.Description"
 msgid "A small place of worship serving the local community."
 msgstr "Petit lieu de culte pour la communauté locale."
 
 msgctxt "content.buildings.christian_byzantine_church.Name"
-msgid "christian_byzantine Church"
-msgstr "Église christian_byzantinee"
+msgid "Byzantine Church"
+msgstr "Église byzantine"
 
 msgctxt "content.buildings.christian_byzantine_church.Description"
 msgid "A parish church for worship and the local clergy."
 msgstr "Église paroissiale accueillant les fidèles et le clergé local."
 
-msgctxt "content.buildings.katholikon.Name"
-msgid "Katholikon"
-msgstr "christian_latinon"
+msgctxt "content.buildings.christian_byzantine_katholikon.Name"
+msgid "Byzantine Katholikon"
+msgstr "Katholikon byzantin"
 
-msgctxt "content.buildings.katholikon.Description"
+msgctxt "content.buildings.christian_byzantine_katholikon.Description"
 msgid "A larger church that serves the surrounding district."
 msgstr "Grande église desservant les environs."
 
 msgctxt "content.buildings.christian_byzantine_cathedral.Name"
-msgid "christian_byzantine Cathedral"
-msgstr "Cathédrale christian_byzantinee"
+msgid "Byzantine Cathedral"
+msgstr "Cathédrale byzantine"
 
 msgctxt "content.buildings.christian_byzantine_cathedral.Description"
 msgid "A cathedral that anchors religious life across the region."
 msgstr "Cathédrale au cœur de la vie religieuse de la région."
 
-msgctxt "content.buildings.patriarchal_cathedral.Name"
-msgid "Patriarchal Cathedral"
-msgstr "Cathédrale patriarcale"
+msgctxt "content.buildings.christian_byzantine_patriarchal_cathedral.Name"
+msgid "Byzantine Patriarchal Cathedral"
+msgstr "Cathédrale patriarcale byzantine"
 
-msgctxt "content.buildings.patriarchal_cathedral.Description"
+msgctxt "content.buildings.christian_byzantine_patriarchal_cathedral.Description"
+msgid "A major cathedral and seat of senior clergy."
+msgstr "Grande cathédrale servant de siège au haut clergé."
+
+msgctxt "content.buildings.christian_oriental_chapel.Name"
+msgid "Oriental Chapel"
+msgstr "Chapelle orientale"
+
+msgctxt "content.buildings.christian_oriental_chapel.Description"
+msgid "A small place of worship serving the local community."
+msgstr "Petit lieu de culte pour la communauté locale."
+
+msgctxt "content.buildings.christian_oriental_church.Name"
+msgid "Oriental Church"
+msgstr "Église orientale"
+
+msgctxt "content.buildings.christian_oriental_church.Description"
+msgid "A parish church for worship and the local clergy."
+msgstr "Église paroissiale accueillant les fidèles et le clergé local."
+
+msgctxt "content.buildings.christian_oriental_katholikon.Name"
+msgid "Oriental Katholikon"
+msgstr "Katholikon oriental"
+
+msgctxt "content.buildings.christian_oriental_katholikon.Description"
+msgid "A larger church that serves the surrounding district."
+msgstr "Grande église desservant les environs."
+
+msgctxt "content.buildings.christian_oriental_cathedral.Name"
+msgid "Oriental Cathedral"
+msgstr "Cathédrale orientale"
+
+msgctxt "content.buildings.christian_oriental_cathedral.Description"
+msgid "A cathedral that anchors religious life across the region."
+msgstr "Cathédrale au cœur de la vie religieuse de la région."
+
+msgctxt "content.buildings.christian_oriental_patriarchal_cathedral.Name"
+msgid "Oriental Patriarchal Cathedral"
+msgstr "Cathédrale patriarcale orientale"
+
+msgctxt "content.buildings.christian_oriental_patriarchal_cathedral.Description"
 msgid "A major cathedral and seat of senior clergy."
 msgstr "Grande cathédrale servant de siège au haut clergé."
 
@@ -334,6 +374,46 @@ msgctxt "content.buildings.shia_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr "Grand centre de prière et d'enseignement religieux."
 
+msgctxt "content.buildings.ibadi_musalla.Name"
+msgid "Ibadi Musalla"
+msgstr "Musalla ibadite"
+
+msgctxt "content.buildings.ibadi_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Lieu de prière collective proche de la localité."
+
+msgctxt "content.buildings.ibadi_mosque.Name"
+msgid "Ibadi Mosque"
+msgstr "Mosquée ibadite"
+
+msgctxt "content.buildings.ibadi_mosque.Description"
+msgid "A mosque for regular worship and religious instruction."
+msgstr "Mosquée accueillant les prières régulières et l'enseignement religieux."
+
+msgctxt "content.buildings.ibadi_jami_mosque.Name"
+msgid "Ibadi Jami Mosque"
+msgstr "Mosquée du vendredi ibadite"
+
+msgctxt "content.buildings.ibadi_jami_mosque.Description"
+msgid "A congregational mosque serving the wider district."
+msgstr "Mosquée du vendredi ibadite desservant les environs."
+
+msgctxt "content.buildings.ibadi_great_mosque.Name"
+msgid "Ibadi Great Mosque"
+msgstr "Ibadi Great Mosque"
+
+msgctxt "content.buildings.ibadi_great_mosque.Description"
+msgid "A major mosque for worship and public gathering."
+msgstr "Grande mosquée pour la prière et les rassemblements publics."
+
+msgctxt "content.buildings.ibadi_grand_mosque.Name"
+msgid "Ibadi Grand Mosque"
+msgstr "Ibadi Grand Mosque"
+
+msgctxt "content.buildings.ibadi_grand_mosque.Description"
+msgid "A prominent center of worship and religious learning."
+msgstr "Grand centre de prière et d'enseignement religieux."
+
 msgctxt "content.buildings.pagan_baltic_shrine.Name"
 msgid "Pagan Baltic Shrine"
 msgstr "Sanctuaire baltique païen"
@@ -381,6 +461,14 @@ msgstr "Bois sacré téngriste païen"
 msgctxt "content.buildings.pagan_tengri_sacred_grove.Description"
 msgid "A larger sacred site where neighboring communities gather."
 msgstr "Grand site sacré où se réunissent les communautés voisines."
+
+msgctxt "content.buildings.judaism_synagogue.Name"
+msgid "Synagogue"
+msgstr "Synagogue"
+
+msgctxt "content.buildings.judaism_synagogue.Description"
+msgid "A place of worship for Jewish communities."
+msgstr "Lieu de culte pour les communautés juives."
 
 msgctxt "content.buildings.fairground.Name"
 msgid "Fairground"

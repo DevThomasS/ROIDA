@@ -349,3 +349,27 @@ msgstr ""
 msgctxt "content.factions.oma.Description"
 msgid "Oman is a maritime Muslim power on the southeastern Arabian coast. Its ports command the entrance to the Persian Gulf and the Indian Ocean trade routes, while Ibadi traditions and tribal alliances shape its unique political character."
 msgstr ""
+
+msgctxt "content.factions.aba.Name"
+msgid "Abbasid Caliphate"
+msgstr ""
+
+msgctxt "content.factions.aba.Description"
+msgid "The Abbasid Caliphate rules from Baghdad, seat of the Islamic world's greatest libraries and observatories. Though the Seljuk sultains hold the sword, the caliph's spiritual authority still commands loyalty across the Muslim world, and the House of Wisdom's legacy endures in the scholars, poets, and merchants who flow through the Tigris."
+msgstr ""
+
+msgctxt "content.factions.arm.Name"
+msgid "Armenia"
+msgstr ""
+
+msgctxt "content.factions.arm.Description"
+msgid "Driven from the Armenian Highlands by the Seljuk conquest, the Armenians have rebuilt their realm in the mountain passes of Cilicia. Small in territory but fierce in pride, they serve as a Christian buffer between the Byzantine Empire and the Seljuk heartland — a kingdom that has survived by outlasting every empire that tried to swallow it."
+msgstr ""
+
+msgctxt "content.factions.grg.Name"
+msgid "Georgia"
+msgstr ""
+
+msgctxt "content.factions.grg.Description"
+msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
+msgstr ""

@@ -349,3 +349,27 @@ msgstr "Оман"
 msgctxt "content.factions.oma.Description"
 msgid "Oman is a maritime Muslim power on the southeastern Arabian coast. Its ports command the entrance to the Persian Gulf and the Indian Ocean trade routes, while Ibadi traditions and tribal alliances shape its unique political character."
 msgstr "Морская мусульманская держава на юго-восточном побережье Аравии. Его порты контролируют вход в Персидский залив и торговые пути Индийского океана, а ибадитские традиции и племенные союзы формируют его уникальный политический облик."
+
+msgctxt "content.factions.aba.Name"
+msgid "Abbasid Caliphate"
+msgstr "Аббасидское Калифат"
+
+msgctxt "content.factions.aba.Description"
+msgid "The Abbasid Caliphate rules from Baghdad, seat of the Islamic world's greatest libraries and observatories. Though the Seljuk sultains hold the sword, the caliph's spiritual authority still commands loyalty across the Muslim world, and the House of Wisdom's legacy endures in the scholars, poets, and merchants who flow through the Tigris."
+msgstr "Аббасидский халифат правит из Багдада, где находятся величайшие библиотеки и обсерватории исламского мира. Хотя сельджукские султаны держат меч, духовный авторитет халифа по-прежнему вдохновляет верность по всему мусульманскому миру, а наследие Дома Мудрости живёт в учёных, поэтах и торговцах, стекающихся к Тигру."
+
+msgctxt "content.factions.arm.Name"
+msgid "Armenia"
+msgstr "Армения"
+
+msgctxt "content.factions.arm.Description"
+msgid "Driven from the Armenian Highlands by the Seljuk conquest, the Armenians have rebuilt their realm in the mountain passes of Cilicia. Small in territory but fierce in pride, they serve as a Christian buffer between the Byzantine Empire and the Seljuk heartland — a kingdom that has survived by outlasting every empire that tried to swallow it."
+msgstr "Изгнанные с Армянского нагорья в результате сельджукского завоевания, армяне воссоздали своё царство в горных перевалах Киликии. Небольшие по территории, но неукротимые в гордости, они служат христианской буферной зоной между Византийской империей и сердцем сельджукских владений — царство, пережившее каждую империю, пытавшуюся его поглотить."
+
+msgctxt "content.factions.grg.Name"
+msgid "Georgia"
+msgstr "Грузия"
+
+msgctxt "content.factions.grg.Description"
+msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
+msgstr "Под короной Багратионов Грузия сбросила сельджукское иго и стала доминирующей христианской державой Кавказа. Её король командует реформированной армией и верностью куманских конных князей, а её торговцы и монахи несут грузинское влияние от Чёрного моря до Шёлкового пути. Началась золотая эпоха словесности, права и оружия."
