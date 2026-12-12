@@ -191,7 +191,7 @@ data:extend({
     },
     {
         type = "faction",
-        id = "port",
+        id = "prt",
         color = "#e6efe9",
         rebellion_color = "#dbdbdb",
         icon_path = "common/heraldry/leon_castile/leon_castile.ktx2", -- TODO: KTX2 Placeholder for Portugal; no local ktx2 files exist for any faction
@@ -997,5 +997,145 @@ data:extend({
         fleet_visual = "western_fleet",
         castle_visual = "default_castles",
         unit_roles = { character = "bodyguards_kha" },
+    },
+    {
+        type = "faction",
+        id = "mak",
+        color = "#4A6FA5",
+        rebellion_color = "#9BB8D4",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Makuria; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/mak/mak.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Makuria; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Makuria; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/mak/mak_uprising.png",
+        start_territories = { "dongola", "nobadia" },
+        capital = "dongola",
+        starting_money = 5000,
+        culture = "african",
+        religion = "christian_oriental",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "eastern_knight",
+        fleet_visual = "eastern_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
+    },
+    {
+        type = "faction",
+        id = "eth",
+        color = "#C49A2C",
+        rebellion_color = "#BC9B46",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Ethiopia; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/eth/eth.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Ethiopia; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Ethiopia; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/eth/eth_uprising.png",
+        start_territories = { "lasta", "tigray" },
+        capital = "lasta",
+        starting_money = 5000,
+        culture = "african",
+        religion = "christian_oriental",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "eastern_knight",
+        fleet_visual = "eastern_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
+    },
+    {
+        type = "faction",
+        id = "dam", -- Kingdom of Damot and Kingdom of Wolaita are considered the same nation
+        color = "#ff7f50",
+        rebellion_color = "#ff6347",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/dam/dam.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/dam/dam_uprising.png",
+        start_territories = { "damot", "berbera" },
+        capital = "damot",
+        starting_money = 5000,
+        culture = "african",
+        religion = "pagan_african",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "eastern_knight",
+        fleet_visual = "eastern_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
+    },
+    {
+        type = "faction",
+        id = "yem",
+        color = "#6B1A2A",
+        rebellion_color = "#A05060",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/yem/yem.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/yem/yem_uprising.png",
+        start_territories = { "sanaa", "tihamah", "aden" },
+        capital = "sanaa",
+        starting_money = 5000,
+        culture = "turkic",
+        religion = "islam_shia",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "eastern_knight",
+        fleet_visual = "eastern_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
+    },
+    {
+        type = "faction",
+        id = "oma",
+        color = "#EDE6D2",
+        rebellion_color = "#C9C1AA",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/oma/oma.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/oma/oma_uprising.png",
+        start_territories = { "nizwa", "muscat", "bahrain" },
+        capital = "nizwa",
+        starting_money = 5000,
+        culture = "turkic",
+        religion = "islam_ibadi",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "eastern_knight",
+        fleet_visual = "eastern_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
     },
 })

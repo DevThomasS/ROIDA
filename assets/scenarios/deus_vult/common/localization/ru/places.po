@@ -1757,3 +1757,99 @@ msgstr "Средняя Волга"
 msgctxt "content.places.middle_volga.City"
 msgid "Middle Volga encampment"
 msgstr "Средневолжская стоянка"
+
+msgctxt "content.places.dongola.Name"
+msgid "Nubia"
+msgstr "Нубия"
+
+msgctxt "content.places.dongola.City"
+msgid "Dongola"
+msgstr "Донгола"
+
+msgctxt "content.places.nobadia.Name"
+msgid "Nobadia"
+msgstr "Нобадия"
+
+msgctxt "content.places.nobadia.City"
+msgid "Faras"
+msgstr "Фарас"
+
+msgctxt "content.places.lasta.Name"
+msgid "Lasta"
+msgstr "Ласта"
+
+msgctxt "content.places.lasta.City"
+msgid "Lalibela"
+msgstr "Лалибела"
+
+msgctxt "content.places.tigray.Name"
+msgid "Tigray"
+msgstr "Тиграй"
+
+msgctxt "content.places.tigray.City"
+msgid "Axum"
+msgstr "Аксум"
+
+msgctxt "content.places.damot.Name"
+msgid "Damot"
+msgstr "Дамот"
+
+msgctxt "content.places.damot.City"
+msgid "Maldarede"
+msgstr "Малдареде"
+
+msgctxt "content.places.berbera.Name"
+msgid "Berbera"
+msgstr "Бербера"
+
+msgctxt "content.places.berbera.City"
+msgid "Berbera"
+msgstr "Бербера"
+
+msgctxt "content.places.sanaa.Name"
+msgid "Sana'a"
+msgstr "Санаь-a"
+
+msgctxt "content.places.sanaa.City"
+msgid "Sana'a"
+msgstr "Санаь-a"
+
+msgctxt "content.places.tihamah.Name"
+msgid "Tihamah"
+msgstr "Тихама"
+
+msgctxt "content.places.tihamah.City"
+msgid "Al-Mukha"
+msgstr "Аль-Муха"
+
+msgctxt "content.places.aden.Name"
+msgid "Aden"
+msgstr "Аден"
+
+msgctxt "content.places.aden.City"
+msgid "Aden"
+msgstr "Аден"
+
+msgctxt "content.places.nizwa.Name"
+msgid "Nizwa"
+msgstr "Низва"
+
+msgctxt "content.places.nizwa.City"
+msgid "Nizwa"
+msgstr "Низва"
+
+msgctxt "content.places.muscat.Name"
+msgid "Muscat"
+msgstr "Мускат"
+
+msgctxt "content.places.muscat.City"
+msgid "Muscat"
+msgstr "Мускат"
+
+msgctxt "content.places.bahrain.Name"
+msgid "Bahrain"
+msgstr "Бахрейн"
+
+msgctxt "content.places.bahrain.City"
+msgid "Manama"
+msgstr "Манама"

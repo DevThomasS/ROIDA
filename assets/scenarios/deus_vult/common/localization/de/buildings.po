@@ -78,11 +78,11 @@ msgctxt "content.buildings.merchants_dock.Description"
 msgid "A small dock for merchants and coastal shipping."
 msgstr "Ein kleiner Anleger für Händler und Küstenschiffe."
 
-msgctxt "content.buildings.port.Name"
+msgctxt "content.buildings.prt.Name"
 msgid "Port"
 msgstr "Hafen"
 
-msgctxt "content.buildings.port.Description"
+msgctxt "content.buildings.prt.Description"
 msgid "A harbor with facilities for fleets and sea trade."
 msgstr "Ein Hafen mit Anlagen für Flotten und Seehandel."
 
@@ -334,21 +334,53 @@ msgctxt "content.buildings.shia_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr "Ein bedeutendes Zentrum des Gebets und der religiösen Bildung."
 
-msgctxt "content.buildings.shrine.Name"
-msgid "Shrine"
-msgstr "Heiligtum"
+msgctxt "content.buildings.pagan_baltic_shrine.Name"
+msgid "Pagan Baltic Shrine"
+msgstr "Paganisches baltisches Heiligtum"
 
-msgctxt "content.buildings.shrine.Description"
+msgctxt "content.buildings.pagan_baltic_shrine.Description"
 msgid "A local site for worship and communal rites."
 msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
 
-msgctxt "content.buildings.sacred_grove.Name"
-msgid "Sacred Grove"
-msgstr "Heiliger Hain"
+msgctxt "content.buildings.pagan_baltic_sacred_grove.Name"
+msgid "Pagan Baltic Sacred Grove"
+msgstr "Paganischer baltischer heiliger Hain"
 
-msgctxt "content.buildings.sacred_grove.Description"
-msgid "A larger sacred site where neighboring communities gather."
-msgstr "Ein größerer heiliger Ort, an dem sich die Menschen aus benachbarten Siedlungen versammeln."
+msgctxt "content.buildings.pagan_baltic_sacred_grove.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
+
+msgctxt "content.buildings.pagan_african_shrine.Name"
+msgid "Pagan African Shrine"
+msgstr "Paganisches afrikanisches Heiligtum"
+
+msgctxt "content.buildings.pagan_african_shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
+
+msgctxt "content.buildings.pagan_african_sacred_grove.Name"
+msgid "Pagan African Sacred Grove"
+msgstr "Paganischer afrikanischer heiliger Hain"
+
+msgctxt "content.buildings.pagan_african_sacred_grove.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
+
+msgctxt "content.buildings.pagan_tengri_shrine.Name"
+msgid "Pagan Tengri Shrine"
+msgstr "Paganisches Tengri-Heiligtum"
+
+msgctxt "content.buildings.pagan_tengri_shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
+
+msgctxt "content.buildings.pagan_tengri_sacred_grove.Name"
+msgid "Pagan Tengri Sacred Grove"
+msgstr "Paganischer Tengri-heiliger Hain"
+
+msgctxt "content.buildings.pagan_tengri_sacred_grove.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Ein heiliger Ort, an dem die Menschen ihre Götter verehren und gemeinsam Rituale abhalten."
 
 msgctxt "content.buildings.fairground.Name"
 msgid "Fairground"

@@ -35,4 +35,22 @@ data:extend({
         units = { "light_galley" },
         plague_infected = false,
     },
+    {
+        type = "starting_fleet",
+        id = "fat_fleet_1",
+        faction = "fat",
+        grid_x = 343,
+        grid_y = 311,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "fat_fleet_1",
+        faction = "fat",
+        grid_x = 343,
+        grid_y = 311,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
 })

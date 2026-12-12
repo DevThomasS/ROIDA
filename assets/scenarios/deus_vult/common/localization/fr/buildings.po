@@ -78,11 +78,11 @@ msgctxt "content.buildings.merchants_dock.Description"
 msgid "A small dock for merchants and coastal shipping."
 msgstr "Petit quai pour les marchands et le cabotage."
 
-msgctxt "content.buildings.port.Name"
+msgctxt "content.buildings.prt.Name"
 msgid "Port"
 msgstr "Port"
 
-msgctxt "content.buildings.port.Description"
+msgctxt "content.buildings.prt.Description"
 msgid "A harbor with facilities for fleets and sea trade."
 msgstr "Port équipé pour les flottes et le commerce maritime."
 
@@ -334,19 +334,51 @@ msgctxt "content.buildings.shia_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr "Grand centre de prière et d'enseignement religieux."
 
-msgctxt "content.buildings.shrine.Name"
-msgid "Shrine"
-msgstr "Sanctuaire"
+msgctxt "content.buildings.pagan_baltic_shrine.Name"
+msgid "Pagan Baltic Shrine"
+msgstr "Sanctuaire baltique païen"
 
-msgctxt "content.buildings.shrine.Description"
+msgctxt "content.buildings.pagan_baltic_shrine.Description"
 msgid "A local site for worship and communal rites."
 msgstr "Lieu de culte et de rites pour la communauté locale."
 
-msgctxt "content.buildings.sacred_grove.Name"
-msgid "Sacred Grove"
-msgstr "Bois sacré"
+msgctxt "content.buildings.pagan_baltic_sacred_grove.Name"
+msgid "Pagan Baltic Sacred Grove"
+msgstr "Bois sacré baltique païen"
 
-msgctxt "content.buildings.sacred_grove.Description"
+msgctxt "content.buildings.pagan_baltic_sacred_grove.Description"
+msgid "A larger sacred site where neighboring communities gather."
+msgstr "Grand site sacré où se réunissent les communautés voisines."
+
+msgctxt "content.buildings.pagan_african_shrine.Name"
+msgid "Pagan African Shrine"
+msgstr "Sanctuaire africain païen"
+
+msgctxt "content.buildings.pagan_african_shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Lieu de culte et de rites pour la communauté locale."
+
+msgctxt "content.buildings.pagan_african_sacred_grove.Name"
+msgid "Pagan African Sacred Grove"
+msgstr "Bois sacré africain païen"
+
+msgctxt "content.buildings.pagan_african_sacred_grove.Description"
+msgid "A larger sacred site where neighboring communities gather."
+msgstr "Grand site sacré où se réunissent les communautés voisines."
+
+msgctxt "content.buildings.pagan_tengri_shrine.Name"
+msgid "Pagan Tengri Shrine"
+msgstr "Sanctuaire téngriste païen"
+
+msgctxt "content.buildings.pagan_tengri_shrine.Description"
+msgid "A local site for worship and communal rites."
+msgstr "Lieu de culte et de rites pour la communauté locale."
+
+msgctxt "content.buildings.pagan_tengri_sacred_grove.Name"
+msgid "Pagan Tengri Sacred Grove"
+msgstr "Bois sacré téngriste païen"
+
+msgctxt "content.buildings.pagan_tengri_sacred_grove.Description"
 msgid "A larger sacred site where neighboring communities gather."
 msgstr "Grand site sacré où se réunissent les communautés voisines."
 

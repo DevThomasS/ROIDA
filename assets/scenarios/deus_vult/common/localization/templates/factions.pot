@@ -70,11 +70,11 @@ msgctxt "content.factions.bar.Description"
 msgid "Ramon Berenguer III has ruled alone since his uncle's departure in 1097, after a judicial duel over the murder of the young count's father. His unsuccessful attacks towards Tortosa show the limits of Barcelona's reach. Marriage to the Cid's daughter María has tied him to Valencia, while the count's ambitions still depend on bargains with powerful local families."
 msgstr ""
 
-msgctxt "content.factions.port.Name"
+msgctxt "content.factions.prt.Name"
 msgid "Portugal"
 msgstr ""
 
-msgctxt "content.factions.port.Description"
+msgctxt "content.factions.prt.Description"
 msgid "Henrique I has ruled since 1095, consolidating his power after a period of instability. His reign has been marked by military campaigns and diplomatic efforts to secure the kingdom's borders. The integration of various regions under his rule has strengthened the central authority, though being recognized as an independent kingdom by the papacy has yet to come."
 msgstr ""
 
@@ -308,4 +308,44 @@ msgstr ""
 
 msgctxt "content.factions.kha.Description"
 msgid "The Khazar khaganate once controlled the lower Volga trade routes and ruled over peoples of several faiths. Rus attacks in the tenth century broke that power, but Khazar communities survived around the Black Sea and Caucasus. By 1100 the name belongs to those scattered survivors, not to an intact empire with its old borders and authority."
+msgstr ""
+
+msgctxt "content.factions.mak.Name"
+msgid "Makuria"
+msgstr ""
+
+msgctxt "content.factions.mak.Description"
+msgid "Makuria is a powerful Christian kingdom in the heart of Nubia, controlling the Middle Nile. Known for its strong fortifications, skilled archers, and deep Orthodox faith, the Makurians have long resisted both Muslim expansion from the north and internal rivals."
+msgstr ""
+
+msgctxt "content.factions.eth.Name"
+msgid "Ethiopia"
+msgstr ""
+
+msgctxt "content.factions.eth.Description"
+msgid "Ethiopia, under the Zagwe dynasty, is an ancient Christian highland kingdom in Abyssinia. Famous for its rock-hewn churches, monastic traditions, and fierce independence, it stands as one of the oldest Christian realms in the world."
+msgstr ""
+
+msgctxt "content.factions.dam.Name"
+msgid "Damot"
+msgstr ""
+
+msgctxt "content.factions.dam.Description"
+msgid "Damot is a pagan highland kingdom southwest of Ethiopia, ruled by powerful local dynasties. Rich in gold, ivory, and warriors, it remains fiercely independent and often clashes with its Christian neighbors."
+msgstr ""
+
+msgctxt "content.factions.yem.Name"
+msgid "Yemen"
+msgstr ""
+
+msgctxt "content.factions.yem.Description"
+msgid "Yemen is a fragmented but wealthy Muslim land controlling the southern entrance to the Red Sea. Its ports thrive on Indian Ocean trade, while rival dynasties and tribes struggle for dominance over the highlands and coast."
+msgstr ""
+
+msgctxt "content.factions.oma.Name"
+msgid "Oman"
+msgstr ""
+
+msgctxt "content.factions.oma.Description"
+msgid "Oman is a maritime Muslim power on the southeastern Arabian coast. Its ports command the entrance to the Persian Gulf and the Indian Ocean trade routes, while Ibadi traditions and tribal alliances shape its unique political character."
 msgstr ""

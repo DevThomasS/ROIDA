@@ -1757,3 +1757,99 @@ msgstr ""
 msgctxt "content.places.middle_volga.City"
 msgid "Middle Volga encampment"
 msgstr ""
+
+msgctxt "content.places.dongola.Name"
+msgid "Nubia"
+msgstr ""
+
+msgctxt "content.places.dongola.City"
+msgid "Dongola"
+msgstr ""
+
+msgctxt "content.places.nobadia.Name"
+msgid "Nobadia"
+msgstr ""
+
+msgctxt "content.places.nobadia.City"
+msgid "Faras"
+msgstr ""
+
+msgctxt "content.places.lasta.Name"
+msgid "Lasta"
+msgstr ""
+
+msgctxt "content.places.lasta.City"
+msgid "Lalibela"
+msgstr ""
+
+msgctxt "content.places.tigray.Name"
+msgid "Tigray"
+msgstr ""
+
+msgctxt "content.places.tigray.City"
+msgid "Axum"
+msgstr ""
+
+msgctxt "content.places.damot.Name"
+msgid "Damot"
+msgstr ""
+
+msgctxt "content.places.damot.City"
+msgid "Maldarede"
+msgstr ""
+
+msgctxt "content.places.berbera.Name"
+msgid "Berbera"
+msgstr ""
+
+msgctxt "content.places.berbera.City"
+msgid "Berbera"
+msgstr ""
+
+msgctxt "content.places.sanaa.Name"
+msgid "Sana'a"
+msgstr ""
+
+msgctxt "content.places.sanaa.City"
+msgid "Sana'a"
+msgstr ""
+
+msgctxt "content.places.tihamah.Name"
+msgid "Tihamah"
+msgstr ""
+
+msgctxt "content.places.tihamah.City"
+msgid "Al-Mukha"
+msgstr ""
+
+msgctxt "content.places.aden.Name"
+msgid "Aden"
+msgstr ""
+
+msgctxt "content.places.aden.City"
+msgid "Aden"
+msgstr ""
+
+msgctxt "content.places.nizwa.Name"
+msgid "Nizwa"
+msgstr ""
+
+msgctxt "content.places.nizwa.City"
+msgid "Nizwa"
+msgstr ""
+
+msgctxt "content.places.muscat.Name"
+msgid "Muscat"
+msgstr ""
+
+msgctxt "content.places.muscat.City"
+msgid "Muscat"
+msgstr ""
+
+msgctxt "content.places.bahrain.Name"
+msgid "Bahrain"
+msgstr ""
+
+msgctxt "content.places.bahrain.City"
+msgid "Manama"
+msgstr ""
