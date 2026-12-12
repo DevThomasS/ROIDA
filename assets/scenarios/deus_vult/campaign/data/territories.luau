@@ -8,7 +8,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -18,7 +18,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -28,7 +28,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -38,7 +38,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -48,7 +48,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "pagan", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "pagan_baltic", percent = 5 } },
     },
     {
         type = "territory",
@@ -58,7 +58,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "pagan", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "pagan_baltic", percent = 5 } },
     },
     {
         type = "territory",
@@ -68,7 +68,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "pagan", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "pagan_baltic", percent = 5 } },
     },
     {
         type = "territory",
@@ -78,7 +78,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "pagan", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "pagan_baltic", percent = 5 } },
     },
     {
         type = "territory",
@@ -88,7 +88,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 45 }, { id = "pagan", percent = 55 } },
+        religions = { { id = "christian_latin", percent = 45 }, { id = "pagan_baltic", percent = 55 } },
     },
     {
         type = "territory",
@@ -98,7 +98,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -108,7 +108,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -118,7 +118,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -128,7 +128,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -138,7 +138,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -148,7 +148,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -158,7 +158,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "orthodox", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "christian_byzantine", percent = 2 } },
     },
     {
         type = "territory",
@@ -168,7 +168,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -178,7 +178,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -188,7 +188,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -198,7 +198,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -208,7 +208,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -218,7 +218,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -228,7 +228,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -238,7 +238,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -248,7 +248,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -258,7 +258,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -268,7 +268,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -278,7 +278,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -288,7 +288,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -298,7 +298,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -308,7 +308,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -318,7 +318,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -328,7 +328,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -338,7 +338,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -348,7 +348,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 94 }, { id = "pagan", percent = 6 } },
+        religions = { { id = "christian_latin", percent = 94 }, { id = "pagan_baltic", percent = 6 } },
     },
     {
         type = "territory",
@@ -358,7 +358,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -368,7 +368,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -378,7 +378,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -388,7 +388,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -398,7 +398,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -408,7 +408,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -418,7 +418,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -428,7 +428,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "islamic_sunni", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "islam_sunni", percent = 5 } },
     },
     {
         type = "territory",
@@ -438,7 +438,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "islamic_sunni", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "islam_sunni", percent = 25 } },
     },
     {
         type = "territory",
@@ -448,7 +448,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "islamic_sunni", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "islam_sunni", percent = 5 } },
     },
     {
         type = "territory",
@@ -458,7 +458,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 95 }, { id = "islamic_sunni", percent = 5 } },
+        religions = { { id = "christian_latin", percent = 95 }, { id = "islam_sunni", percent = 5 } },
     },
     {
         type = "territory",
@@ -468,7 +468,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 70 }, { id = "catholic", percent = 30 } },
+        religions = { { id = "islam_sunni", percent = 70 }, { id = "christian_latin", percent = 30 } },
     },
     {
         type = "territory",
@@ -478,7 +478,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "islamic_sunni", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "islam_sunni", percent = 10 } },
     },
     {
         type = "territory",
@@ -488,7 +488,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 75 }, { id = "catholic", percent = 25 } },
+        religions = { { id = "islam_sunni", percent = 75 }, { id = "christian_latin", percent = 25 } },
     },
     {
         type = "territory",
@@ -498,7 +498,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 82 }, { id = "catholic", percent = 18 } },
+        religions = { { id = "islam_sunni", percent = 82 }, { id = "christian_latin", percent = 18 } },
     },
     {
         type = "territory",
@@ -508,7 +508,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 82 }, { id = "catholic", percent = 18 } },
+        religions = { { id = "islam_sunni", percent = 82 }, { id = "christian_latin", percent = 18 } },
     },
     {
         type = "territory",
@@ -518,7 +518,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 88 }, { id = "catholic", percent = 12 } },
+        religions = { { id = "islam_sunni", percent = 88 }, { id = "christian_latin", percent = 12 } },
     },
     {
         type = "territory",
@@ -528,7 +528,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 75 }, { id = "catholic", percent = 25 } },
+        religions = { { id = "islam_sunni", percent = 75 }, { id = "christian_latin", percent = 25 } },
     },
     {
         type = "territory",
@@ -538,7 +538,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 70 }, { id = "catholic", percent = 30 } },
+        religions = { { id = "islam_sunni", percent = 70 }, { id = "christian_latin", percent = 30 } },
     },
     {
         type = "territory",
@@ -548,7 +548,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 85 }, { id = "catholic", percent = 15 } },
+        religions = { { id = "islam_sunni", percent = 85 }, { id = "christian_latin", percent = 15 } },
     },
     {
         type = "territory",
@@ -558,7 +558,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_latin", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -568,7 +568,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 80 }, { id = "catholic", percent = 20 } },
+        religions = { { id = "islam_sunni", percent = 80 }, { id = "christian_latin", percent = 20 } },
     },
     {
         type = "territory",
@@ -578,7 +578,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 85 }, { id = "pagan", percent = 15 } },
+        religions = { { id = "christian_latin", percent = 85 }, { id = "pagan_baltic", percent = 15 } },
     },
     {
         type = "territory",
@@ -588,7 +588,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 85 }, { id = "pagan", percent = 15 } },
+        religions = { { id = "christian_latin", percent = 85 }, { id = "pagan_baltic", percent = 15 } },
     },
     {
         type = "territory",
@@ -598,7 +598,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 92 }, { id = "pagan", percent = 8 } },
+        religions = { { id = "christian_latin", percent = 92 }, { id = "pagan_baltic", percent = 8 } },
     },
     {
         type = "territory",
@@ -608,7 +608,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 88 }, { id = "pagan", percent = 12 } },
+        religions = { { id = "christian_latin", percent = 88 }, { id = "pagan_baltic", percent = 12 } },
     },
     {
         type = "territory",
@@ -618,7 +618,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 92 }, { id = "pagan", percent = 8 } },
+        religions = { { id = "christian_latin", percent = 92 }, { id = "pagan_baltic", percent = 8 } },
     },
     {
         type = "territory",
@@ -628,7 +628,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 88 }, { id = "pagan", percent = 12 } },
+        religions = { { id = "christian_latin", percent = 88 }, { id = "pagan_baltic", percent = 12 } },
     },
     {
         type = "territory",
@@ -638,7 +638,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 92 }, { id = "pagan", percent = 8 } },
+        religions = { { id = "christian_latin", percent = 92 }, { id = "pagan_baltic", percent = 8 } },
     },
     {
         type = "territory",
@@ -648,7 +648,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 55 }, { id = "pagan", percent = 45 } },
+        religions = { { id = "christian_latin", percent = 55 }, { id = "pagan_baltic", percent = 45 } },
     },
     {
         type = "territory",
@@ -658,7 +658,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -668,7 +668,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 60 }, { id = "pagan", percent = 40 } },
+        religions = { { id = "christian_latin", percent = 60 }, { id = "pagan_baltic", percent = 40 } },
     },
     {
         type = "territory",
@@ -678,7 +678,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 70 }, { id = "pagan", percent = 30 } },
+        religions = { { id = "christian_latin", percent = 70 }, { id = "pagan_baltic", percent = 30 } },
     },
     {
         type = "territory",
@@ -688,7 +688,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 85 }, { id = "catholic", percent = 15 } },
+        religions = { { id = "pagan_baltic", percent = 85 }, { id = "christian_latin", percent = 15 } },
     },
     {
         type = "territory",
@@ -698,7 +698,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -708,7 +708,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -718,7 +718,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -728,7 +728,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -738,7 +738,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -748,7 +748,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -758,7 +758,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -768,7 +768,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -778,7 +778,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -788,7 +788,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -798,7 +798,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -808,7 +808,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -818,7 +818,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -828,7 +828,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -838,7 +838,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -848,7 +848,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -858,7 +858,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_latin", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -868,7 +868,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 97 }, { id = "pagan", percent = 3 } },
+        religions = { { id = "christian_latin", percent = 97 }, { id = "pagan_baltic", percent = 3 } },
     },
     {
         type = "territory",
@@ -879,9 +879,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 88 },
-            { id = "orthodox", percent = 7 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 88 },
+            { id = "christian_byzantine", percent = 7 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -893,9 +893,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 85 },
-            { id = "orthodox", percent = 10 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 85 },
+            { id = "christian_byzantine", percent = 10 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -906,7 +906,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -916,7 +916,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -926,7 +926,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -936,7 +936,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -946,7 +946,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -956,7 +956,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -966,7 +966,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -976,7 +976,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -986,7 +986,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -996,7 +996,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 98 }, { id = "pagan", percent = 2 } },
+        religions = { { id = "christian_latin", percent = 98 }, { id = "pagan_baltic", percent = 2 } },
     },
     {
         type = "territory",
@@ -1007,9 +1007,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 85 },
-            { id = "orthodox", percent = 10 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 85 },
+            { id = "christian_byzantine", percent = 10 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1021,9 +1021,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 90 },
-            { id = "orthodox", percent = 5 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 90 },
+            { id = "christian_byzantine", percent = 5 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1035,9 +1035,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 75 },
-            { id = "orthodox", percent = 20 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 75 },
+            { id = "christian_byzantine", percent = 20 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1049,9 +1049,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 78 },
-            { id = "orthodox", percent = 17 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 78 },
+            { id = "christian_byzantine", percent = 17 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1063,9 +1063,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 85 },
-            { id = "orthodox", percent = 10 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 85 },
+            { id = "christian_byzantine", percent = 10 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1077,9 +1077,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 55 },
-            { id = "orthodox", percent = 40 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_latin", percent = 55 },
+            { id = "christian_byzantine", percent = 40 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1091,9 +1091,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 50 },
-            { id = "orthodox", percent = 30 },
-            { id = "catholic", percent = 20 },
+            { id = "islam_sunni", percent = 50 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "christian_latin", percent = 20 },
         },
     },
     {
@@ -1105,9 +1105,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 45 },
-            { id = "catholic", percent = 35 },
-            { id = "islamic_sunni", percent = 20 },
+            { id = "christian_byzantine", percent = 45 },
+            { id = "christian_latin", percent = 35 },
+            { id = "islam_sunni", percent = 20 },
         },
     },
     {
@@ -1119,9 +1119,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 60 },
-            { id = "orthodox", percent = 25 },
-            { id = "catholic", percent = 15 },
+            { id = "islam_sunni", percent = 60 },
+            { id = "christian_byzantine", percent = 25 },
+            { id = "christian_latin", percent = 15 },
         },
     },
     {
@@ -1133,9 +1133,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 40 },
-            { id = "islamic_sunni", percent = 35 },
-            { id = "catholic", percent = 25 },
+            { id = "christian_byzantine", percent = 40 },
+            { id = "islam_sunni", percent = 35 },
+            { id = "christian_latin", percent = 25 },
         },
     },
     {
@@ -1147,9 +1147,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 70 },
-            { id = "catholic", percent = 20 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_byzantine", percent = 70 },
+            { id = "christian_latin", percent = 20 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1161,9 +1161,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 85 },
-            { id = "catholic", percent = 10 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_byzantine", percent = 85 },
+            { id = "christian_latin", percent = 10 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1175,9 +1175,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 85 },
-            { id = "catholic", percent = 10 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_byzantine", percent = 85 },
+            { id = "christian_latin", percent = 10 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1189,9 +1189,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 85 },
-            { id = "catholic", percent = 10 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_byzantine", percent = 85 },
+            { id = "christian_latin", percent = 10 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1202,7 +1202,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 55 }, { id = "orthodox", percent = 45 } },
+        religions = { { id = "christian_latin", percent = 55 }, { id = "christian_byzantine", percent = 45 } },
     },
     {
         type = "territory",
@@ -1213,9 +1213,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 45 },
-            { id = "catholic", percent = 45 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_byzantine", percent = 45 },
+            { id = "christian_latin", percent = 45 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1226,7 +1226,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 65 }, { id = "orthodox", percent = 35 } },
+        religions = { { id = "christian_latin", percent = 65 }, { id = "christian_byzantine", percent = 35 } },
     },
     {
         type = "territory",
@@ -1237,9 +1237,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 90 },
-            { id = "orthodox", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 90 },
+            { id = "christian_byzantine", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1251,9 +1251,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 90 },
-            { id = "orthodox", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 90 },
+            { id = "christian_byzantine", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1265,9 +1265,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 90 },
-            { id = "orthodox", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 90 },
+            { id = "christian_byzantine", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1279,9 +1279,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 90 },
-            { id = "orthodox", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "christian_latin", percent = 90 },
+            { id = "christian_byzantine", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1293,9 +1293,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 55 },
-            { id = "orthodox", percent = 35 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_latin", percent = 55 },
+            { id = "christian_byzantine", percent = 35 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1307,9 +1307,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 55 },
-            { id = "orthodox", percent = 35 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_latin", percent = 55 },
+            { id = "christian_byzantine", percent = 35 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1321,9 +1321,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "pagan", percent = 45 },
-            { id = "catholic", percent = 35 },
-            { id = "orthodox", percent = 20 },
+            { id = "pagan_baltic", percent = 45 },
+            { id = "christian_latin", percent = 35 },
+            { id = "christian_byzantine", percent = 20 },
         },
     },
     {
@@ -1335,9 +1335,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 65 },
-            { id = "islamic_sunni", percent = 25 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_byzantine", percent = 65 },
+            { id = "islam_sunni", percent = 25 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1349,9 +1349,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 88 },
-            { id = "catholic", percent = 7 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_byzantine", percent = 88 },
+            { id = "christian_latin", percent = 7 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1363,9 +1363,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 92 },
-            { id = "catholic", percent = 5 },
-            { id = "islamic_sunni", percent = 3 },
+            { id = "christian_byzantine", percent = 92 },
+            { id = "christian_latin", percent = 5 },
+            { id = "islam_sunni", percent = 3 },
         },
     },
     {
@@ -1377,9 +1377,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 95 },
-            { id = "catholic", percent = 3 },
-            { id = "islamic_sunni", percent = 2 },
+            { id = "christian_byzantine", percent = 95 },
+            { id = "christian_latin", percent = 3 },
+            { id = "islam_sunni", percent = 2 },
         },
     },
     {
@@ -1391,9 +1391,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 95 },
-            { id = "catholic", percent = 3 },
-            { id = "islamic_sunni", percent = 2 },
+            { id = "christian_byzantine", percent = 95 },
+            { id = "christian_latin", percent = 3 },
+            { id = "islam_sunni", percent = 2 },
         },
     },
     {
@@ -1405,9 +1405,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 95 },
-            { id = "catholic", percent = 3 },
-            { id = "islamic_sunni", percent = 2 },
+            { id = "christian_byzantine", percent = 95 },
+            { id = "christian_latin", percent = 3 },
+            { id = "islam_sunni", percent = 2 },
         },
     },
     {
@@ -1419,9 +1419,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 95 },
-            { id = "catholic", percent = 3 },
-            { id = "islamic_sunni", percent = 2 },
+            { id = "christian_byzantine", percent = 95 },
+            { id = "christian_latin", percent = 3 },
+            { id = "islam_sunni", percent = 2 },
         },
     },
     {
@@ -1433,9 +1433,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 70 },
-            { id = "islamic_sunni", percent = 20 },
-            { id = "pagan", percent = 10 },
+            { id = "christian_byzantine", percent = 70 },
+            { id = "islam_sunni", percent = 20 },
+            { id = "pagan_baltic", percent = 10 },
         },
     },
     {
@@ -1447,9 +1447,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 45 },
-            { id = "orthodox", percent = 40 },
-            { id = "pagan", percent = 15 },
+            { id = "islam_sunni", percent = 45 },
+            { id = "christian_byzantine", percent = 40 },
+            { id = "pagan_baltic", percent = 15 },
         },
     },
     {
@@ -1460,7 +1460,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 85 }, { id = "islamic_sunni", percent = 15 } },
+        religions = { { id = "christian_byzantine", percent = 85 }, { id = "islam_sunni", percent = 15 } },
     },
     {
         type = "territory",
@@ -1470,7 +1470,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "islamic_sunni", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "islam_sunni", percent = 25 } },
     },
     {
         type = "territory",
@@ -1480,7 +1480,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 80 }, { id = "islamic_sunni", percent = 20 } },
+        religions = { { id = "christian_byzantine", percent = 80 }, { id = "islam_sunni", percent = 20 } },
     },
     {
         type = "territory",
@@ -1490,7 +1490,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 80 }, { id = "islamic_sunni", percent = 20 } },
+        religions = { { id = "christian_byzantine", percent = 80 }, { id = "islam_sunni", percent = 20 } },
     },
     {
         type = "territory",
@@ -1500,7 +1500,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 70 }, { id = "islamic_sunni", percent = 30 } },
+        religions = { { id = "christian_byzantine", percent = 70 }, { id = "islam_sunni", percent = 30 } },
     },
     {
         type = "territory",
@@ -1510,7 +1510,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 70 }, { id = "islamic_sunni", percent = 30 } },
+        religions = { { id = "christian_byzantine", percent = 70 }, { id = "islam_sunni", percent = 30 } },
     },
     {
         type = "territory",
@@ -1520,7 +1520,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 90 }, { id = "islamic_sunni", percent = 10 } },
+        religions = { { id = "christian_byzantine", percent = 90 }, { id = "islam_sunni", percent = 10 } },
     },
     {
         type = "territory",
@@ -1530,7 +1530,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -1540,7 +1540,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -1550,7 +1550,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -1560,7 +1560,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -1570,7 +1570,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "islamic_sunni", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "islam_sunni", percent = 40 } },
     },
     {
         type = "territory",
@@ -1580,7 +1580,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 70 }, { id = "orthodox", percent = 30 } },
+        religions = { { id = "islam_sunni", percent = 70 }, { id = "christian_byzantine", percent = 30 } },
     },
     {
         type = "territory",
@@ -1590,7 +1590,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 55 }, { id = "orthodox", percent = 45 } },
+        religions = { { id = "islam_sunni", percent = 55 }, { id = "christian_byzantine", percent = 45 } },
     },
     {
         type = "territory",
@@ -1601,9 +1601,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 85 },
-            { id = "catholic", percent = 10 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_byzantine", percent = 85 },
+            { id = "christian_latin", percent = 10 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -1614,7 +1614,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 95 }, { id = "islamic_sunni", percent = 5 } },
+        religions = { { id = "christian_byzantine", percent = 95 }, { id = "islam_sunni", percent = 5 } },
     },
     {
         type = "territory",
@@ -1625,9 +1625,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1639,9 +1639,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1653,9 +1653,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 85 },
-            { id = "catholic", percent = 10 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 85 },
+            { id = "christian_latin", percent = 10 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1667,9 +1667,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1681,9 +1681,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1695,9 +1695,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1709,9 +1709,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "catholic", percent = 5 },
-            { id = "pagan", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "christian_latin", percent = 5 },
+            { id = "pagan_baltic", percent = 5 },
         },
     },
     {
@@ -1723,9 +1723,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "islamic_shia", percent = 5 },
-            { id = "catholic", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "islam_shia", percent = 5 },
+            { id = "christian_latin", percent = 5 },
         },
     },
     {
@@ -1737,9 +1737,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "islamic_shia", percent = 5 },
-            { id = "catholic", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "islam_shia", percent = 5 },
+            { id = "christian_latin", percent = 5 },
         },
     },
     {
@@ -1751,9 +1751,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 90 },
-            { id = "islamic_shia", percent = 5 },
-            { id = "catholic", percent = 5 },
+            { id = "islam_sunni", percent = 90 },
+            { id = "islam_shia", percent = 5 },
+            { id = "christian_latin", percent = 5 },
         },
     },
     {
@@ -1764,7 +1764,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "islam_sunni", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -1774,7 +1774,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "islam_sunni", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -1784,7 +1784,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "islam_sunni", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -1795,9 +1795,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 85 },
-            { id = "orthodox", percent = 10 },
-            { id = "islamic_shia", percent = 5 },
+            { id = "islam_sunni", percent = 85 },
+            { id = "christian_byzantine", percent = 10 },
+            { id = "islam_shia", percent = 5 },
         },
     },
     {
@@ -1809,9 +1809,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 45 },
-            { id = "orthodox", percent = 30 },
-            { id = "islamic_shia", percent = 25 },
+            { id = "islam_sunni", percent = 45 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "islam_shia", percent = 25 },
         },
     },
     {
@@ -1823,9 +1823,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 }, { chain = "road", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 45 },
-            { id = "orthodox", percent = 40 },
-            { id = "islamic_shia", percent = 15 },
+            { id = "islam_sunni", percent = 45 },
+            { id = "christian_byzantine", percent = 40 },
+            { id = "islam_shia", percent = 15 },
         },
     },
     {
@@ -1837,9 +1837,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 50 },
-            { id = "orthodox", percent = 35 },
-            { id = "islamic_shia", percent = 15 },
+            { id = "islam_sunni", percent = 50 },
+            { id = "christian_byzantine", percent = 35 },
+            { id = "islam_shia", percent = 15 },
         },
     },
     {
@@ -1851,9 +1851,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 50 },
-            { id = "orthodox", percent = 35 },
-            { id = "islamic_shia", percent = 15 },
+            { id = "islam_sunni", percent = 50 },
+            { id = "christian_byzantine", percent = 35 },
+            { id = "islam_shia", percent = 15 },
         },
     },
     {
@@ -1865,9 +1865,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 50 },
-            { id = "islamic_sunni", percent = 35 },
-            { id = "islamic_shia", percent = 15 },
+            { id = "christian_byzantine", percent = 50 },
+            { id = "islam_sunni", percent = 35 },
+            { id = "islam_shia", percent = 15 },
         },
     },
     {
@@ -1879,9 +1879,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 30 },
-            { id = "islamic_sunni", percent = 30 },
-            { id = "islamic_shia", percent = 40 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "islam_sunni", percent = 30 },
+            { id = "islam_shia", percent = 40 },
         },
     },
     {
@@ -1893,9 +1893,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 30 },
-            { id = "islamic_sunni", percent = 35 },
-            { id = "islamic_shia", percent = 35 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "islam_sunni", percent = 35 },
+            { id = "islam_shia", percent = 35 },
         },
     },
     {
@@ -1907,9 +1907,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 50 },
-            { id = "islamic_sunni", percent = 25 },
-            { id = "islamic_shia", percent = 25 },
+            { id = "christian_byzantine", percent = 50 },
+            { id = "islam_sunni", percent = 25 },
+            { id = "islam_shia", percent = 25 },
         },
     },
     {
@@ -1921,9 +1921,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 45 },
-            { id = "islamic_sunni", percent = 30 },
-            { id = "catholic", percent = 25 },
+            { id = "christian_byzantine", percent = 45 },
+            { id = "islam_sunni", percent = 30 },
+            { id = "christian_latin", percent = 25 },
         },
     },
     {
@@ -1935,9 +1935,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 60 },
-            { id = "catholic", percent = 20 },
-            { id = "islamic_sunni", percent = 20 },
+            { id = "christian_byzantine", percent = 60 },
+            { id = "christian_latin", percent = 20 },
+            { id = "islam_sunni", percent = 20 },
         },
     },
     {
@@ -1949,9 +1949,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 70 },
-            { id = "orthodox", percent = 20 },
-            { id = "islamic_shia", percent = 10 },
+            { id = "islam_sunni", percent = 70 },
+            { id = "christian_byzantine", percent = 20 },
+            { id = "islam_shia", percent = 10 },
         },
     },
     {
@@ -1963,9 +1963,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 65 },
-            { id = "orthodox", percent = 25 },
-            { id = "islamic_shia", percent = 10 },
+            { id = "islam_sunni", percent = 65 },
+            { id = "christian_byzantine", percent = 25 },
+            { id = "islam_shia", percent = 10 },
         },
     },
     {
@@ -1977,10 +1977,10 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 40 },
-            { id = "catholic", percent = 25 },
-            { id = "islamic_sunni", percent = 25 },
-            { id = "islamic_shia", percent = 10 },
+            { id = "christian_byzantine", percent = 40 },
+            { id = "christian_latin", percent = 25 },
+            { id = "islam_sunni", percent = 25 },
+            { id = "islam_shia", percent = 10 },
         },
     },
     {
@@ -1992,10 +1992,10 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 45 },
-            { id = "orthodox", percent = 30 },
-            { id = "catholic", percent = 20 },
-            { id = "islamic_shia", percent = 5 },
+            { id = "islam_sunni", percent = 45 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "christian_latin", percent = 20 },
+            { id = "islam_shia", percent = 5 },
         },
     },
     {
@@ -2007,10 +2007,10 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 35 },
-            { id = "orthodox", percent = 30 },
-            { id = "islamic_sunni", percent = 30 },
-            { id = "islamic_shia", percent = 5 },
+            { id = "christian_latin", percent = 35 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "islam_sunni", percent = 30 },
+            { id = "islam_shia", percent = 5 },
         },
     },
     {
@@ -2022,10 +2022,10 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "catholic", percent = 30 },
-            { id = "orthodox", percent = 25 },
-            { id = "islamic_sunni", percent = 35 },
-            { id = "islamic_shia", percent = 10 },
+            { id = "christian_latin", percent = 30 },
+            { id = "christian_byzantine", percent = 25 },
+            { id = "islam_sunni", percent = 35 },
+            { id = "islam_shia", percent = 10 },
         },
     },
     {
@@ -2037,9 +2037,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 80 },
-            { id = "orthodox", percent = 15 },
-            { id = "islamic_shia", percent = 5 },
+            { id = "islam_sunni", percent = 80 },
+            { id = "christian_byzantine", percent = 15 },
+            { id = "islam_shia", percent = 5 },
         },
     },
     {
@@ -2051,9 +2051,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 75 },
-            { id = "orthodox", percent = 20 },
-            { id = "islamic_shia", percent = 5 },
+            { id = "islam_sunni", percent = 75 },
+            { id = "christian_byzantine", percent = 20 },
+            { id = "islam_shia", percent = 5 },
         },
     },
     {
@@ -2065,9 +2065,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 70 },
-            { id = "islamic_shia", percent = 20 },
-            { id = "orthodox", percent = 10 },
+            { id = "islam_sunni", percent = 70 },
+            { id = "islam_shia", percent = 20 },
+            { id = "christian_byzantine", percent = 10 },
         },
     },
     {
@@ -2079,9 +2079,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_shia", percent = 45 },
-            { id = "islamic_sunni", percent = 45 },
-            { id = "orthodox", percent = 10 },
+            { id = "islam_shia", percent = 45 },
+            { id = "islam_sunni", percent = 45 },
+            { id = "christian_byzantine", percent = 10 },
         },
     },
     {
@@ -2093,9 +2093,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 60 },
-            { id = "islamic_shia", percent = 30 },
-            { id = "orthodox", percent = 10 },
+            { id = "islam_sunni", percent = 60 },
+            { id = "islam_shia", percent = 30 },
+            { id = "christian_byzantine", percent = 10 },
         },
     },
     {
@@ -2107,9 +2107,9 @@ data:extend({
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
         religions = {
-            { id = "islamic_sunni", percent = 85 },
-            { id = "islamic_shia", percent = 10 },
-            { id = "orthodox", percent = 5 },
+            { id = "islam_sunni", percent = 85 },
+            { id = "islam_shia", percent = 10 },
+            { id = "christian_byzantine", percent = 5 },
         },
     },
     {
@@ -2121,9 +2121,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "pagan", percent = 55 },
-            { id = "catholic", percent = 35 },
-            { id = "orthodox", percent = 10 },
+            { id = "pagan_baltic", percent = 55 },
+            { id = "christian_latin", percent = 35 },
+            { id = "christian_byzantine", percent = 10 },
         },
     },
     {
@@ -2134,7 +2134,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 80 }, { id = "catholic", percent = 20 } },
+        religions = { { id = "pagan_baltic", percent = 80 }, { id = "christian_latin", percent = 20 } },
     },
     {
         type = "territory",
@@ -2144,7 +2144,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 65 }, { id = "catholic", percent = 35 } },
+        religions = { { id = "pagan_baltic", percent = 65 }, { id = "christian_latin", percent = 35 } },
     },
     {
         type = "territory",
@@ -2154,7 +2154,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -2164,7 +2164,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -2174,7 +2174,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 85 }, { id = "pagan", percent = 15 } },
+        religions = { { id = "christian_latin", percent = 85 }, { id = "pagan_baltic", percent = 15 } },
     },
     {
         type = "territory",
@@ -2184,7 +2184,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 93 }, { id = "pagan", percent = 7 } },
+        religions = { { id = "christian_latin", percent = 93 }, { id = "pagan_baltic", percent = 7 } },
     },
     {
         type = "territory",
@@ -2194,7 +2194,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 88 }, { id = "pagan", percent = 12 } },
+        religions = { { id = "christian_latin", percent = 88 }, { id = "pagan_baltic", percent = 12 } },
     },
     {
         type = "territory",
@@ -2204,7 +2204,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "catholic", percent = 90 }, { id = "pagan", percent = 10 } },
+        religions = { { id = "christian_latin", percent = 90 }, { id = "pagan_baltic", percent = 10 } },
     },
     {
         type = "territory",
@@ -2214,7 +2214,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 90 }, { id = "orthodox", percent = 10 } },
+        religions = { { id = "pagan_baltic", percent = 90 }, { id = "christian_byzantine", percent = 10 } },
     },
     {
         type = "territory",
@@ -2225,9 +2225,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "pagan", percent = 85 },
-            { id = "orthodox", percent = 10 },
-            { id = "catholic", percent = 5 },
+            { id = "pagan_baltic", percent = 85 },
+            { id = "christian_byzantine", percent = 10 },
+            { id = "christian_latin", percent = 5 },
         },
     },
     {
@@ -2238,7 +2238,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -2249,9 +2249,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 65 },
-            { id = "catholic", percent = 20 },
-            { id = "pagan", percent = 15 },
+            { id = "christian_byzantine", percent = 65 },
+            { id = "christian_latin", percent = 20 },
+            { id = "pagan_baltic", percent = 15 },
         },
     },
     {
@@ -2262,7 +2262,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -2272,7 +2272,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -2282,7 +2282,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -2293,9 +2293,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 45 },
-            { id = "pagan", percent = 45 },
-            { id = "islamic_sunni", percent = 10 },
+            { id = "christian_byzantine", percent = 45 },
+            { id = "pagan_baltic", percent = 45 },
+            { id = "islam_sunni", percent = 10 },
         },
     },
     {
@@ -2306,7 +2306,7 @@ data:extend({
         fertility = "rich",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 85 }, { id = "pagan", percent = 15 } },
+        religions = { { id = "christian_byzantine", percent = 85 }, { id = "pagan_baltic", percent = 15 } },
     },
     {
         type = "territory",
@@ -2317,9 +2317,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "orthodox", percent = 80 },
-            { id = "pagan", percent = 15 },
-            { id = "islamic_sunni", percent = 5 },
+            { id = "christian_byzantine", percent = 80 },
+            { id = "pagan_baltic", percent = 15 },
+            { id = "islam_sunni", percent = 5 },
         },
     },
     {
@@ -2331,9 +2331,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "pagan", percent = 60 },
-            { id = "orthodox", percent = 30 },
-            { id = "islamic_sunni", percent = 10 },
+            { id = "pagan_baltic", percent = 60 },
+            { id = "christian_byzantine", percent = 30 },
+            { id = "islam_sunni", percent = 10 },
         },
     },
     {
@@ -2344,7 +2344,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 80 }, { id = "pagan", percent = 20 } },
+        religions = { { id = "christian_byzantine", percent = 80 }, { id = "pagan_baltic", percent = 20 } },
     },
     {
         type = "territory",
@@ -2354,7 +2354,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 75 }, { id = "pagan", percent = 25 } },
+        religions = { { id = "christian_byzantine", percent = 75 }, { id = "pagan_baltic", percent = 25 } },
     },
     {
         type = "territory",
@@ -2364,7 +2364,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "pagan", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "pagan_baltic", percent = 40 } },
     },
     {
         type = "territory",
@@ -2374,7 +2374,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 1 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 70 }, { id = "pagan", percent = 30 } },
+        religions = { { id = "christian_byzantine", percent = 70 }, { id = "pagan_baltic", percent = 30 } },
     },
     {
         type = "territory",
@@ -2384,7 +2384,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 65 }, { id = "pagan", percent = 35 } },
+        religions = { { id = "christian_byzantine", percent = 65 }, { id = "pagan_baltic", percent = 35 } },
     },
     {
         type = "territory",
@@ -2394,7 +2394,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 65 }, { id = "pagan", percent = 35 } },
+        religions = { { id = "christian_byzantine", percent = 65 }, { id = "pagan_baltic", percent = 35 } },
     },
     {
         type = "territory",
@@ -2404,7 +2404,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 30 }, { id = "islamic_sunni", percent = 20 }, { id = "pagan", percent = 50 } },
+        religions = { { id = "christian_byzantine", percent = 30 }, { id = "islam_sunni", percent = 20 }, { id = "pagan_baltic", percent = 50 } },
     },
     {
         type = "territory",
@@ -2414,7 +2414,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 20 }, { id = "islamic_sunni", percent = 30 }, { id = "pagan", percent = 50 } },
+        religions = { { id = "christian_byzantine", percent = 20 }, { id = "islam_sunni", percent = 30 }, { id = "pagan_baltic", percent = 50 } },
     },
     {
         type = "territory",
@@ -2424,7 +2424,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 20 }, { id = "islamic_sunni", percent = 30 }, { id = "pagan", percent = 50 } },
+        religions = { { id = "christian_byzantine", percent = 20 }, { id = "islam_sunni", percent = 30 }, { id = "pagan_baltic", percent = 50 } },
     },
     {
         type = "territory",
@@ -2434,7 +2434,7 @@ data:extend({
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 60 }, { id = "orthodox", percent = 40 } },
+        religions = { { id = "pagan_baltic", percent = 60 }, { id = "christian_byzantine", percent = 40 } },
     },
     {
         type = "territory",
@@ -2444,7 +2444,7 @@ data:extend({
         fertility = "average",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 65 }, { id = "pagan", percent = 35 } },
+        religions = { { id = "christian_byzantine", percent = 65 }, { id = "pagan_baltic", percent = 35 } },
     },
     {
         type = "territory",
@@ -2454,7 +2454,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "orthodox", percent = 60 }, { id = "pagan", percent = 40 } },
+        religions = { { id = "christian_byzantine", percent = 60 }, { id = "pagan_baltic", percent = 40 } },
     },
     {
         type = "territory",
@@ -2464,7 +2464,7 @@ data:extend({
         fertility = "good",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "islamic_sunni", percent = 70 }, { id = "pagan", percent = 30 } },
+        religions = { { id = "islam_sunni", percent = 70 }, { id = "pagan_baltic", percent = 30 } },
     },
     {
         type = "territory",
@@ -2474,7 +2474,7 @@ data:extend({
         fertility = "poor",
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
-        religions = { { id = "pagan", percent = 70 }, { id = "islamic_sunni", percent = 30 } },
+        religions = { { id = "pagan_baltic", percent = 70 }, { id = "islam_sunni", percent = 30 } },
     },
     {
         type = "territory",
@@ -2485,9 +2485,9 @@ data:extend({
         buildings = { { chain = "castle", level = 0 } },
         plague_stricken = false,
         religions = {
-            { id = "pagan", percent = 55 },
-            { id = "islamic_sunni", percent = 40 },
-            { id = "orthodox", percent = 5 },
+            { id = "pagan_baltic", percent = 55 },
+            { id = "islam_sunni", percent = 40 },
+            { id = "christian_byzantine", percent = 5 },
         },
     },
 })

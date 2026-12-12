@@ -214,35 +214,35 @@ msgctxt "content.buildings.grand_cathedral.Description"
 msgid "A great cathedral that draws clergy and pilgrims from afar."
 msgstr "Grande cathédrale attirant clercs et pèlerins venus de loin."
 
-msgctxt "content.buildings.orthodox_chapel.Name"
-msgid "Orthodox Chapel"
-msgstr "Chapelle orthodoxe"
+msgctxt "content.buildings.christian_byzantine_chapel.Name"
+msgid "christian_byzantine Chapel"
+msgstr "Chapelle christian_byzantinee"
 
-msgctxt "content.buildings.orthodox_chapel.Description"
+msgctxt "content.buildings.christian_byzantine_chapel.Description"
 msgid "A small place of worship serving the local community."
 msgstr "Petit lieu de culte pour la communauté locale."
 
-msgctxt "content.buildings.orthodox_church.Name"
-msgid "Orthodox Church"
-msgstr "Église orthodoxe"
+msgctxt "content.buildings.christian_byzantine_church.Name"
+msgid "christian_byzantine Church"
+msgstr "Église christian_byzantinee"
 
-msgctxt "content.buildings.orthodox_church.Description"
+msgctxt "content.buildings.christian_byzantine_church.Description"
 msgid "A parish church for worship and the local clergy."
 msgstr "Église paroissiale accueillant les fidèles et le clergé local."
 
 msgctxt "content.buildings.katholikon.Name"
 msgid "Katholikon"
-msgstr "Catholicon"
+msgstr "christian_latinon"
 
 msgctxt "content.buildings.katholikon.Description"
 msgid "A larger church that serves the surrounding district."
 msgstr "Grande église desservant les environs."
 
-msgctxt "content.buildings.orthodox_cathedral.Name"
-msgid "Orthodox Cathedral"
-msgstr "Cathédrale orthodoxe"
+msgctxt "content.buildings.christian_byzantine_cathedral.Name"
+msgid "christian_byzantine Cathedral"
+msgstr "Cathédrale christian_byzantinee"
 
-msgctxt "content.buildings.orthodox_cathedral.Description"
+msgctxt "content.buildings.christian_byzantine_cathedral.Description"
 msgid "A cathedral that anchors religious life across the region."
 msgstr "Cathédrale au cœur de la vie religieuse de la région."
 
@@ -254,19 +254,11 @@ msgctxt "content.buildings.patriarchal_cathedral.Description"
 msgid "A major cathedral and seat of senior clergy."
 msgstr "Grande cathédrale servant de siège au haut clergé."
 
-msgctxt "content.buildings.sunni_musalla.Name"
-msgid "Sunni Musalla"
-msgstr "Musallā sunnique"
+msgctxt "content.buildings.musalla.Name"
+msgid "Musalla"
+msgstr "Musalla"
 
-msgctxt "content.buildings.sunni_musalla.Description"
-msgid "A place for communal prayer close to the settlement."
-msgstr "Lieu de prière collective proche de la localité."
-
-msgctxt "content.buildings.shia_musalla.Name"
-msgid "Shia Musalla"
-msgstr "Musallā chiite"
-
-msgctxt "content.buildings.shia_musalla.Description"
+msgctxt "content.buildings.musalla.Description"
 msgid "A place for communal prayer close to the settlement."
 msgstr "Lieu de prière collective proche de la localité."
 
@@ -299,6 +291,46 @@ msgid "Grand Mosque"
 msgstr "Mosquée monumentale"
 
 msgctxt "content.buildings.grand_mosque.Description"
+msgid "A prominent center of worship and religious learning."
+msgstr "Grand centre de prière et d'enseignement religieux."
+
+msgctxt "content.buildings.shia_musalla.Name"
+msgid "Shia Musalla"
+msgstr "Musalla chiite"
+
+msgctxt "content.buildings.shia_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr "Lieu de prière collective proche de la localité."
+
+msgctxt "content.buildings.shia_mosque.Name"
+msgid "Shia Mosque"
+msgstr "Mosquée chiite"
+
+msgctxt "content.buildings.shia_mosque.Description"
+msgid "A mosque for regular worship and religious instruction."
+msgstr "Mosquée accueillant les prières régulières et l'enseignement religieux."
+
+msgctxt "content.buildings.shia_jami_mosque.Name"
+msgid "Shia Jami Mosque"
+msgstr "Mosquée du vendredi chiite"
+
+msgctxt "content.buildings.shia_jami_mosque.Description"
+msgid "A congregational mosque serving the wider district."
+msgstr "Mosquée du vendredi chiite desservant les environs."
+
+msgctxt "content.buildings.shia_great_mosque.Name"
+msgid "Shia Great Mosque"
+msgstr "Shia Great Mosque"
+
+msgctxt "content.buildings.shia_great_mosque.Description"
+msgid "A major mosque for worship and public gathering."
+msgstr "Grande mosquée pour la prière et les rassemblements publics."
+
+msgctxt "content.buildings.shia_grand_mosque.Name"
+msgid "Shia Grand Mosque"
+msgstr "Shia Grand Mosque"
+
+msgctxt "content.buildings.shia_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr "Grand centre de prière et d'enseignement religieux."
 

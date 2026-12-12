@@ -151,7 +151,7 @@ msgid "Coloman was educated for the Church before becoming king, and his learnin
 msgstr ""
 
 msgctxt "content.factions.byz.Name"
-msgid "Byzantine Empire"
+msgid "Eastern Roman Empire"
 msgstr ""
 
 msgctxt "content.factions.byz.Description"

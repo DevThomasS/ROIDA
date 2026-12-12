@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "content.religions.christian_latin.Name"
+msgid "Latin Christianity"
+msgstr "Lateinisches Christentum"
+
+msgctxt "content.religions.christian_byzantine.Name"
+msgid "Byzantine Christianity"
+msgstr "Byzantinisches Christentum"
+
+msgctxt "content.religions.christian_oriental.Name"
+msgid "Oriental Christianity"
+msgstr "Orientalisches Christentum"
+
+msgctxt "content.religions.islam_sunni.Name"
+msgid "Suuni Islamic"
+msgstr "Sunnitischer Islam"
+
+msgctxt "content.religions.islam_shia.Name"
+msgid "Shia Islamic"
+msgstr "Schiitischer Islam"
+
+msgctxt "content.religions.islam_ibadi.Name"
+msgid "Ibadi Islamic"
+msgstr "Ibaditischer Islam"
+
+msgctxt "content.religions.pagan_baltic.Name"
+msgid "Baltic Paganism"
+msgstr "Baltisches Heidentum"
+
+msgctxt "content.religions.pagan_african.Name"
+msgid "African Paganism"
+msgstr "Afrikanisches Heidentum"
+
+msgctxt "content.religions.pagan_tengri.Name"
+msgid "Tengri Paganism"
+msgstr "Tengrisches Heidentum"
+
+msgctxt "content.religions.judaism.Name"
+msgid "Judaism"
+msgstr "Judentum"
+
+msgctxt "content.religions.zoroastrianism.Name"
+msgid "Zoroastrianism"
+msgstr "Zoroastranismus"
+
+msgctxt "content.religions.hinduism.Name"
+msgid "Hinduism"
+msgstr "Hinduismus"
+
+msgctxt "content.religions.buddhism.Name"
+msgid "Buddhism"
+msgstr "Buddhismus"

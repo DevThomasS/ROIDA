@@ -151,8 +151,8 @@ msgid "Coloman was educated for the Church before becoming king, and his learnin
 msgstr "Coloman a été préparé à une carrière ecclésiastique avant de devenir roi, et son érudition contribue à sa renommée. La Hongrie a récemment vu passer les armées de la croisade et vaincu un roi rival en Croatie. Le sort de la Croatie n'est pas encore réglé, tandis qu'Álmos, frère de Coloman, détient un puissant duché et revendique lui aussi la succession."
 
 msgctxt "content.factions.byz.Name"
-msgid "Byzantine Empire"
-msgstr "Empire byzantin"
+msgid "Eastern Roman Empire"
+msgstr " Empire romain d'Orient"
 
 msgctxt "content.factions.byz.Description"
 msgid "Alexios Komnenos has recovered Nicaea and much of western Anatolia in the wake of the First Crusade. Constantinople still commands the empire's wealth and government, but the recovery has brought difficult neighbours: crusader leaders who promised to return imperial lands now hold principalities of their own. Antioch is the most bitter point of dispute."

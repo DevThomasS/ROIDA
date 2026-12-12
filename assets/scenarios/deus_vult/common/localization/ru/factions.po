@@ -151,8 +151,8 @@ msgid "Coloman was educated for the Church before becoming king, and his learnin
 msgstr "Прежде чем стать королём, Кальман получил образование для церковной службы. Теперь он известен своей учёностью. Недавно через венгерские земли прошли армии крестоносцев, а в Хорватии был разбит соперничающий король. Хорватский вопрос ещё не решён окончательно, тогда как брат Кальмана Альмош сохраняет сильное герцогство и собственные притязания на наследование престола."
 
 msgctxt "content.factions.byz.Name"
-msgid "Byzantine Empire"
-msgstr "Византийская империя"
+msgid "Eastern Roman Empire"
+msgstr "Восточная Римская империя"
 
 msgctxt "content.factions.byz.Description"
 msgid "Alexios Komnenos has recovered Nicaea and much of western Anatolia in the wake of the First Crusade. Constantinople still commands the empire's wealth and government, but the recovery has brought difficult neighbours: crusader leaders who promised to return imperial lands now hold principalities of their own. Antioch is the most bitter point of dispute."

@@ -13,7 +13,7 @@ data:extend({
         capital = "lothian",
         starting_money = 5000,
         culture = "celtic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -41,7 +41,7 @@ data:extend({
         capital = "tir_eoghain",
         starting_money = 5000,
         culture = "celtic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -69,7 +69,7 @@ data:extend({
         capital = "tipperary",
         starting_money = 5000,
         culture = "celtic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -97,7 +97,7 @@ data:extend({
         capital = "wales",
         starting_money = 5000,
         culture = "celtic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -125,7 +125,7 @@ data:extend({
         capital = "middlesex",
         starting_money = 5000,
         culture = "francien",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -151,7 +151,7 @@ data:extend({
         capital = "ile_de_france",
         starting_money = 5000,
         culture = "francien",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -177,7 +177,7 @@ data:extend({
         capital = "tierra_de_campos",
         starting_money = 5000,
         culture = "iberian",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -203,7 +203,7 @@ data:extend({
         capital = "entre_douro",
         starting_money = 5000,
         culture = "iberian",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -229,7 +229,7 @@ data:extend({
         capital = "catalonia",
         starting_money = 5000,
         culture = "iberian",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -255,7 +255,7 @@ data:extend({
         capital = "hordaland",
         starting_money = 5000,
         culture = "norse",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -283,7 +283,7 @@ data:extend({
         capital = "zealand",
         starting_money = 5000,
         culture = "norse",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -311,7 +311,7 @@ data:extend({
         capital = "uppland",
         starting_money = 5000,
         culture = "norse",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
             "battle/audio/horns/charge_horn_1_2.wav",
@@ -339,7 +339,7 @@ data:extend({
         capital = "rheingau",
         starting_money = 5000,
         culture = "germanic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -365,7 +365,7 @@ data:extend({
         capital = "dogado",
         starting_money = 5000,
         culture = "italic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -386,7 +386,7 @@ data:extend({
         capital = "arno_coast",
         starting_money = 5000,
         culture = "italic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -407,7 +407,7 @@ data:extend({
         capital = "latium",
         starting_money = 5000,
         culture = "italic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -428,7 +428,7 @@ data:extend({
         capital = "apulia",
         starting_money = 5000,
         culture = "italic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -449,7 +449,7 @@ data:extend({
         capital = "pannonia",
         starting_money = 5000,
         culture = "slavic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -470,7 +470,7 @@ data:extend({
         capital = "thrace",
         starting_money = 5000,
         culture = "byzantine",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
@@ -491,7 +491,7 @@ data:extend({
         capital = "lycaonia",
         starting_money = 5000,
         culture = "turkic",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -518,7 +518,7 @@ data:extend({
         capital = "morocco",
         starting_money = 5000,
         culture = "african",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -545,7 +545,7 @@ data:extend({
         capital = "kabylia",
         starting_money = 5000,
         culture = "african",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -572,7 +572,7 @@ data:extend({
         capital = "ifriqiya",
         starting_money = 5000,
         culture = "african",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -599,7 +599,7 @@ data:extend({
         capital = "jafara",
         starting_money = 5000,
         culture = "african",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -626,7 +626,7 @@ data:extend({
         capital = "misr",
         starting_money = 5000,
         culture = "african",
-        religion = "islamic_shia",
+        religion = "islam_shia",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -653,7 +653,7 @@ data:extend({
         capital = "amuq",
         starting_money = 5000,
         culture = "francien",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -679,7 +679,7 @@ data:extend({
         capital = "judea",
         starting_money = 5000,
         culture = "francien",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_3_1.wav",
             "battle/audio/horns/charge_horn_3_2.wav",
@@ -705,7 +705,7 @@ data:extend({
         capital = "jibal",
         starting_money = 5000,
         culture = "turkic",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -732,7 +732,7 @@ data:extend({
         capital = "western_pomerania",
         starting_money = 5000,
         culture = "slavic",
-        religion = "pagan",
+        religion = "pagan_baltic",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -760,7 +760,7 @@ data:extend({
         capital = "lesser_poland",
         starting_money = 5000,
         culture = "slavic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -788,7 +788,7 @@ data:extend({
         capital = "dvina",
         starting_money = 5000,
         culture = "slavic",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -816,7 +816,7 @@ data:extend({
         capital = "dnieper",
         starting_money = 5000,
         culture = "slavic",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -844,7 +844,7 @@ data:extend({
         capital = "ilmen",
         starting_money = 5000,
         culture = "slavic",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -872,7 +872,7 @@ data:extend({
         capital = "pripyat",
         starting_money = 5000,
         culture = "slavic",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -900,7 +900,7 @@ data:extend({
         capital = "meshchera",
         starting_money = 5000,
         culture = "slavic",
-        religion = "orthodox",
+        religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -928,7 +928,7 @@ data:extend({
         capital = "porossia",
         starting_money = 5000,
         culture = "nomadic",
-        religion = "pagan",
+        religion = "pagan_tengri",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -956,7 +956,7 @@ data:extend({
         capital = "volga_bulgaria",
         starting_money = 5000,
         culture = "nomadic",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -984,7 +984,7 @@ data:extend({
         capital = "middle_volga",
         starting_money = 5000,
         culture = "nomadic",
-        religion = "pagan",
+        religion = "judaism",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",

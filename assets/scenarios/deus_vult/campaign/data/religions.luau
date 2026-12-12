@@ -1,0 +1,81 @@
+data:extend({
+    {
+        type = "religion",
+        id = "christian_latin",
+        religious_leader_faction = "pap",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = true,
+    },
+    {
+        type = "religion",
+        id = "christian_byzantine",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "christian_oriental",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "islam_sunni",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "islam_shia",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "islam_ibadi",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "pagan_baltic",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "pagan_african",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "pagan_tengri",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "judaism",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "zoroastrianism",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "hinduism",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
+        id = "buddhism",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+})

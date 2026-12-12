@@ -214,19 +214,19 @@ msgctxt "content.buildings.grand_cathedral.Description"
 msgid "A great cathedral that draws clergy and pilgrims from afar."
 msgstr ""
 
-msgctxt "content.buildings.orthodox_chapel.Name"
-msgid "Orthodox Chapel"
+msgctxt "content.buildings.christian_byzantine_chapel.Name"
+msgid "christian_byzantine Chapel"
 msgstr ""
 
-msgctxt "content.buildings.orthodox_chapel.Description"
+msgctxt "content.buildings.christian_byzantine_chapel.Description"
 msgid "A small place of worship serving the local community."
 msgstr ""
 
-msgctxt "content.buildings.orthodox_church.Name"
-msgid "Orthodox Church"
+msgctxt "content.buildings.christian_byzantine_church.Name"
+msgid "christian_byzantine Church"
 msgstr ""
 
-msgctxt "content.buildings.orthodox_church.Description"
+msgctxt "content.buildings.christian_byzantine_church.Description"
 msgid "A parish church for worship and the local clergy."
 msgstr ""
 
@@ -238,11 +238,11 @@ msgctxt "content.buildings.katholikon.Description"
 msgid "A larger church that serves the surrounding district."
 msgstr ""
 
-msgctxt "content.buildings.orthodox_cathedral.Name"
-msgid "Orthodox Cathedral"
+msgctxt "content.buildings.christian_byzantine_cathedral.Name"
+msgid "christian_byzantine Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.orthodox_cathedral.Description"
+msgctxt "content.buildings.christian_byzantine_cathedral.Description"
 msgid "A cathedral that anchors religious life across the region."
 msgstr ""
 
@@ -254,19 +254,11 @@ msgctxt "content.buildings.patriarchal_cathedral.Description"
 msgid "A major cathedral and seat of senior clergy."
 msgstr ""
 
-msgctxt "content.buildings.sunni_musalla.Name"
-msgid "Sunni Musalla"
+msgctxt "content.buildings.musalla.Name"
+msgid "Musalla"
 msgstr ""
 
-msgctxt "content.buildings.sunni_musalla.Description"
-msgid "A place for communal prayer close to the settlement."
-msgstr ""
-
-msgctxt "content.buildings.shia_musalla.Name"
-msgid "Shia Musalla"
-msgstr ""
-
-msgctxt "content.buildings.shia_musalla.Description"
+msgctxt "content.buildings.musalla.Description"
 msgid "A place for communal prayer close to the settlement."
 msgstr ""
 
@@ -299,6 +291,46 @@ msgid "Grand Mosque"
 msgstr ""
 
 msgctxt "content.buildings.grand_mosque.Description"
+msgid "A prominent center of worship and religious learning."
+msgstr ""
+
+msgctxt "content.buildings.shia_musalla.Name"
+msgid "Shia Musalla"
+msgstr ""
+
+msgctxt "content.buildings.shia_musalla.Description"
+msgid "A place for communal prayer close to the settlement."
+msgstr ""
+
+msgctxt "content.buildings.shia_mosque.Name"
+msgid "Shia Mosque"
+msgstr ""
+
+msgctxt "content.buildings.shia_mosque.Description"
+msgid "A mosque for regular worship and religious instruction."
+msgstr ""
+
+msgctxt "content.buildings.shia_jami_mosque.Name"
+msgid "Shia Jami Mosque"
+msgstr ""
+
+msgctxt "content.buildings.shia_jami_mosque.Description"
+msgid "A congregational mosque serving the wider district."
+msgstr ""
+
+msgctxt "content.buildings.shia_great_mosque.Name"
+msgid "Shia Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.shia_great_mosque.Description"
+msgid "A major mosque for worship and public gathering."
+msgstr ""
+
+msgctxt "content.buildings.shia_grand_mosque.Name"
+msgid "Shia Grand Mosque"
+msgstr ""
+
+msgctxt "content.buildings.shia_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr ""
 
