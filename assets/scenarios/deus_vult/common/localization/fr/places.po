@@ -558,6 +558,38 @@ msgctxt "content.places.finland.City"
 msgid "Aura"
 msgstr "Aura"
 
+msgctxt "content.places.karelia.Name"
+msgid "Karelia"
+msgstr "Carélie"
+
+msgctxt "content.places.karelia.City"
+msgid "Karelia"
+msgstr "Carélie"
+
+msgctxt "content.places.mansi.Name"
+msgid "Mansi"
+msgstr "Mansi"
+
+msgctxt "content.places.mansi.City"
+msgid "Kermenchuk"
+msgstr "Kermenchouk"
+
+msgctxt "content.places.khanty.Name"
+msgid "Khanty"
+msgstr "Khanty"
+
+msgctxt "content.places.khanty.City"
+msgid "Bashkir"
+msgstr "Bachkir"
+
+msgctxt "content.places.ukek.Name"
+msgid "Ukek"
+msgstr "Ukek"
+
+msgctxt "content.places.ukek.City"
+msgid "Ukek"
+msgstr "Ukek"
+
 msgctxt "content.places.lower_rhine.Name"
 msgid "Lower Rhine"
 msgstr "Rhin inférieur"
@@ -1743,20 +1775,20 @@ msgid "Bulgar"
 msgstr "Bolgar"
 
 msgctxt "content.places.volgadon_portage.Name"
-msgid "Volga-Don portage"
-msgstr "Portage Volga-Don"
+msgid "Khazaria"
+msgstr "Khazarie"
 
 msgctxt "content.places.volgadon_portage.City"
-msgid "Volga-Don encampment"
-msgstr "Campement Volga-Don"
+msgid "Majar"
+msgstr "Majar"
 
 msgctxt "content.places.middle_volga.Name"
-msgid "Middle Volga"
-msgstr "Moyenne-Volga"
+msgid "Sarai"
+msgstr "Sarai"
 
 msgctxt "content.places.middle_volga.City"
-msgid "Middle Volga encampment"
-msgstr "Campement de la Moyenne-Volga"
+msgid "Sarai-Batu"
+msgstr "Sarai-Batou"
 
 msgctxt "content.places.dongola.Name"
 msgid "Nubia"

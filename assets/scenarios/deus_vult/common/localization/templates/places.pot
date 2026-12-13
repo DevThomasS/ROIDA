@@ -558,6 +558,38 @@ msgctxt "content.places.finland.City"
 msgid "Aura"
 msgstr ""
 
+msgctxt "content.places.karelia.Name"
+msgid "Karelia"
+msgstr ""
+
+msgctxt "content.places.karelia.City"
+msgid "Karelia"
+msgstr ""
+
+msgctxt "content.places.mansi.Name"
+msgid "Mansi"
+msgstr ""
+
+msgctxt "content.places.mansi.City"
+msgid "Kermenchuk"
+msgstr ""
+
+msgctxt "content.places.khanty.Name"
+msgid "Khanty"
+msgstr ""
+
+msgctxt "content.places.khanty.City"
+msgid "Bashkir"
+msgstr ""
+
+msgctxt "content.places.ukek.Name"
+msgid "Ukek"
+msgstr ""
+
+msgctxt "content.places.ukek.City"
+msgid "Ukek"
+msgstr ""
+
 msgctxt "content.places.lower_rhine.Name"
 msgid "Lower Rhine"
 msgstr ""
@@ -1799,19 +1831,19 @@ msgid "Bulgar"
 msgstr ""
 
 msgctxt "content.places.volgadon_portage.Name"
-msgid "Volga-Don portage"
+msgid "Khazaria"
 msgstr ""
 
 msgctxt "content.places.volgadon_portage.City"
-msgid "Volga-Don encampment"
+msgid "Majar"
 msgstr ""
 
 msgctxt "content.places.middle_volga.Name"
-msgid "Middle Volga"
+msgid "Sarai"
 msgstr ""
 
 msgctxt "content.places.middle_volga.City"
-msgid "Middle Volga encampment"
+msgid "Sarai-Batu"
 msgstr ""
 
 msgctxt "content.places.dongola.Name"

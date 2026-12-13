@@ -102,6 +102,22 @@ msgctxt "content.factions.swe.Description"
 msgid "Inge the Elder's support for Christianity has brought his court into direct correspondence with Rome. Yet royal authority is uneven, and memories of rival kings and resistance to the new faith are recent. To the west, Magnus of Norway claims lands around Lake Vänern, placing the border districts at the centre of a dispute between the two kings."
 msgstr "Le soutien d'Inge l'Ancien au christianisme a conduit sa cour à correspondre directement avec Rome. L'autorité royale demeure pourtant inégale, et le souvenir des rois rivaux comme des résistances à la nouvelle foi est encore récent. À l'ouest, Magnus de Norvège revendique des terres autour du lac Vänern, plaçant les districts frontaliers au centre d'un différend entre les deux rois."
 
+msgctxt "content.factions.fin.Name"
+msgid "Finland"
+msgstr "Finlande"
+
+msgctxt "content.factions.fin.Description"
+msgid "The land is held by no single throne. The bishopric of Henry, first sent from Sweden, has not yet taken root, and the old ways persist in the interior. To the east, Novgorod's merchants still trade along the coast, and to the west, Eric of Sweden presses for a foothold. Between these claims, the tribes of Tavastia, Karelia, and the south coast answer to their own chieftains."
+msgstr "Aucun trône ne tient ce pays. L'évêché d'Henri, envoyé pour la première fois de Suède, n'a pas encore pris racine, et les anciennes coutumes persistent à l'intérieur des terres. À l'est, les marchands de Novgorod continuent de commercer le long de la côte, et à l'ouest, Erik de Suède pousse pour s'y établir. Entre ces prétentions, les tribus de Tavastie, de Carélie et de la côte sud ne répondent qu'à leurs propres chefs."
+
+msgctxt "content.factions.ygr.Name"
+msgid "Yugra"
+msgstr "Ougra"
+
+msgctxt "content.factions.ygr.Description"
+msgid "The rivers of the northern forest carry the Mansi and Khanty through a vast expanse where no foreign law reaches. To the west, Novgorod's traders follow the same waterways and ask that the old ways be abandoned; to the south, the courts of Volga Bulgaria speak of a single God and a single book. Between these two claims, the clans hold their own — divided by river and by the reach of the shaman's drum, answering to no throne and no caliph."
+msgstr "Les rivières de la forêt du nord portent les Mansi et les Khanty à travers un vaste espace où aucune loi étrangère n'atteint. À l'ouest, les marchands de Novgorod suivent les mêmes voies d'eau et demandent que les anciennes coutumes soient abandonnées ; au sud, les cours de la Bulgarie de la Volga parlent d'un Dieu unique et d'un livre unique. Entre ces deux prétentions, les clans se tiennent eux-mêmes — divisés par la rivière et par la portée du tambour du chamane, ne répondant à aucun trône et à aucun calife."
+
 msgctxt "content.factions.hre.Name"
 msgid "Holy Roman Empire"
 msgstr "Saint-Empire romain germanique"

@@ -1822,7 +1822,7 @@ msgid "Bjarni"
 msgstr ""
 
 msgctxt "names.characters.bjorn"
-msgid "Bjorn"
+msgid "Björn"
 msgstr ""
 
 msgctxt "names.characters.blanche"
@@ -15119,4 +15119,596 @@ msgstr ""
 
 msgctxt "names.characters.gulkan"
 msgid "Gulkan"
+msgstr ""
+
+msgctxt "names.characters.lembi"
+msgid "Lembi"
+msgstr ""
+
+msgctxt "names.characters.mieli"
+msgid "Mieli"
+msgstr ""
+
+msgctxt "names.characters.ilha"
+msgid "Ilha"
+msgstr ""
+
+msgctxt "names.characters.urho"
+msgid "Urho"
+msgstr ""
+
+msgctxt "names.characters.ahti"
+msgid "Ahti"
+msgstr ""
+
+msgctxt "names.characters.veikko"
+msgid "Veikko"
+msgstr ""
+
+msgctxt "names.characters.kalevi"
+msgid "Kalevi"
+msgstr ""
+
+msgctxt "names.characters.ilmari"
+msgid "Ilmari"
+msgstr ""
+
+msgctxt "names.characters.vaino"
+msgid "Väinö"
+msgstr ""
+
+msgctxt "names.characters.tietja"
+msgid "Tietjä"
+msgstr ""
+
+msgctxt "names.characters.mielikka"
+msgid "Mielikka"
+msgstr ""
+
+msgctxt "names.characters.lemmitty"
+msgid "Lemmitty"
+msgstr ""
+
+msgctxt "names.characters.hyvalempi"
+msgid "Hyvälempi"
+msgstr ""
+
+msgctxt "names.characters.mielivalta"
+msgid "Mielivalta"
+msgstr ""
+
+msgctxt "names.characters.ihalempi"
+msgid "Ihalempi"
+msgstr ""
+
+msgctxt "names.characters.juhani"
+msgid "Juhani"
+msgstr ""
+
+msgctxt "names.characters.mikko"
+msgid "Mikko"
+msgstr ""
+
+msgctxt "names.characters.matti"
+msgid "Matti"
+msgstr ""
+
+msgctxt "names.characters.veli"
+msgid "Veli"
+msgstr ""
+
+msgctxt "names.characters.jaakko"
+msgid "Jaakko"
+msgstr ""
+
+msgctxt "names.characters.sten"
+msgid "Sten"
+msgstr ""
+
+msgctxt "names.characters.olof"
+msgid "Olof"
+msgstr ""
+
+msgctxt "names.characters.ragnvald"
+msgid "Ragnvald"
+msgstr ""
+
+msgctxt "names.characters.ragnar"
+msgid "Ragnar"
+msgstr ""
+
+msgctxt "names.characters.sveno"
+msgid "Sveno"
+msgstr ""
+
+msgctxt "names.characters.leif"
+msgid "Leif"
+msgstr ""
+
+msgctxt "names.characters.thorstein"
+msgid "Thorstein"
+msgstr ""
+
+msgctxt "names.characters.guttorm"
+msgid "Guttorm"
+msgstr ""
+
+msgctxt "names.characters.ivar"
+msgid "Ivar"
+msgstr ""
+
+msgctxt "names.characters.tryggve"
+msgid "Tryggve"
+msgstr ""
+
+msgctxt "names.characters.rolf"
+msgid "Rolf"
+msgstr ""
+
+msgctxt "names.characters.halvdan"
+msgid "Halvdan"
+msgstr ""
+
+msgctxt "names.characters.sigtryggr"
+msgid "Sigtryggr"
+msgstr ""
+
+msgctxt "names.characters.odd"
+msgid "Odd"
+msgstr ""
+
+msgctxt "names.characters.sighvat"
+msgid "Sighvat"
+msgstr ""
+
+msgctxt "names.characters.rikard"
+msgid "Rikard"
+msgstr ""
+
+msgctxt "names.characters.fornjot"
+msgid "Fornjot"
+msgstr ""
+
+msgctxt "names.characters.mottul"
+msgid "Mottul"
+msgstr ""
+
+msgctxt "names.characters.sumblum"
+msgid "Sumblum"
+msgstr ""
+
+msgctxt "names.characters.fravid"
+msgid "Fravid"
+msgstr ""
+
+msgctxt "names.characters.aino"
+msgid "Aino"
+msgstr ""
+
+msgctxt "names.characters.helmi"
+msgid "Helmi"
+msgstr ""
+
+msgctxt "names.characters.kerttu"
+msgid "Kerttu"
+msgstr ""
+
+msgctxt "names.characters.mai"
+msgid "Maija"
+msgstr ""
+
+msgctxt "names.characters.marja"
+msgid "Marja"
+msgstr ""
+
+msgctxt "names.characters.riina"
+msgid "Riina"
+msgstr ""
+
+msgctxt "names.characters.sanna"
+msgid "Sanna"
+msgstr ""
+
+msgctxt "names.characters.tuuli"
+msgid "Tuuli"
+msgstr ""
+
+msgctxt "names.characters.verna"
+msgid "Verna"
+msgstr ""
+
+msgctxt "names.characters.liisa"
+msgid "Liisa"
+msgstr ""
+
+msgctxt "names.characters.tyyne"
+msgid "Tyyne"
+msgstr ""
+
+msgctxt "names.characters.neiti"
+msgid "Neiti"
+msgstr ""
+
+msgctxt "names.characters.aiti"
+msgid "Aiti"
+msgstr ""
+
+msgctxt "names.characters.inker"
+msgid "Inkeri"
+msgstr ""
+
+msgctxt "names.characters.sirkka"
+msgid "Sirkka"
+msgstr ""
+
+msgctxt "names.characters.hella"
+msgid "Hella"
+msgstr ""
+
+msgctxt "names.characters.ingrid"
+msgid "Ingrid"
+msgstr ""
+
+msgctxt "names.characters.gunhild"
+msgid "Gunhild"
+msgstr ""
+
+msgctxt "names.characters.freja"
+msgid "Freya"
+msgstr ""
+
+msgctxt "names.characters.thyra"
+msgid "Thyra"
+msgstr ""
+
+msgctxt "names.characters.ulvhild"
+msgid "Ulvhild"
+msgstr ""
+
+msgctxt "names.characters.dagmar"
+msgid "Dagmar"
+msgstr ""
+
+msgctxt "names.characters.siglinde"
+msgid "Siglinde"
+msgstr ""
+
+msgctxt "names.characters.margareta"
+msgid "Margareta"
+msgstr ""
+
+msgctxt "names.characters.birgitta"
+msgid "Birgitta"
+msgstr ""
+
+msgctxt "names.characters.tyra"
+msgid "Tyra"
+msgstr ""
+
+msgctxt "names.characters.chukhpelek"
+msgid "Chukhpelek"
+msgstr ""
+
+msgctxt "names.characters.epkuv"
+msgid "Epkuv"
+msgstr ""
+
+msgctxt "names.characters.evtin"
+msgid "Evtin"
+msgstr ""
+
+msgctxt "names.characters.kuschta"
+msgid "Kuschta"
+msgstr ""
+
+msgctxt "names.characters.lyutya"
+msgid "Lyutya"
+msgstr ""
+
+msgctxt "names.characters.makshchim"
+msgid "Makshchim"
+msgstr ""
+
+msgctxt "names.characters.mikipur"
+msgid "Mikipur"
+msgstr ""
+
+msgctxt "names.characters.mikit"
+msgid "Mikit"
+msgstr ""
+
+msgctxt "names.characters.mikul"
+msgid "Mikul"
+msgstr ""
+
+msgctxt "names.characters.mikuv"
+msgid "Mikuv"
+msgstr ""
+
+msgctxt "names.characters.payal"
+msgid "Payal"
+msgstr ""
+
+msgctxt "names.characters.pilya"
+msgid "Pilya"
+msgstr ""
+
+msgctxt "names.characters.sanka"
+msgid "Sanka"
+msgstr ""
+
+msgctxt "names.characters.shcherki"
+msgid "Shcherki"
+msgstr ""
+
+msgctxt "names.characters.tepan"
+msgid "Tepan"
+msgstr ""
+
+msgctxt "names.characters.tyomkigi"
+msgid "Tyomkigi"
+msgstr ""
+
+msgctxt "names.characters.untary"
+msgid "Untary"
+msgstr ""
+
+msgctxt "names.characters.vashchka"
+msgid "Vashchka"
+msgstr ""
+
+msgctxt "names.characters.vashchkigi"
+msgid "Vashchkigi"
+msgstr ""
+
+msgctxt "names.characters.valakshchi"
+msgid "Vәlӑkshchi"
+msgstr ""
+
+msgctxt "names.characters.yarashch"
+msgid "Yarashch"
+msgstr ""
+
+msgctxt "names.characters.yoshchka"
+msgid "Yoshchka"
+msgstr ""
+
+msgctxt "names.characters.yoshchkigi"
+msgid "Yoshchkigi"
+msgstr ""
+
+msgctxt "names.characters.yukhur"
+msgid "Yukhur"
+msgstr ""
+
+msgctxt "names.characters.yuvan"
+msgid "Yuvan"
+msgstr ""
+
+msgctxt "names.characters.susne"
+msgid "Susne"
+msgstr ""
+
+msgctxt "names.characters.jalp"
+msgid "Jalp"
+msgstr ""
+
+msgctxt "names.characters.wit"
+msgid "Wit"
+msgstr ""
+
+msgctxt "names.characters.jingk"
+msgid "Jĭngk"
+msgstr ""
+
+msgctxt "names.characters.seban"
+msgid "Seban"
+msgstr ""
+
+msgctxt "names.characters.surkeng"
+msgid "Surkeng"
+msgstr ""
+
+msgctxt "names.characters.mutrang"
+msgid "Mutrang"
+msgstr ""
+
+msgctxt "names.characters.kaltes"
+msgid "Kalteś"
+msgstr ""
+
+msgctxt "names.characters.mans"
+msgid "Mańś"
+msgstr ""
+
+msgctxt "names.characters.mos"
+msgid "Moś"
+msgstr ""
+
+msgctxt "names.characters.por"
+msgid "Por"
+msgstr ""
+
+msgctxt "names.characters.asyah"
+msgid "As-yah"
+msgstr ""
+
+msgctxt "names.characters.kantek"
+msgid "Kantek"
+msgstr ""
+
+msgctxt "names.characters.khande"
+msgid "Khande"
+msgstr ""
+
+msgctxt "names.characters.hanto"
+msgid "Hantö"
+msgstr ""
+
+msgctxt "names.characters.ambal"
+msgid "Ambal"
+msgstr ""
+
+msgctxt "names.characters.aipin"
+msgid "Aipin"
+msgstr ""
+
+msgctxt "names.characters.alachev"
+msgid "Alachev"
+msgstr ""
+
+msgctxt "names.characters.vegul"
+msgid "Vegul"
+msgstr ""
+
+msgctxt "names.characters.yogra"
+msgid "Yogra"
+msgstr ""
+
+msgctxt "names.characters.magyari"
+msgid "Magyari"
+msgstr ""
+
+msgctxt "names.characters.tatar"
+msgid "Tatar"
+msgstr ""
+
+msgctxt "names.characters.kazi"
+msgid "Kazi"
+msgstr ""
+
+msgctxt "names.characters.batur"
+msgid "Batur"
+msgstr ""
+
+msgctxt "names.characters.khan"
+msgid "Khan"
+msgstr ""
+
+msgctxt "names.characters.litta"
+msgid "Litta"
+msgstr ""
+
+msgctxt "names.characters.lushcha"
+msgid "Lushcha"
+msgstr ""
+
+msgctxt "names.characters.marpa"
+msgid "Marpa"
+msgstr ""
+
+msgctxt "names.characters.palashka"
+msgid "Palashka"
+msgstr ""
+
+msgctxt "names.characters.petushch"
+msgid "Petushch"
+msgstr ""
+
+msgctxt "names.characters.tarashchya"
+msgid "Tarashchya"
+msgstr ""
+
+msgctxt "names.characters.urne"
+msgid "Urne"
+msgstr ""
+
+msgctxt "names.characters.vulga"
+msgid "Vulga"
+msgstr ""
+
+msgctxt "names.characters.vushchta"
+msgid "Vushchta"
+msgstr ""
+
+msgctxt "names.characters.liling"
+msgid "Liling"
+msgstr ""
+
+msgctxt "names.characters.potertan"
+msgid "Potertan"
+msgstr ""
+
+msgctxt "names.characters.xum"
+msgid "Xum"
+msgstr ""
+
+msgctxt "names.characters.xon"
+msgid "Xon"
+msgstr ""
+
+msgctxt "names.characters.wurt"
+msgid "Wurt"
+msgstr ""
+
+msgctxt "names.characters.ojka"
+msgid "Ōjka"
+msgstr ""
+
+msgctxt "names.characters.konsing"
+msgid "Konsing"
+msgstr ""
+
+msgctxt "names.characters.magyarka"
+msgid "Magyarka"
+msgstr ""
+
+msgctxt "names.characters.komi"
+msgid "Komi"
+msgstr ""
+
+msgctxt "names.characters.tatyana"
+msgid "Tatyana"
+msgstr ""
+
+msgctxt "names.characters.gulnara"
+msgid "Gulnara"
+msgstr ""
+
+msgctxt "names.characters.zuleikha"
+msgid "Zuleikha"
+msgstr ""
+
+msgctxt "names.characters.samara"
+msgid "Samara"
+msgstr ""
+
+msgctxt "names.characters.leyla"
+msgid "Leyla"
+msgstr ""
+
+msgctxt "names.characters.nargis"
+msgid "Nargis"
+msgstr ""
+
+msgctxt "names.characters.bishara"
+msgid "Bishara"
+msgstr ""
+
+msgctxt "names.characters.khantia"
+msgid "Khantia"
+msgstr ""
+
+msgctxt "names.characters.mansika"
+msgid "Mansika"
+msgstr ""
+
+msgctxt "names.characters.obdora"
+msgid "Obdora"
+msgstr ""
+
+msgctxt "names.characters.surguta"
+msgid "Surguta"
+msgstr ""
+
+msgctxt "names.characters.kazyma"
+msgid "Kazyma"
+msgstr ""
+
+msgctxt "names.characters.vashcha"
+msgid "Vashcha"
+msgstr ""
+
+msgctxt "names.characters.epkova"
+msgid "Epkova"
 msgstr ""

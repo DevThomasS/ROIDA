@@ -307,7 +307,7 @@ data:extend({
         rebellion_icon_path = "common/heraldry/sweden/sweden_rebellion.ktx2",
         uprising_icon_path = "common/heraldry/sweden/sweden_uprising.ktx2",
         uprising_menu_flag_path = "common/heraldry/sweden/sweden_uprising.png",
-        start_territories = { "uppland", "vastergotland", "smaland", "gota_alv", "finland", "gotland" },
+        start_territories = { "uppland", "vastergotland", "smaland", "gota_alv", "gotland" },
         capital = "uppland",
         starting_money = 5000,
         culture = "norse",
@@ -324,6 +324,34 @@ data:extend({
         fleet_visual = "western_fleet",
         castle_visual = "default_castles",
         unit_roles = { character = "bodyguards_swe" },
+    },
+    {
+        type = "faction",
+        id = "fin",
+        color = "#e8e8ff",
+        rebellion_color = "#d6d6f2",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Finland; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/fin/fin.png",
+        rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Finland; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus_uprising.ktx2", -- TODO: KTX2 Placeholder for Finland; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/fin/fin_uprising.png",
+        start_territories = { "finland", "karelia" },
+        capital = "finland",
+        starting_money = 5000,
+        culture = "norse",
+        religion = "pagan_baltic",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_1_1.wav",
+            "battle/audio/horns/charge_horn_1_2.wav",
+            "battle/audio/horns/charge_horn_1_3.wav",
+            "battle/audio/horns/charge_horn_1_4.wav",
+            "battle/audio/horns/charge_horn_1_5.wav",
+            "battle/audio/horns/charge_horn_1_6.wav",
+        },
+        army_visual = "western_knight",
+        fleet_visual = "western_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
     },
     {
         type = "faction",
@@ -748,6 +776,34 @@ data:extend({
     },
     {
         type = "faction",
+        id = "ygr",
+        color = "#560606",
+        rebellion_color = "#542222",
+        icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Yugra; no local ktx2 files exist for any faction
+        menu_flag_path = "common/heraldry/ygr/ygr.png",
+        rebellion_icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Yugra; no local ktx2 files exist for any faction
+        uprising_icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Yugra; no local ktx2 files exist for any faction
+        uprising_menu_flag_path = "common/heraldry/ygr/ygr_uprising.png",
+        start_territories = { "khanty", "mansi" },
+        capital = "khanty",
+        starting_money = 5000,
+        culture = "slavic",
+        religion = "pagan_baltic",
+        charge_horn_sounds = {
+            "battle/audio/horns/charge_horn_2_1.wav",
+            "battle/audio/horns/charge_horn_2_2.wav",
+            "battle/audio/horns/charge_horn_2_3.wav",
+            "battle/audio/horns/charge_horn_2_4.wav",
+            "battle/audio/horns/charge_horn_2_5.wav",
+            "battle/audio/horns/charge_horn_2_6.wav",
+        },
+        army_visual = "western_knight",
+        fleet_visual = "western_fleet",
+        castle_visual = "default_castles",
+        unit_roles = { character = "bodyguards_fat" },
+    },
+    {
+        type = "faction",
         id = "pol",
         color = "#E7E7E7",
         rebellion_color = "#C77DFF",
@@ -788,7 +844,7 @@ data:extend({
         capital = "dvina",
         starting_money = 5000,
         culture = "slavic",
-        religion = "christian_byzantine",
+        religion = "pagan_baltic",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
             "battle/audio/horns/charge_horn_2_2.wav",
@@ -1029,8 +1085,8 @@ data:extend({
     {
         type = "faction",
         id = "eth",
-        color = "#C49A2C",
-        rebellion_color = "#BC9B46",
+        color = "#d4aa04",
+        rebellion_color = "#c49a2c",
         icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Ethiopia; no local ktx2 files exist for any faction
         menu_flag_path = "common/heraldry/eth/eth.png",
         rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Ethiopia; no local ktx2 files exist for any faction
@@ -1057,8 +1113,8 @@ data:extend({
     {
         type = "faction",
         id = "dam", -- Kingdom of Damot and Kingdom of Wolaita are considered the same nation
-        color = "#ff7f50",
-        rebellion_color = "#ff6347",
+        color = "#9d2110",
+        rebellion_color = "#9d3310",
         icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction
         menu_flag_path = "common/heraldry/dam/dam.png",
         rebellion_icon_path = "common/heraldry/rus/rus_rebellion.ktx2", -- TODO: KTX2 Placeholder for Damot; no local ktx2 files exist for any faction

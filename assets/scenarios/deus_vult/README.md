@@ -15,7 +15,7 @@ Feel free to use anything in this mod for works of your own. A mention in your o
 ---
 - **Candyman** - for having the discipline and vision to create this incredible game!
 - **PeanutTom** - Lead developer of mod
-- **Grekko** - Scenario Editor App(!), Diplomacy UI, & Help w/debugging and design
+- **Grekko** - Scenario Editor App(!), Diplomacy UI, Serbia faction, & Help w/debugging and design
 
 ## Installation
 ---
@@ -50,7 +50,7 @@ Check out the repo: https://github.com/DevThomasS/ROIDA/issues.
 > Potential map changes, new factions with a focus on emergent factions, religions, and movements. More units & more buildings. Detailed politics and diplomacy orbiting religious decisions factions make. Guilds with potential emergent factions out of guilds (like Hanseatic or Crusader orders like St John's/Hospitallers). Crusades, Inquisitions, Mongol invasion, the new world, gunpowder, and more!
 ---
 #### Add Nations within Existing Map (beta):
-> The Kingdom of Georgia and the Kingdom of Cilician Armenia for more Oriental Christian nations in the Middle East. Rus is split into Kiev, Novgorod, Ryazan, and Turov. France, HRE, Byzantines, Almoravids, and Seljuks will have a split nation made with regions from their lands (TBD - Burgandy, Milan, Serbia, Almohads, and Abbasids, respectively). Finland and Yugra (representing Khanty and Mansi) will also be made as pagan nations.
+> The Kingdom of Georgia and the Kingdom of Cilician Armenia for more Oriental Christian nations in the Middle East. Rus is split into Kiev, Novgorod, Ryazan, and Turov. France, HRE, Byzantines, and Seljuks will have a split nation made with regions from their lands (Toulouse, Milan, Serbia, and Abbasids, respectively). Finland and Yugra (representing Khanty and Mansi) will also be made as pagan nations.
 #### Add Nations to Persian Expansion (beta):
 > Khwarezmshah and Ghaznavids as Sunni nations east of Caspian Sea. The Chaulukya Rajputs will be a Hindu nation in the Indus Valley and the Qara-Khitai will be a Buddhist nation in the borderlands of Siberia and Tibet.
 #### Territory-specific Buildings & Recruitment (beta):
