@@ -777,8 +777,8 @@ data:extend({
     {
         type = "faction",
         id = "ygr",
-        color = "#560606",
-        rebellion_color = "#542222",
+        color = "#780909",
+        rebellion_color = "#660707",
         icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Yugra; no local ktx2 files exist for any faction
         menu_flag_path = "common/heraldry/ygr/ygr.png",
         rebellion_icon_path = "common/heraldry/rus/rus.ktx2", -- TODO: KTX2 Placeholder for Yugra; no local ktx2 files exist for any faction
@@ -980,7 +980,7 @@ data:extend({
         rebellion_icon_path = "common/heraldry/cumans/cumans_rebellion.ktx2",
         uprising_icon_path = "common/heraldry/cumans/cumans_uprising.ktx2",
         uprising_menu_flag_path = "common/heraldry/cumans/cumans_uprising.png",
-        start_territories = { "szekely_land", "podolia", "porossia", "sarkel" },
+        start_territories = { "szekely_land", "podolia", "porossia", "sarkel", "ukek" },
         capital = "porossia",
         starting_money = 5000,
         culture = "nomadic",
