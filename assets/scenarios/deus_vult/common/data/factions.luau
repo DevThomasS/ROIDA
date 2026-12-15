@@ -323,7 +323,7 @@ data:extend({
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
         castle_visual = "default_castles",
-        unit_roles = { character = "bodyguards_fat" },
+        unit_roles = { character = "bodyguards_den" },
     },
     {
         type = "faction",
@@ -433,7 +433,7 @@ data:extend({
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
         castle_visual = "default_castles",
-        unit_roles = { character = "bodyguards_fat" },
+        unit_roles = { character = "bodyguards_pol" },
     },
     {
         type = "faction",
@@ -470,12 +470,12 @@ data:extend({
         capital = "liguria",
         starting_money = 5000,
         culture = "italic",
-        religion = "catholic",
+        religion = "christian_latin",
         charge_horn_sounds = { "battle/audio/horns/charge_horn_4_1.wav", "battle/audio/horns/charge_horn_4_2.wav" },
         army_visual = "western_knight",
         fleet_visual = "western_fleet",
         castle_visual = "default_castles",
-        unit_roles = { character = "bodyguards_fat" },
+        unit_roles = { character = "bodyguards_ven" },
     },
     {
         type = "faction",
@@ -660,8 +660,8 @@ data:extend({
     {
         type = "faction",
         id = "amh",
-        color = "#D87A93",
-        rebellion_color = "#4361EE",
+        color = "#2E8B57",
+        rebellion_color = "#D87A93",
         icon_path = "common/heraldry/amh/amh.ktx2",
         menu_flag_path = "common/heraldry/amh/amh.png",
         rebellion_icon_path = "common/heraldry/amh/amh_rebellion.ktx2",
@@ -885,7 +885,7 @@ data:extend({
         capital = "amu_darya",
         starting_money = 5000,
         culture = "turkic",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
@@ -912,7 +912,7 @@ data:extend({
         capital = "zabulistan",
         starting_money = 5000,
         culture = "turkic",
-        religion = "islamic_sunni",
+        religion = "islam_sunni",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
             "battle/audio/horns/charge_horn_5_3.wav",
