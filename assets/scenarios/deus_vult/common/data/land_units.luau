@@ -589,7 +589,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_alm",
         template = "spearmen",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "spearman_eastern",
         armour_upgrade_visuals = { mail = "spearman_upgraded_eastern" },
         loadouts = {
@@ -671,7 +671,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_byz",
         template = "spearmen",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             {
                 left_attachment = "kiteshield_byzantine_common",
@@ -699,7 +699,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_den",
         template = "spearmen",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             {
                 left_attachment = "kiteshield_northern_common",
@@ -820,7 +820,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_kha",
         template = "spearmen",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "spearman_eastern",
         armour_upgrade_visuals = { mail = "spearman_upgraded_eastern" },
         loadouts = {
@@ -913,7 +913,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_pol",
         template = "spearmen",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             {
                 left_attachment = "kiteshield_slavic_common",
@@ -984,7 +984,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_sel",
         template = "spearmen",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "spearman_eastern",
         armour_upgrade_visuals = { mail = "spearman_upgraded_eastern" },
         loadouts = {
@@ -1027,7 +1027,7 @@ data:extend({
         type = "land_unit",
         id = "spearmen_ven",
         template = "spearmen",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             {
                 left_attachment = "kiteshield_common",
@@ -1062,7 +1062,7 @@ data:extend({
         id = "halberdiers_alm",
         template = "halberdiers",
         icon_path = "common/cards/units/halberdier_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "halberdier_eastern",
         armour_upgrade_visuals = { mail = "halberdier_upgraded_eastern" },
     },
@@ -1103,7 +1103,7 @@ data:extend({
         type = "land_unit",
         id = "halberdiers_byz",
         template = "halberdiers",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
     },
     {
         type = "land_unit",
@@ -1118,7 +1118,7 @@ data:extend({
         type = "land_unit",
         id = "halberdiers_den",
         template = "halberdiers",
-        factions = { "den" },
+        factions = { "den", "fla" },
     },
     {
         type = "land_unit",
@@ -1183,7 +1183,7 @@ data:extend({
         id = "halberdiers_kha",
         template = "halberdiers",
         icon_path = "common/cards/units/halberdier_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "halberdier_eastern",
         armour_upgrade_visuals = { mail = "halberdier_upgraded_eastern" },
     },
@@ -1227,7 +1227,7 @@ data:extend({
         type = "land_unit",
         id = "halberdiers_pol",
         template = "halberdiers",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
     },
     {
         type = "land_unit",
@@ -1261,7 +1261,7 @@ data:extend({
         id = "halberdiers_sel",
         template = "halberdiers",
         icon_path = "common/cards/units/halberdier_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "halberdier_eastern",
         armour_upgrade_visuals = { mail = "halberdier_upgraded_eastern" },
     },
@@ -1284,7 +1284,7 @@ data:extend({
         type = "land_unit",
         id = "halberdiers_ven",
         template = "halberdiers",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
     },
     {
         type = "land_unit",
@@ -1313,7 +1313,7 @@ data:extend({
         id = "men_at_arms_dm_alm",
         template = "men_at_arms_dm",
         icon_path = "common/cards/units/men_at_arms_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "men_at_arms_dm_eastern",
         loadouts = {
             {
@@ -1400,7 +1400,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_dm_byz",
         template = "men_at_arms_dm",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             {
                 left_attachment = "heatershield_byzantine",
@@ -1562,7 +1562,7 @@ data:extend({
         id = "men_at_arms_dm_kha",
         template = "men_at_arms_dm",
         icon_path = "common/cards/units/men_at_arms_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "men_at_arms_dm_eastern",
         loadouts = {
             {
@@ -1657,7 +1657,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_dm_pol",
         template = "men_at_arms_dm",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic",
@@ -1728,7 +1728,7 @@ data:extend({
         id = "men_at_arms_dm_sel",
         template = "men_at_arms_dm",
         icon_path = "common/cards/units/men_at_arms_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "men_at_arms_dm_eastern",
         loadouts = {
             {
@@ -1776,7 +1776,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_dm_ven",
         template = "men_at_arms_dm",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             {
                 left_attachment = "heatershield",
@@ -1831,7 +1831,7 @@ data:extend({
         type = "land_unit",
         id = "knights_dm_byz",
         template = "knights_dm",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
     },
     {
         type = "land_unit",
@@ -1924,7 +1924,7 @@ data:extend({
         type = "land_unit",
         id = "knights_dm_pol",
         template = "knights_dm",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
     },
     {
         type = "land_unit",
@@ -1951,7 +1951,7 @@ data:extend({
         type = "land_unit",
         id = "knights_dm_ven",
         template = "knights_dm",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
     },
     {
         type = "land_unit",
@@ -1973,7 +1973,7 @@ data:extend({
         id = "two_handed_swordsmen_alm",
         template = "two_handed_swordsmen",
         icon_path = "common/cards/units/two_handed_swordsman_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "two_handed_swordsman_eastern",
         armour_upgrade_visuals = { mail = "two_handed_swordsman_upgraded_eastern" },
     },
@@ -2014,7 +2014,7 @@ data:extend({
         type = "land_unit",
         id = "two_handed_swordsmen_byz",
         template = "two_handed_swordsmen",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
     },
     {
         type = "land_unit",
@@ -2035,7 +2035,7 @@ data:extend({
         type = "land_unit",
         id = "two_handed_swordsmen_eng",
         template = "two_handed_swordsmen",
-        factions = { "eng" },
+        factions = { "eng", "fla" },
     },
     {
         type = "land_unit",
@@ -2090,7 +2090,7 @@ data:extend({
         id = "two_handed_swordsmen_kha",
         template = "two_handed_swordsmen",
         icon_path = "common/cards/units/two_handed_swordsman_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "two_handed_swordsman_eastern",
         armour_upgrade_visuals = { mail = "two_handed_swordsman_upgraded_eastern" },
     },
@@ -2134,7 +2134,7 @@ data:extend({
         type = "land_unit",
         id = "two_handed_swordsmen_pol",
         template = "two_handed_swordsmen",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
     },
     {
         type = "land_unit",
@@ -2168,7 +2168,7 @@ data:extend({
         id = "two_handed_swordsmen_sel",
         template = "two_handed_swordsmen",
         icon_path = "common/cards/units/two_handed_swordsman_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "two_handed_swordsman_eastern",
         armour_upgrade_visuals = { mail = "two_handed_swordsman_upgraded_eastern" },
     },
@@ -2191,7 +2191,7 @@ data:extend({
         type = "land_unit",
         id = "two_handed_swordsmen_ven",
         template = "two_handed_swordsmen",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
     },
     {
         type = "land_unit",
@@ -2221,7 +2221,7 @@ data:extend({
         id = "longbowmen_alm",
         template = "longbowmen",
         text_id = "archers",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "longbowman_eastern",
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
@@ -2314,7 +2314,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_byz",
         template = "longbowmen",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
             {
@@ -2347,7 +2347,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_den",
         template = "longbowmen",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
             {
@@ -2488,7 +2488,7 @@ data:extend({
         id = "longbowmen_kha",
         template = "longbowmen",
         text_id = "archers",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "longbowman_eastern",
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
@@ -2590,7 +2590,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_pol",
         template = "longbowmen",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
             {
@@ -2665,7 +2665,7 @@ data:extend({
         id = "longbowmen_sel",
         template = "longbowmen",
         text_id = "archers",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "longbowman_eastern",
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
@@ -2716,7 +2716,7 @@ data:extend({
         type = "land_unit",
         id = "longbowmen_ven",
         template = "longbowmen",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             { right_attachment = "bow", animation_set = "bow" },
             {
@@ -2763,7 +2763,7 @@ data:extend({
         id = "crossbowmen_alm",
         template = "crossbowmen",
         icon_path = "common/cards/units/crossbowman_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "crossbowman_eastern",
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
@@ -2856,7 +2856,7 @@ data:extend({
         type = "land_unit",
         id = "crossbowmen_byz",
         template = "crossbowmen",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
             {
@@ -2889,7 +2889,7 @@ data:extend({
         type = "land_unit",
         id = "crossbowmen_den",
         template = "crossbowmen",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
             {
@@ -3026,7 +3026,7 @@ data:extend({
         id = "crossbowmen_kha",
         template = "crossbowmen",
         icon_path = "common/cards/units/crossbowman_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "crossbowman_eastern",
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
@@ -3134,7 +3134,7 @@ data:extend({
         type = "land_unit",
         id = "crossbowmen_pol",
         template = "crossbowmen",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
             {
@@ -3210,7 +3210,7 @@ data:extend({
         id = "crossbowmen_sel",
         template = "crossbowmen",
         icon_path = "common/cards/units/crossbowman_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "crossbowman_eastern",
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
@@ -3261,7 +3261,7 @@ data:extend({
         type = "land_unit",
         id = "crossbowmen_ven",
         template = "crossbowmen",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             { right_attachment = "crossbow", animation_set = "crossbow" },
             {
@@ -3314,7 +3314,7 @@ data:extend({
         template = "men_at_arms",
         text_id = "horsemen",
         icon_path = "common/cards/units/mounted_men_at_arms_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "mounted_men_at_arms_eastern",
         loadouts = {
             {
@@ -3416,7 +3416,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_byz",
         template = "men_at_arms",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             {
                 left_attachment = "heatershield_byzantine_fine",
@@ -3458,7 +3458,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_den",
         template = "men_at_arms",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             {
                 left_attachment = "heatershield_northern_fine",
@@ -3616,7 +3616,7 @@ data:extend({
         template = "men_at_arms",
         text_id = "horsemen",
         icon_path = "common/cards/units/mounted_men_at_arms_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "mounted_men_at_arms_eastern",
         loadouts = {
             {
@@ -3737,7 +3737,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_pol",
         template = "men_at_arms",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic_fine",
@@ -3834,7 +3834,7 @@ data:extend({
         template = "men_at_arms",
         text_id = "horsemen",
         icon_path = "common/cards/units/mounted_men_at_arms_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "mounted_men_at_arms_eastern",
         loadouts = {
             {
@@ -3898,7 +3898,7 @@ data:extend({
         type = "land_unit",
         id = "men_at_arms_ven",
         template = "men_at_arms",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             { left_attachment = "heatershield_fine", right_attachment = "spear", animation_set = "rider" },
             {
@@ -3975,7 +3975,7 @@ data:extend({
         type = "land_unit",
         id = "knights_byz",
         template = "knights",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             {
                 left_attachment = "heatershield_byzantine_fine",
@@ -3993,7 +3993,7 @@ data:extend({
         type = "land_unit",
         id = "knights_den",
         template = "knights",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             {
                 left_attachment = "heatershield_northern_fine",
@@ -4182,7 +4182,7 @@ data:extend({
         type = "land_unit",
         id = "knights_pol",
         template = "knights",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic_fine",
@@ -4253,7 +4253,7 @@ data:extend({
         type = "land_unit",
         id = "knights_ven",
         template = "knights",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             { left_attachment = "heatershield_fine", right_attachment = "lance", animation_set = "rider" },
             { left_attachment = "heatershield_fine", right_attachment = "mace", animation_set = "rider" },
@@ -4303,7 +4303,7 @@ data:extend({
         id = "bodyguards_alm",
         template = "bodyguards",
         icon_path = "common/cards/units/bodyguard_eastern.png",
-        factions = { "alm" },
+        factions = { "alm", "amh" },
         unit_visual = "mounted_knight_eastern",
         armour_upgrade_visuals = { mail = "mounted_knight_eastern_upgraded" },
         loadouts = {
@@ -4384,7 +4384,7 @@ data:extend({
         type = "land_unit",
         id = "bodyguards_byz",
         template = "bodyguards",
-        factions = { "byz" },
+        factions = { "byz", "srb", "grg", "arm" },
         loadouts = {
             {
                 left_attachment = "heatershield_byzantine_fine",
@@ -4419,7 +4419,7 @@ data:extend({
         type = "land_unit",
         id = "bodyguards_den",
         template = "bodyguards",
-        factions = { "den" },
+        factions = { "den", "fla" },
         loadouts = {
             {
                 left_attachment = "heatershield_northern_fine",
@@ -4553,7 +4553,7 @@ data:extend({
         id = "bodyguards_kha",
         template = "bodyguards",
         icon_path = "common/cards/units/bodyguard_eastern.png",
-        factions = { "kha" },
+        factions = { "kha", "qrk", "raj" },
         unit_visual = "mounted_knight_eastern",
         armour_upgrade_visuals = { mail = "mounted_knight_eastern_upgraded" },
         loadouts = {
@@ -4649,7 +4649,7 @@ data:extend({
         type = "land_unit",
         id = "bodyguards_pol",
         template = "bodyguards",
-        factions = { "pol" },
+        factions = { "pol", "boh" },
         loadouts = {
             {
                 left_attachment = "heatershield_slavic_fine",
@@ -4731,7 +4731,7 @@ data:extend({
         id = "bodyguards_sel",
         template = "bodyguards",
         icon_path = "common/cards/units/bodyguard_eastern.png",
-        factions = { "sel" },
+        factions = { "sel", "gzv", "kwz" },
         unit_visual = "mounted_knight_eastern",
         armour_upgrade_visuals = { mail = "mounted_knight_eastern_upgraded" },
         loadouts = {
@@ -4786,7 +4786,7 @@ data:extend({
         type = "land_unit",
         id = "bodyguards_ven",
         template = "bodyguards",
-        factions = { "ven" },
+        factions = { "ven", "gen" },
         loadouts = {
             { left_attachment = "heatershield_fine", right_attachment = "lance", animation_set = "rider" },
             { left_attachment = "heatershield_fine", right_attachment = "mace", animation_set = "rider" },

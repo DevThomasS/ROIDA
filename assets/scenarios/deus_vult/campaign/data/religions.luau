@@ -38,6 +38,12 @@ data:extend({
     },
     {
         type = "religion",
+        id = "islam_almohad",
+        religious_leader_can_marry = false,
+        religious_leader_uses_oldest_male_succession = false,
+    },
+    {
+        type = "religion",
         id = "pagan_baltic",
         religious_leader_can_marry = false,
         religious_leader_uses_oldest_male_succession = false,

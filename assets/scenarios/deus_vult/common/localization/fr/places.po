@@ -579,8 +579,16 @@ msgid "Khanty"
 msgstr "Khanty"
 
 msgctxt "content.places.khanty.City"
+msgid "Tyumen"
+msgstr "Tiumen"
+
+msgctxt "content.places.bashkir.Name"
 msgid "Bashkir"
-msgstr "Bachkir"
+msgstr "Bachkirie"
+
+msgctxt "content.places.bashkir.City"
+msgid "Kasra"
+msgstr "Kasra"
 
 msgctxt "content.places.ukek.Name"
 msgid "Ukek"
@@ -717,6 +725,14 @@ msgstr "Bohême"
 msgctxt "content.places.bohemia.City"
 msgid "Prague"
 msgstr "Prague"
+
+msgctxt "content.places.moravia.Name"
+msgid "Moravia"
+msgstr "Moravie"
+
+msgctxt "content.places.moravia.City"
+msgid "Brno"
+msgstr "Brno"
 
 msgctxt "content.places.milceni.Name"
 msgid "Milceni"
@@ -1221,6 +1237,158 @@ msgstr "Kartli"
 msgctxt "content.places.kartli.City"
 msgid "Tbilisi"
 msgstr "Tbilissi"
+
+msgctxt "content.places.shirvan.Name"
+msgid "Shirvan"
+msgstr "Schirvan"
+
+msgctxt "content.places.shirvan.City"
+msgid "Derbent"
+msgstr "Derbent"
+
+msgctxt "content.places.cilicia.Name"
+msgid "Cilicia"
+msgstr "Cilicie"
+
+msgctxt "content.places.cilicia.City"
+msgid "Sis"
+msgstr "Sis"
+
+msgctxt "content.places.armenia.Name"
+msgid "Armenia"
+msgstr "Arménie"
+
+msgctxt "content.places.armenia.City"
+msgid "Yerevan"
+msgstr "Erevan"
+
+msgctxt "content.places.azerbaijan.Name"
+msgid "Azarbaykan"
+msgstr "Azerbaïdjan"
+
+msgctxt "content.places.azerbaijan.City"
+msgid "Ardabil"
+msgstr "Ardabil"
+
+msgctxt "content.places.qazvin.Name"
+msgid "Qazvin"
+msgstr "Qazvin"
+
+msgctxt "content.places.qazvin.City"
+msgid "Qazvin"
+msgstr "Qazvin"
+
+msgctxt "content.places.rayy.Name"
+msgid "Rayy"
+msgstr "Rey"
+
+msgctxt "content.places.rayy.City"
+msgid "Rayy"
+msgstr "Rey"
+
+msgctxt "content.places.yazd.Name"
+msgid "Yazd"
+msgstr "Yazd"
+
+msgctxt "content.places.yazd.City"
+msgid "Yazd"
+msgstr "Yazd"
+
+msgctxt "content.places.amu_darya.Name"
+msgid "Amu Darya"
+msgstr "Amou Daria"
+
+msgctxt "content.places.amu_darya.City"
+msgid "Gurganj"
+msgstr "Gurgandj"
+
+msgctxt "content.places.golestan.Name"
+msgid "Golestan"
+msgstr "Golestan"
+
+msgctxt "content.places.golestan.City"
+msgid "Farava"
+msgstr "Farava"
+
+msgctxt "content.places.khorasan.Name"
+msgid "Khorasan"
+msgstr "Khorasan"
+
+msgctxt "content.places.khorasan.City"
+msgid "Merv"
+msgstr "Mérv"
+
+msgctxt "content.places.zabulistan.Name"
+msgid "Zabulistan"
+msgstr "Zabulistan"
+
+msgctxt "content.places.zabulistan.City"
+msgid "Ghazni"
+msgstr "Ghazni"
+
+msgctxt "content.places.kabulistan.Name"
+msgid "Kabulistan"
+msgstr "Kabulistan"
+
+msgctxt "content.places.kabulistan.City"
+msgid "Kabul"
+msgstr "Kaboul"
+
+msgctxt "content.places.sindh.Name"
+msgid "Sindh"
+msgstr "Sind"
+
+msgctxt "content.places.sindh.City"
+msgid "Thatta"
+msgstr "Tatta"
+
+msgctxt "content.places.hormozgan.Name"
+msgid "Hormozgan"
+msgstr "Hormozgan"
+
+msgctxt "content.places.hormozgan.City"
+msgid "Hormuz"
+msgstr "Hormuz"
+
+msgctxt "content.places.hindustan.Name"
+msgid "Hindustan"
+msgstr "Hindoustan"
+
+msgctxt "content.places.hindustan.City"
+msgid "Delhi"
+msgstr "Delhi"
+
+msgctxt "content.places.maharashtra.Name"
+msgid "Maharashtra"
+msgstr "Maharashtra"
+
+msgctxt "content.places.maharashtra.City"
+msgid "Bombay"
+msgstr "Bombay"
+
+msgctxt "content.places.malwa.Name"
+msgid "Malwa"
+msgstr "Malwa"
+
+msgctxt "content.places.malwa.City"
+msgid "Dhar"
+msgstr "Dhar"
+
+msgctxt "content.places.zhetysu.Name"
+msgid "Zhetysu"
+msgstr "Jetyssou"
+
+msgctxt "content.places.zhetysu.City"
+msgid "Balasagun"
+msgstr "Balasagun"
+
+msgctxt "content.places.syr_daria.Name"
+msgid "Syr Daria"
+msgstr "Syr Daria"
+
+msgctxt "content.places.syr_daria.City"
+msgid "Samarqand"
+msgstr "Samarcande"
 
 msgctxt "content.places.morocco.Name"
 msgid "Morocco"

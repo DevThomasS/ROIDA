@@ -1,8 +1,0 @@
-{
-	// Made by the Scenario Creator.
-	"id": "deus_vult",
-	"name": "deus_vult",
-	"version": "0.0.6",
-	"game_version": "1.0",
-	"dependencies": [ "base >= 1.0" ]
-}

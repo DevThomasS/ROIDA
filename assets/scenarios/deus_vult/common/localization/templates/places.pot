@@ -579,7 +579,15 @@ msgid "Khanty"
 msgstr ""
 
 msgctxt "content.places.khanty.City"
+msgid "Tyumen"
+msgstr ""
+
+msgctxt "content.places.bashkir.Name"
 msgid "Bashkir"
+msgstr ""
+
+msgctxt "content.places.bashkir.City"
+msgid "Kasra"
 msgstr ""
 
 msgctxt "content.places.ukek.Name"
@@ -716,6 +724,14 @@ msgstr ""
 
 msgctxt "content.places.bohemia.City"
 msgid "Prague"
+msgstr ""
+
+msgctxt "content.places.moravia.Name"
+msgid "Moravia"
+msgstr ""
+
+msgctxt "content.places.moravia.City"
+msgid "Brno"
 msgstr ""
 
 msgctxt "content.places.milceni.Name"
@@ -1276,6 +1292,102 @@ msgstr ""
 
 msgctxt "content.places.yazd.City"
 msgid "Yazd"
+msgstr ""
+
+msgctxt "content.places.amu_darya.Name"
+msgid "Amu Darya"
+msgstr ""
+
+msgctxt "content.places.amu_darya.City"
+msgid "Gurganj"
+msgstr ""
+
+msgctxt "content.places.golestan.Name"
+msgid "Golestan"
+msgstr ""
+
+msgctxt "content.places.golestan.City"
+msgid "Farava"
+msgstr ""
+
+msgctxt "content.places.khorasan.Name"
+msgid "Khorasan"
+msgstr ""
+
+msgctxt "content.places.khorasan.City"
+msgid "Merv"
+msgstr ""
+
+msgctxt "content.places.zabulistan.Name"
+msgid "Zabulistan"
+msgstr ""
+
+msgctxt "content.places.zabulistan.City"
+msgid "Ghazni"
+msgstr ""
+
+msgctxt "content.places.kabulistan.Name"
+msgid "Kabulistan"
+msgstr ""
+
+msgctxt "content.places.kabulistan.City"
+msgid "Kabul"
+msgstr ""
+
+msgctxt "content.places.sindh.Name"
+msgid "Sindh"
+msgstr ""
+
+msgctxt "content.places.sindh.City"
+msgid "Thatta"
+msgstr ""
+
+msgctxt "content.places.hormozgan.Name"
+msgid "Hormozgan"
+msgstr ""
+
+msgctxt "content.places.hormozgan.City"
+msgid "Hormuz"
+msgstr ""
+
+msgctxt "content.places.hindustan.Name"
+msgid "Hindustan"
+msgstr ""
+
+msgctxt "content.places.hindustan.City"
+msgid "Delhi"
+msgstr ""
+
+msgctxt "content.places.maharashtra.Name"
+msgid "Maharashtra"
+msgstr ""
+
+msgctxt "content.places.maharashtra.City"
+msgid "Bombay"
+msgstr ""
+
+msgctxt "content.places.malwa.Name"
+msgid "Malwa"
+msgstr ""
+
+msgctxt "content.places.malwa.City"
+msgid "Dhar"
+msgstr ""
+
+msgctxt "content.places.zhetysu.Name"
+msgid "Zhetysu"
+msgstr ""
+
+msgctxt "content.places.zhetysu.City"
+msgid "Balasagun"
+msgstr ""
+
+msgctxt "content.places.syr_daria.Name"
+msgid "Syr Daria"
+msgstr ""
+
+msgctxt "content.places.syr_daria.City"
+msgid "Samarqand"
 msgstr ""
 
 msgctxt "content.places.morocco.Name"

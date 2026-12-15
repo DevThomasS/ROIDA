@@ -389,3 +389,75 @@ msgstr ""
 msgctxt "content.factions.grg.Description"
 msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
 msgstr ""
+
+msgctxt "content.factions.raj.Name"
+msgid "Rajputs"
+msgstr ""
+
+msgctxt "content.factions.raj.Description"
+msgid "The Rajputs command a patchwork of warrior houses across northern and central India, united beneath a common cause but bound by clan loyalties and rival dynasties. From their capital at Delhi, the Tomara rulers stand watch over the northwestern approaches, where the ambitions of the Ghaznavids threaten the Indo-Gangetic plain. The Paramaras of Malwa and the Solankis of the west lend strength to a realm whose greatest asset — and greatest weakness — is the fierce independence of its nobles."
+msgstr ""
+
+msgctxt "content.factions.gzv.Name"
+msgid "Ghaznavids"
+msgstr ""
+
+msgctxt "content.factions.gzv.Description"
+msgid "The Ghaznavid Empire stretches from the highlands of Afghanistan into the rich plains of the Punjab, with Ghazni and Lahore serving as its twin centres of power. Heirs to Mahmud's conquests, the Ghaznavid sultans preside over a Persianate court of poets, scholars, and administrators, while their armies uphold Sunni Islam and the authority of their dynasty. Yet the Seljuks now overshadow their western ambitions, and the Rajput kingdoms to the east remain formidable obstacles to further expansion."
+msgstr ""
+
+msgctxt "content.factions.qrk.Name"
+msgid "Qara-Khitai"
+msgstr ""
+
+msgctxt "content.factions.qrk.Description"
+msgid "The Khitan carry the legacy of the great Liao Empire, a northern dynasty whose emperors once ruled over much of China and the Mongolian steppe. Under Yelü Dashi, their fortunes will turn westward, where the collapse of their homeland will drive them into the heart of Central Asia. There, Khitan military traditions and imperial institutions will take root among Turkic nomads, Muslim cities, and Buddhist communities, forging an unusual empire between the steppes and the Silk Road."
+msgstr ""
+
+msgctxt "content.factions.kwz.Name"
+msgid "Khwarazmshahs"
+msgstr ""
+
+msgctxt "content.factions.kwz.Description"
+msgid "The Khwarazmshahs rule the fertile oasis lands south of the Aral Sea, where the Oxus feeds prosperous cities amid the surrounding deserts and steppes. Once governors appointed by the Seljuk sultans, the Anushteginid dynasty has begun to establish its own hereditary authority under Qutb al-Din Muhammad. Turkic military traditions, Persian administration, and the wealth of the Silk Road sustain this rising house, whose ambitions may one day challenge the very empire that granted it power."
+msgstr ""
+
+msgctxt "content.factions.gen.Name"
+msgid "Genoa"
+msgstr ""
+
+msgctxt "content.factions.gen.Description"
+msgid "Genoa is a maritime commune on the Ligurian coast, where wealthy merchant families and elected consuls govern a city whose fortunes depend upon the sea. Its ships carry merchants, pilgrims, and warriors across the Mediterranean, while its growing commercial reach brings both opportunity and rivalry with Venice and the other maritime powers. Without a hereditary crown, Genoa's strength rests upon its merchant houses, its fleet, and the delicate alliances that hold the republic together."
+msgstr ""
+
+msgctxt "content.factions.boh.Name"
+msgid "Bohemia"
+msgstr ""
+
+msgctxt "content.factions.boh.Description"
+msgid "The Přemyslid dukes rule Bohemia from Prague, commanding a prosperous heartland of forests, river valleys, and fortified towns at the centre of Central Europe. Bound to the Holy Roman Empire through imperial politics and Christian tradition, the duchy nevertheless guards its own dynastic ambitions and ancient privileges. The death of Břetislav II leaves the succession contested, as rival branches of the ruling house struggle for the ducal seat and the loyalty of the Bohemian nobility."
+msgstr ""
+
+msgctxt "content.factions.srb.Name"
+msgid "Serbia"
+msgstr ""
+
+msgctxt "content.factions.srb.Description"
+msgid "The Serbian principality of Ras occupies the rugged highlands between the Byzantine Empire and the Kingdom of Hungary. Under Grand Prince Vukan, the Serbs have grown increasingly assertive, exploiting imperial weakness and dynastic rivalries to expand their influence across the western Balkans. Their lands are divided among powerful local nobles, while the Orthodox Church and the traditions of the Serbian ruling houses provide a growing sense of unity. Between two great neighbours, Serbia must fight to preserve its independence."
+msgstr ""
+
+msgctxt "content.factions.fla.Name"
+msgid "Flanders"
+msgstr ""
+
+msgctxt "content.factions.fla.Description"
+msgid "The County of Flanders is among the wealthiest lands of western Europe, its prosperous towns and thriving cloth trade drawing merchants from across the North Sea and beyond. Count Robert II commands a territory coveted by both the French crown and the Holy Roman Empire, whose competing claims make Flemish independence a constant political struggle. Its wealth fills the coffers of its lords, while its fortified towns and industrious burghers give the county a strength that no neighbouring prince can afford to ignore."
+msgstr ""
+
+msgctxt "content.factions.amh.Name"
+msgid "Almohads"
+msgstr ""
+
+msgctxt "content.factions.amh.Description"
+msgid "Born among the Berber tribes of the High Atlas, the Almohads are a religious reform movement that challenges the authority of the Almoravid dynasty. Inspired by the teachings of Ibn Tumart, their Mahdist leader, they preach the absolute unity of God and demand a return to what they regard as the pure foundations of Islam. Their followers are bound by fierce conviction and tribal loyalty, and their ambitions reach far beyond the mountain strongholds of Morocco. A new power is gathering in the Maghreb, one that may soon reshape the fate of North Africa and al-Andalus."
+msgstr ""
