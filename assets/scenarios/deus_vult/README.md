@@ -49,14 +49,12 @@ Check out the repo: https://github.com/DevThomasS/ROIDA/issues.
 ### Q1 2027 (V1)
 > Potential map changes, new factions with a focus on emergent factions, religions, and movements. More units & more buildings. Detailed politics and diplomacy orbiting religious decisions factions make. Guilds with potential emergent factions out of guilds (like Hanseatic or Crusader orders like St John's/Hospitallers). Crusades, Inquisitions, Mongol invasion, the new world, gunpowder, and more!
 ---
-#### Add Nations within Existing Map (beta):
-> The Kingdom of Georgia and the Kingdom of Cilician Armenia for more Oriental Christian nations in the Middle East. Rus is split into Kiev, Novgorod, Ryazan, and Turov. France, HRE, Byzantines, and Seljuks will have a split nation made with regions from their lands (Toulouse, Milan, Serbia, and Abbasids, respectively). Finland and Yugra (representing Khanty and Mansi) will also be made as pagan nations.
-#### Add Nations to Persian Expansion (beta):
-> Khwarezmshah and Ghaznavids as Sunni nations east of Caspian Sea. The Chaulukya Rajputs will be a Hindu nation in the Indus Valley and the Qara-Khitai will be a Buddhist nation in the borderlands of Siberia and Tibet.
 #### Territory-specific Buildings & Recruitment (beta):
 > Buildings at start of campaign to represent faith minorities, regional recruitment, or historic significant places or qualities about territory. Expand regional recruitment and include religious minorities as requirements for certain units (e.g. Janissaries, Berserkers, Cossacks)
 #### Improve Campaign Map (beta):
 > The campaign map extends farther south and east, encompassing parts of Africa, the Arabian Peninsula, Persia, Central Asia, and northwestern India. Right now, gameplay and aesthetics have not been ironed out - there are artifacts and areas of the map that have to be edited for gameplay purposes.
+#### Add Persecutes/Welcomes Faith Traits (beta):
+> By attacking battle against, or by destroying buildings belonging to, Religious Families (destroying a latin church will count towards all Christian religions, for example) will yield Persecutes [Religious Family]. Building religious buildings of any religious family (including nation's own) develops Welcomes [Religious Family]. These are polar opposites, so doing both results in neither trait. These traits will affect diplomacy in Beta, and be developed more in V1.
 #### V1 - Mongolian Invasion:
 > ***Pax Mongolica!***
 > The Mongolian Invasion will be on a TBD turn with 3 allied factions arriving near each other, spread out in the east:

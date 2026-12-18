@@ -33,6 +33,8 @@
   • 23) TECHNOLOGIES         → n/a
   • 24) TERRITORIES          → data:clear
   • 25) TRAITS               → n/a
+  
+  • xx) Private Functions
 
   Philosophy
   ----------
@@ -5846,6 +5848,10 @@ data:extend({
 --  Just edits to faction ownership.
 -- ==============================================================================================================
 
+inherit_factions( "sea_unit", "rus", { "nov", "trv", "ryz", "ygr", "fla", "fin" } )
+inherit_factions( "sea_unit", "ven", { "gen", "prt", "srb", "arm", "grg" } )
+inherit_factions( "sea_unit", "fat", { "amh", "aba", "oma", "yem", "mak", "eth", "dam", "gzv", "kwz", "qrk", "raj" } )
+
 -- ==============================================================================================================
 --  18) STARTING_ARMIES - campaign/data/starting_armies.luau
 --  Full replacement. V1 intends for land units to be type-culture-religion-territory instead of faction.
@@ -8825,6 +8831,65 @@ data:extend({
 --  20) STARTING_FLEETS - campaign/data/starting_fleets.luau
 --  Full replacement. Simple file, but completely different map.
 -- ==============================================================================================================
+
+data:clear("starting_fleet")
+
+data:extend({
+    {
+        type = "starting_fleet",
+        id = "eng_fleet_1",
+        faction = "eng",
+        grid_x = 131,
+        grid_y = 107,
+        units = { "cog" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "den_fleet_1",
+        faction = "den",
+        grid_x = 177,
+        grid_y = 67,
+        units = { "longship" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "nor_fleet_1",
+        faction = "nor",
+        grid_x = 86,
+        grid_y = 29,
+        units = { "longship" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "ven_fleet_1",
+        faction = "ven",
+        grid_x = 206,
+        grid_y = 167,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "fat_fleet_1",
+        faction = "fat",
+        grid_x = 343,
+        grid_y = 311,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
+    {
+        type = "starting_fleet",
+        id = "fat_fleet_1",
+        faction = "fat",
+        grid_x = 343,
+        grid_y = 311,
+        units = { "light_galley" },
+        plague_infected = false,
+    },
+})
 
 -- ==============================================================================================================
 --  21) STARTING_RELATIONS - campaign/data/starting_relations.luau
@@ -11831,3 +11896,32 @@ data:extend({
 --  25) TRAITS - campaign/data/traits.luau
 --  no changes.
 -- ==============================================================================================================
+
+
+-- ==============================================================================================================
+--  xx) Private Functions - where reusable functions are defined for use in the script. No relevant files.
+-- ==============================================================================================================
+
+-- Returns true if `value` is already present in the array `t`
+local function contains(t, value)
+    if not t then return false end
+    for _, v in ipairs(t) do
+        if v == value then return true end
+    end
+    return false
+end
+
+-- For every record of `data_type` that already lists `master_faction`
+-- in its `factions` array, also add every faction in `slave_factions`
+-- (without creating duplicates).
+local function inherit_factions(data_type, master_faction, slave_factions)
+    for id, record in data:ordered(data_type) do
+        if record.factions and contains(record.factions, master_faction) then
+            for _, slave in ipairs(slave_factions) do
+                if not contains(record.factions, slave) then
+                    table.insert(record.factions, slave)
+                end
+            end
+        end
+    end
+end
