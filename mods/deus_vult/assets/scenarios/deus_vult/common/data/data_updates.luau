@@ -24,7 +24,7 @@
 --  Full replacement. Many new factions, reassigned start_territories, religions, etc.
 -- ===========================================================================================
 
-data.clear("factions")
+data:clear("faction")
 
 data:extend({
     {
@@ -1548,7 +1548,8 @@ data:extend({
 --  Full replacement. V1 intends to overhaul the land units to be recruited from religious populations.
 -- ===========================================================================================
 
-data.clear("land_units")
+data:clear("land_unit_template")
+data:clear("land_unit")
 
 data:extend({
     {

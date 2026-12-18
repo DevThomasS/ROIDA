@@ -8,6 +8,7 @@
 
   TABLE OF CONTENTS
   ------------------
+  •  0) Local Functions
   •  1) AI                   → n/a
   •  2) ARMOUR_UPGRADES      → n/a
   •  3) BUILDINGS            → data:clear
@@ -33,8 +34,6 @@
   • 23) TECHNOLOGIES         → n/a
   • 24) TERRITORIES          → data:clear
   • 25) TRAITS               → n/a
-  
-  • xx) Private Functions
 
   Philosophy
   ----------
@@ -43,6 +42,34 @@
     field-level changes.
   - Keep each major table in its own clearly marked section below.
 ]]
+
+-- ==============================================================================================================
+--  0) Private Functions - where reusable functions are defined for use, but are only usable by script that comes after them in this file.
+-- ==============================================================================================================
+
+-- Returns true if `value` is already present in the array `t`
+local function contains(t, value)
+    if not t then return false end
+    for _, v in ipairs(t) do
+        if v == value then return true end
+    end
+    return false
+end
+
+-- For every record of `data_type` that already lists `master_faction`
+-- in its `factions` array, also add every faction in `slave_factions`
+-- (without creating duplicates).
+local function inherit_factions(data_type, master_faction, slave_factions)
+    for id, record in data:ordered(data_type) do
+        if record.factions and contains(record.factions, master_faction) then
+            for _, slave in ipairs(slave_factions) do
+                if not contains(record.factions, slave) then
+                    table.insert(record.factions, slave)
+                end
+            end
+        end
+    end
+end
 
 -- ==============================================================================================================
 --  1) AI - campaign/data/ai.luau
@@ -7918,18 +7945,12 @@ data:extend({
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -- EDITS:
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-data:remove("starting_character", {
-    "rus_iaroslav", -- Yaroslav is now the leader of Turov.
-    "rus_yaroslava", -- Historically incorrect wife of rus_vladimir. Replaced with rus_gytha.
-})
+data.raw.starting_character.rus_iaroslav = nil   -- now leader of Turov
+data.raw.starting_character.rus_yaroslava = nil   -- replaced by rus_gytha
 
-data:update("starting_character", {
-    rus_vladimir = {
-        territory = "severia", -- Moved, since zalesye is now owned by Ryazan.
-        age = 47,
-        spouse = "rus_gytha",
-    },
-})
+data.raw.starting_character.rus_vladimir.territory = "severia"  -- Moved, since zalesye is now owned by Ryazan.
+data.raw.starting_character.rus_vladimir.age = 47
+data.raw.starting_character.rus_vladimir.spouse = "rus_gytha"
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -- ADDITIONS:
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -11896,32 +11917,3 @@ data:extend({
 --  25) TRAITS - campaign/data/traits.luau
 --  no changes.
 -- ==============================================================================================================
-
-
--- ==============================================================================================================
---  xx) Private Functions - where reusable functions are defined for use in the script. No relevant files.
--- ==============================================================================================================
-
--- Returns true if `value` is already present in the array `t`
-local function contains(t, value)
-    if not t then return false end
-    for _, v in ipairs(t) do
-        if v == value then return true end
-    end
-    return false
-end
-
--- For every record of `data_type` that already lists `master_faction`
--- in its `factions` array, also add every faction in `slave_factions`
--- (without creating duplicates).
-local function inherit_factions(data_type, master_faction, slave_factions)
-    for id, record in data:ordered(data_type) do
-        if record.factions and contains(record.factions, master_faction) then
-            for _, slave in ipairs(slave_factions) do
-                if not contains(record.factions, slave) then
-                    table.insert(record.factions, slave)
-                end
-            end
-        end
-    end
-end
