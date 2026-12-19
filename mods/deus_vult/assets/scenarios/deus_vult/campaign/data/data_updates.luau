@@ -7,7 +7,7 @@
   It is the main place where Deus Vult changes or replaces records.
 
   TABLE OF CONTENTS
-  ------------------
+  ---------------------------
   •  0) Local Functions
   •  1) AI                   → n/a
   •  2) ARMOUR_UPGRADES      → n/a
@@ -34,13 +34,6 @@
   • 23) TECHNOLOGIES         → n/a
   • 24) TERRITORIES          → data:clear
   • 25) TRAITS               → n/a
-
-  Philosophy
-  ----------
-  - Use data:clear("type") when the table is heavily redesigned.
-  - Use plain data:extend / data.raw.xxx = yyy for small additive or
-    field-level changes.
-  - Keep each major table in its own clearly marked section below.
 ]]
 
 -- ==============================================================================================================
@@ -2631,18 +2624,34 @@ data:extend({
     },
     {
         type = "building",
-        id = "judaism_synagogue",
-        text_id = "judaism_synagogue",
+        id = "judaism_beit_midrash",
+        text_id = "judaism_beit_midrash",
         cost = 800,
         rounds_to_complete = 2,
         modifiers = { public_order = 2 },
         religion_drift = "judaism",
         religion_drift_pct = 1,
         icon_path = "campaign/cards/buildings/pagan_temple_shrine_0.png", -- TODO: Replace with a proper icon for the synagogue
-        factions = { "kha", "raj", "qrk" },
+        factions = { "kha" },
         chain = "judaism_synagogue",
         chain_level = 0,
         traits = { { id = "temperate_2", probability = 5 } },
+    },
+    {
+        type = "building",
+        id = "judaism_synagogue",
+        text_id = "judaism_synagogue",
+        cost = 1250,
+        rounds_to_complete = 3,
+        modifiers = { public_order = 3 },
+        religion_drift = "judaism",
+        religion_drift_pct = 2,
+        icon_path = "campaign/cards/buildings/pagan_temple_sacred_grove_1.png", -- TODO: Replace with a proper icon for the synagogue
+        factions = { "kha" },
+        chain = "judaism_synagogue",
+        chain_level = 1,
+        required_development = "town",
+        traits = { { id = "temperate_3", probability = 2 } },
     },
     {
         type = "building",
@@ -6180,7 +6189,7 @@ data:extend({
         id = "prt_army_1",
         faction = "prt",
         territory = "entre_douro",
-        units = { "spearmen_port", "halberdiers_port", "halberdiers_port", "longbowmen_port" },
+        units = { "spearmen_prt", "halberdiers_prt", "halberdiers_prt", "longbowmen_prt" },
         plague_infected = false,
     },
     {
@@ -7951,6 +7960,7 @@ data.raw.starting_character.rus_yaroslava = nil   -- replaced by rus_gytha
 data.raw.starting_character.rus_vladimir.territory = "severia"  -- Moved, since zalesye is now owned by Ryazan.
 data.raw.starting_character.rus_vladimir.age = 47
 data.raw.starting_character.rus_vladimir.spouse = "rus_gytha"
+
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -- ADDITIONS:
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
