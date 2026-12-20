@@ -14,7 +14,7 @@
 ]]
 
 -- ==============================================================================================================
---  0) Private Functions - where reusable functions are defined for use, but are only usable by script that comes after them in this file.
+--  0) Local Functions - where reusable functions are defined for use, but are only usable by script that comes after them in this file.
 -- ==============================================================================================================
 
 -- ===========================================================================================
@@ -60,7 +60,6 @@ data.raw.faction.cum.religion = "pagan_tengri"
 data.raw.faction.vbg.religion = "islam_sunni"
 data.raw.faction.kha.religion = "judaism" -- Unique case, religion is changing from base pagan to new religion, judaism
 
--- Update starting territories for existing factions.
 data.raw.faction.fra.start_territories = { "ile_de_france", "aisne", "champagne", "orleanais", "touraine", "poitou", "brittany", "guyenne", "labourd", "languedoc", "melgueil", "septimania", "bourgogne", }
 data.raw.faction.nor.start_territories = { "hordaland", "viken", "man", "orkney", "hebrides", "iceland", }
 data.raw.faction.lca.start_territories = { "galicia", "tierra_de_campos", "castile", "levante", "tagus_march", }
@@ -77,6 +76,13 @@ data.raw.faction.rus.start_territories = { "dnieper", "trubizh", "severia", "upp
 data.raw.faction.cum.start_territories = { "szekely_land", "podolia", "porossia", "sarkel", "ukek", }
 data.raw.faction.vbg.start_territories = { "volga_bulgaria", "mordovia", }
 data.raw.faction.kha.start_territories = { "volgadon_portage", "middle_volga", "circassia", "bashkir", }
+
+data.raw.faction.alm.culture = "berber"
+data.raw.faction.ham.culture = "berber"
+data.raw.faction.zir.culture = "berber"
+data.raw.faction.bsu.culture = "arabic"
+data.raw.faction.fat.culture = "arabic"
+data.raw.faction.vbg.culture = "turkic"
 
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -- ADDITIONS:
@@ -121,7 +127,7 @@ data:extend({
         start_territories = { "flanders", "scheldt" },
         capital = "flanders",
         starting_money = 5000,
-        culture = "norse",
+        culture = "germanic",
         religion = "christian_latin",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -247,7 +253,7 @@ data:extend({
         start_territories = { "central_maghreb" },
         capital = "central_maghreb",
         starting_money = 5000,
-        culture = "african",
+        culture = "berber",
         religion = "islam_almohad",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_5_2.wav",
@@ -317,7 +323,7 @@ data:extend({
     },
     {
         type = "faction",
-        id = "ygr",
+        id = "ygr", -- Confederation of the Khanty, Mansi, and Permians
         color = "#780909",
         rebellion_color = "#660707",
         icon_path = "common/heraldry/ygr/ygr.ktx2",
@@ -328,7 +334,7 @@ data:extend({
         start_territories = { "khanty", "mansi" },
         capital = "khanty",
         starting_money = 5000,
-        culture = "slavic",
+        culture = "nomadic",
         religion = "pagan_baltic",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
@@ -524,7 +530,7 @@ data:extend({
         start_territories = { "sanaa", "tihamah", "aden" },
         capital = "sanaa",
         starting_money = 5000,
-        culture = "turkic",
+        culture = "arabic",
         religion = "islam_shia",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -552,7 +558,7 @@ data:extend({
         start_territories = { "nizwa", "muscat", "bahrain" },
         capital = "nizwa",
         starting_money = 5000,
-        culture = "turkic",
+        culture = "arabic",
         religion = "islam_ibadi",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -580,7 +586,7 @@ data:extend({
         start_territories = { "mesopotamia", "sawad", "lower_mesopotamia" },
         capital = "mesopotamia",
         starting_money = 5000,
-        culture = "turkic",
+        culture = "arabic",
         religion = "islam_shia",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -608,7 +614,7 @@ data:extend({
         start_territories = { "cilicia" },
         capital = "cilicia",
         starting_money = 5000,
-        culture = "turkic",
+        culture = "caucasian",
         religion = "christian_oriental",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -636,7 +642,7 @@ data:extend({
         start_territories = { "kartli", "shirvan" },
         capital = "kartli",
         starting_money = 5000,
-        culture = "turkic",
+        culture = "caucasian",
         religion = "christian_oriental",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_1_1.wav",
@@ -664,7 +670,7 @@ data:extend({
         start_territories = { "hindustan", "maharashtra", "malwa" },
         capital = "hindustan",
         starting_money = 5000,
-        culture = "nomadic",
+        culture = "indian",
         religion = "hinduism",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
@@ -692,7 +698,7 @@ data:extend({
         start_territories = { "zhetysu", "syr_daria" },
         capital = "zhetysu",
         starting_money = 5000,
-        culture = "nomadic",
+        culture = "altai",
         religion = "buddhism",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
