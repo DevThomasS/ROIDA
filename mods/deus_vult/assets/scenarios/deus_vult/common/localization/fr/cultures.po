@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgctxt "content.cultures.francien.Name"
+msgid "Francien"
+msgstr "Francienne"
+
+msgctxt "content.cultures.germanic.Name"
+msgid "Germanic"
+msgstr "Germanique"
+
+msgctxt "content.cultures.iberian.Name"
+msgid "Iberian"
+msgstr "Ibérique"
+
+msgctxt "content.cultures.italic.Name"
+msgid "Italic"
+msgstr "Italique"
+
+msgctxt "content.cultures.byzantine.Name"
+msgid "Byzantine"
+msgstr "Byzantine"
+
+msgctxt "content.cultures.slavic.Name"
+msgid "Slavic"
+msgstr "Slave"
+
+msgctxt "content.cultures.norse.Name"
+msgid "Norse"
+msgstr "Nordique"
+
+msgctxt "content.cultures.celtic.Name"
+msgid "Celtic"
+msgstr "Celtique"
+
+msgctxt "content.cultures.turkic.Name"
+msgid "Turkic"
+msgstr "Turcique"
+
+msgctxt "content.cultures.nomadic.Name"
+msgid "Nomadic"
+msgstr "Nomade"
+
+msgctxt "content.cultures.african.Name"
+msgid "African"
+msgstr "Africaine"
+
+msgctxt "content.cultures.altai.Name"
+msgid "Altai"
+msgstr "Altaïque"
+
+msgctxt "content.cultures.arabic.Name"
+msgid "Arabic"
+msgstr "Arabe"
+
+msgctxt "content.cultures.berber.Name"
+msgid "Berber"
+msgstr "Berbère"
+
+msgctxt "content.cultures.caucasian.Name"
+msgid "Caucasian"
+msgstr "Caucasienne"
+
+msgctxt "content.cultures.indian.Name"
+msgid "Indian"
+msgstr "Indienne"
+
+msgctxt "content.cultures.russian.Name"
+msgid "Russian"
+msgstr "Russe"

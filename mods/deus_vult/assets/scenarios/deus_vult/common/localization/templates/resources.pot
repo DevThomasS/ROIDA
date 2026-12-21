@@ -1,0 +1,27 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Rule of Iron Dark Age\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.resources.salt.Name"
+msgid "Salt"
+msgstr ""
+
+msgctxt "content.resources.gold.Name"
+msgid "Gold"
+msgstr ""
+
+msgctxt "content.resources.iron.Name"
+msgid "Iron"
+msgstr ""
+
+msgctxt "content.resources.timber.Name"
+msgid "Timber"
+msgstr ""
+
+msgctxt "content.resources.CandymanUpdate.Name"
+msgid "SHOULD NOT SEE THIS - USED AS A HACK TO PREVENT WIP BUILDINGS"
+msgstr ""

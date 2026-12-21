@@ -19,15 +19,19 @@ msgid "Oriental Christianity"
 msgstr ""
 
 msgctxt "content.religions.islam_sunni.Name"
-msgid "Suuni Islamic"
+msgid "Suuni Islam"
 msgstr ""
 
 msgctxt "content.religions.islam_shia.Name"
-msgid "Shia Islamic"
+msgid "Shia Islam"
 msgstr ""
 
 msgctxt "content.religions.islam_ibadi.Name"
-msgid "Ibadi Islamic"
+msgid "Ibadi Islam"
+msgstr ""
+
+msgctxt "content.religions.islam_almohad.Name"
+msgid "Almohad Islam"
 msgstr ""
 
 msgctxt "content.religions.pagan_baltic.Name"

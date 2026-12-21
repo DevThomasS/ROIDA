@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "content.cultures.francien.Name"
+msgid "Francien"
+msgstr "Французская"
+
+msgctxt "content.cultures.germanic.Name"
+msgid "Germanic"
+msgstr "Германская"
+
+msgctxt "content.cultures.iberian.Name"
+msgid "Iberian"
+msgstr "Иберийская"
+
+msgctxt "content.cultures.italic.Name"
+msgid "Italic"
+msgstr "Италийская"
+
+msgctxt "content.cultures.byzantine.Name"
+msgid "Byzantine"
+msgstr "Византийская"
+
+msgctxt "content.cultures.slavic.Name"
+msgid "Slavic"
+msgstr "Славянская"
+
+msgctxt "content.cultures.norse.Name"
+msgid "Norse"
+msgstr "Скандинавская"
+
+msgctxt "content.cultures.celtic.Name"
+msgid "Celtic"
+msgstr "Кельтская"
+
+msgctxt "content.cultures.turkic.Name"
+msgid "Turkic"
+msgstr "Тюркская"
+
+msgctxt "content.cultures.nomadic.Name"
+msgid "Nomadic"
+msgstr "Кочевая"
+
+msgctxt "content.cultures.african.Name"
+msgid "African"
+msgstr "Африканская"
+
+msgctxt "content.cultures.altai.Name"
+msgid "Altai"
+msgstr "Алтайская"
+
+msgctxt "content.cultures.arabic.Name"
+msgid "Arabic"
+msgstr "Арабская"
+
+msgctxt "content.cultures.berber.Name"
+msgid "Berber"
+msgstr "Берберская"
+
+msgctxt "content.cultures.caucasian.Name"
+msgid "Caucasian"
+msgstr "Кавказская"
+
+msgctxt "content.cultures.indian.Name"
+msgid "Indian"
+msgstr "Индийская"
+
+msgctxt "content.cultures.russian.Name"
+msgid "Russian"
+msgstr "Русская"

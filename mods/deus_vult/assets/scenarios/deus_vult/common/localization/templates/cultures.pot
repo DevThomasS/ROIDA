@@ -1,0 +1,75 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Rule of Iron Dark Age\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.cultures.francien.Name"
+msgid "Francien"
+msgstr ""
+
+msgctxt "content.cultures.germanic.Name"
+msgid "Germanic"
+msgstr ""
+
+msgctxt "content.cultures.iberian.Name"
+msgid "Iberian"
+msgstr ""
+
+msgctxt "content.cultures.italic.Name"
+msgid "Italic"
+msgstr ""
+
+msgctxt "content.cultures.byzantine.Name"
+msgid "Byzantine"
+msgstr ""
+
+msgctxt "content.cultures.slavic.Name"
+msgid "Slavic"
+msgstr ""
+
+msgctxt "content.cultures.norse.Name"
+msgid "Norse"
+msgstr ""
+
+msgctxt "content.cultures.celtic.Name"
+msgid "Celtic"
+msgstr ""
+
+msgctxt "content.cultures.turkic.Name"
+msgid "Turkic"
+msgstr ""
+
+msgctxt "content.cultures.nomadic.Name"
+msgid "Nomadic"
+msgstr ""
+
+msgctxt "content.cultures.african.Name"
+msgid "African"
+msgstr ""
+
+msgctxt "content.cultures.altai.Name"
+msgid "Altai"
+msgstr ""
+
+msgctxt "content.cultures.arabic.Name"
+msgid "Arabic"
+msgstr ""
+
+msgctxt "content.cultures.berber.Name"
+msgid "Berber"
+msgstr ""
+
+msgctxt "content.cultures.caucasian.Name"
+msgid "Caucasian"
+msgstr ""
+
+msgctxt "content.cultures.indian.Name"
+msgid "Indian"
+msgstr ""
+
+msgctxt "content.cultures.russian.Name"
+msgid "Russian"
+msgstr ""

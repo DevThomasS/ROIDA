@@ -1,0 +1,267 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Rule of Iron Dark Age\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "content.titles.francien_faction_leader.Name"
+msgid "King"
+msgstr ""
+
+msgctxt "content.titles.francien_faction_heir.Name"
+msgid "Prince"
+msgstr ""
+
+msgctxt "content.titles.francien_noble.Name"
+msgid "Duke"
+msgstr ""
+
+msgctxt "content.titles.germanic_faction_leader.Name"
+msgid "King"
+msgstr ""
+
+msgctxt "content.titles.germanic_faction_heir.Name"
+msgid "Prince"
+msgstr ""
+
+msgctxt "content.titles.germanic_noble.Name"
+msgid "Duke"
+msgstr ""
+
+msgctxt "content.titles.iberian_faction_leader.Name"
+msgid "King"
+msgstr ""
+
+msgctxt "content.titles.iberian_faction_heir.Name"
+msgid "Infante"
+msgstr ""
+
+msgctxt "content.titles.iberian_noble.Name"
+msgid "Count"
+msgstr ""
+
+msgctxt "content.titles.italic_faction_leader.Name"
+msgid "Prince"
+msgstr ""
+
+msgctxt "content.titles.italic_faction_heir.Name"
+msgid "Marchese"
+msgstr ""
+
+msgctxt "content.titles.italic_noble.Name"
+msgid "Duke"
+msgstr ""
+
+msgctxt "content.titles.byzantine_faction_leader.Name"
+msgid "Emperor"
+msgstr ""
+
+msgctxt "content.titles.byzantine_faction_heir.Name"
+msgid "Despot"
+msgstr ""
+
+msgctxt "content.titles.byzantine_noble.Name"
+msgid "Doux"
+msgstr ""
+
+msgctxt "content.titles.slavic_faction_leader.Name"
+msgid "Knyaz"
+msgstr ""
+
+msgctxt "content.titles.slavic_faction_heir.Name"
+msgid "Knyazhich"
+msgstr ""
+
+msgctxt "content.titles.slavic_noble.Name"
+msgid "Boyar"
+msgstr ""
+
+msgctxt "content.titles.norse_faction_leader.Name"
+msgid "King"
+msgstr ""
+
+msgctxt "content.titles.norse_faction_heir.Name"
+msgid "Prince"
+msgstr ""
+
+msgctxt "content.titles.norse_noble.Name"
+msgid "Jarl"
+msgstr ""
+
+msgctxt "content.titles.celtic_faction_leader.Name"
+msgid "Tanist"
+msgstr ""
+
+msgctxt "content.titles.celtic_faction_heir.Name"
+msgid "Edling"
+msgstr ""
+
+msgctxt "content.titles.celtic_noble.Name"
+msgid "Chief"
+msgstr ""
+
+msgctxt "content.titles.turkic_faction_leader.Name"
+msgid "Sultan"
+msgstr ""
+
+msgctxt "content.titles.turkic_faction_heir.Name"
+msgid "Malik"
+msgstr ""
+
+msgctxt "content.titles.turkic_noble.Name"
+msgid "Emir"
+msgstr ""
+
+msgctxt "content.titles.nomadic_faction_leader.Name"
+msgid "Khan"
+msgstr ""
+
+msgctxt "content.titles.nomadic_faction_heir.Name"
+msgid "Tegin"
+msgstr ""
+
+msgctxt "content.titles.nomadic_noble.Name"
+msgid "Noyan"
+msgstr ""
+
+msgctxt "content.titles.african_faction_leader.Name"
+msgid "Negus"
+msgstr ""
+
+msgctxt "content.titles.african_faction_heir.Name"
+msgid "Ras"
+msgstr ""
+
+msgctxt "content.titles.african_noble.Name"
+msgid "Dejazmach"
+msgstr ""
+
+msgctxt "content.titles.arabic_faction_leader.Name"
+msgid "Caliph"
+msgstr ""
+
+msgctxt "content.titles.arabic_faction_heir.Name"
+msgid "Malik"
+msgstr ""
+
+msgctxt "content.titles.arabic_noble.Name"
+msgid "Emir"
+msgstr ""
+
+msgctxt "content.titles.berber_faction_leader.Name"
+msgid "Sultan"
+msgstr ""
+
+msgctxt "content.titles.berber_faction_heir.Name"
+msgid "Amir"
+msgstr ""
+
+msgctxt "content.titles.berber_noble.Name"
+msgid "Caïd"
+msgstr ""
+
+msgctxt "content.titles.indian_faction_leader.Name"
+msgid "Maharaja"
+msgstr ""
+
+msgctxt "content.titles.indian_faction_heir.Name"
+msgid "Yuvraj"
+msgstr ""
+
+msgctxt "content.titles.indian_noble.Name"
+msgid "Thakur"
+msgstr ""
+
+msgctxt "content.titles.altai_faction_leader.Name"
+msgid "Khagan"
+msgstr ""
+
+msgctxt "content.titles.altai_faction_heir.Name"
+msgid "Tegin"
+msgstr ""
+
+msgctxt "content.titles.altai_noble.Name"
+msgid "Bagatur"
+msgstr ""
+
+msgctxt "content.titles.caucasian_faction_leader.Name"
+msgid "King"
+msgstr ""
+
+msgctxt "content.titles.caucasian_faction_heir.Name"
+msgid "Prince"
+msgstr ""
+
+msgctxt "content.titles.caucasian_noble.Name"
+msgid "Duch"
+msgstr ""
+
+msgctxt "content.titles.russian_faction_leader.Name"
+msgid "Grand Prince"
+msgstr ""
+
+msgctxt "content.titles.russian_faction_heir.Name"
+msgid "Knyazhich"
+msgstr ""
+
+msgctxt "content.titles.russian_noble.Name"
+msgid "Boyar"
+msgstr ""
+
+msgctxt "content.titles.christian_latin_religious_leader.Name"
+msgid "Pope"
+msgstr ""
+
+msgctxt "content.titles.christian_byzantine_religious_leader.Name"
+msgid "Patriarch"
+msgstr ""
+
+msgctxt "content.titles.christian_oriental_religious_leader.Name"
+msgid "Patriarch"
+msgstr ""
+
+msgctxt "content.titles.islamic_sunni_religious_leader.Name"
+msgid "Caliph"
+msgstr ""
+
+msgctxt "content.titles.islamic_shia_religious_leader.Name"
+msgid "Imam"
+msgstr ""
+
+msgctxt "content.titles.islamic_ibadi_religious_leader.Name"
+msgid "Imam"
+msgstr ""
+
+msgctxt "content.titles.islamic_almohad_religious_leader.Name"
+msgid "Caliph"
+msgstr ""
+
+msgctxt "content.titles.pagan_baltic_religious_leader.Name"
+msgid "Kriwe"
+msgstr ""
+
+msgctxt "content.titles.pagan_african_religious_leader.Name"
+msgid "Motalami"
+msgstr ""
+
+msgctxt "content.titles.pagan_tengri_religious_leader.Name"
+msgid "Shaman"
+msgstr ""
+
+msgctxt "content.titles.judaism_religious_leader.Name"
+msgid "Rabbi"
+msgstr ""
+
+msgctxt "content.titles.zoroastrian_religious_leader.Name"
+msgid "Mobed"
+msgstr ""
+
+msgctxt "content.titles.hindu_religious_leader.Name"
+msgid "Pujari"
+msgstr ""
+
+msgctxt "content.titles.buddhist_religious_leader.Name"
+msgid "Lama"
+msgstr ""

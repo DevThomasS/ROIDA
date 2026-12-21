@@ -17196,3 +17196,207 @@ msgstr ""
 msgctxt "names.characters.borivoj"
 msgid "Bořivoj"
 msgstr ""
+
+msgctxt "names.characters.afonso"
+msgid "afonso"
+msgstr "Afonso"
+
+msgctxt "names.characters.alzběta"
+msgid "alzběta"
+msgstr "Elizabeth"
+
+msgctxt "names.characters.anjuman"
+msgid "anjuman"
+msgstr "Anjuman"
+
+msgctxt "names.characters.bodhi"
+msgid "bodhi"
+msgstr "Bodhi"
+
+msgctxt "names.characters.buddha"
+msgid "buddha"
+msgstr "Buddha"
+
+msgctxt "names.characters.dao"
+msgid "dao"
+msgstr "Dao"
+
+msgctxt "names.characters.dashi"
+msgid "dashi"
+msgstr "Dashi"
+
+msgctxt "names.characters.de"
+msgid "de"
+msgstr "De"
+
+msgctxt "names.characters.demetri"
+msgid "demetri"
+msgstr "Demetri"
+
+msgctxt "names.characters.devi"
+msgid "devi"
+msgstr "Devi"
+
+msgctxt "names.characters.dušan"
+msgid "dušan"
+msgstr "Dušan"
+
+msgctxt "names.characters.gautama"
+msgid "gautama"
+msgstr "Gautama"
+
+msgctxt "names.characters.grgrgios"
+msgid "grgrgios"
+msgstr "Gregory"
+
+msgctxt "names.characters.guanyin"
+msgid "guanyin"
+msgstr "Guanyin"
+
+msgctxt "names.characters.huviška"
+msgid "huviška"
+msgstr "Huvishka"
+
+msgctxt "names.characters.ismah"
+msgid "ismah"
+msgstr "Ismah"
+
+msgctxt "names.characters.kadphises"
+msgid "kadphises"
+msgstr "Kadphises"
+
+msgctxt "names.characters.kanishka"
+msgid "kanishka"
+msgstr "Kanishka"
+
+msgctxt "names.characters.karuna"
+msgid "karuna"
+msgstr "Karuna"
+
+msgctxt "names.characters.khitan"
+msgid "khitan"
+msgstr "Khitan"
+
+msgctxt "names.characters.kujula"
+msgid "kujula"
+msgstr "Kujula"
+
+msgctxt "names.characters.liao"
+msgid "liao"
+msgstr "Liao"
+
+msgctxt "names.characters.lotus"
+msgid "lotus"
+msgstr "Lotus"
+
+msgctxt "names.characters.luitgard"
+msgid "luitgard"
+msgstr "Luitgard"
+
+msgctxt "names.characters.manich"
+msgid "manich"
+msgstr "Manich"
+
+msgctxt "names.characters.metta"
+msgid "metta"
+msgstr "Metta"
+
+msgctxt "names.characters.nestor"
+msgid "nestor"
+msgstr "Nestor"
+
+msgctxt "names.characters.padma"
+msgid "padma"
+msgstr "Padma"
+
+msgctxt "names.characters.prajna"
+msgid "prajna"
+msgstr "Prajna"
+
+msgctxt "names.characters.pusuwan"
+msgid "pusuwan"
+msgstr "Pusuwan"
+
+msgctxt "names.characters.rohiní"
+msgid "rohiní"
+msgstr "Rohini"
+
+msgctxt "names.characters.shakti"
+msgid "shakti"
+msgstr "Shakti"
+
+msgctxt "names.characters.shizong"
+msgid "shizong"
+msgstr "Shizong"
+
+msgctxt "names.characters.siddhartha"
+msgid "siddhartha"
+msgstr "Siddhartha"
+
+msgctxt "names.characters.svyatoslav"
+msgid "svyatoslav"
+msgstr "Svyatoslav"
+
+msgctxt "names.characters.tabuyan"
+msgid "tabuyan"
+msgstr "Tabuyan"
+
+msgctxt "names.characters.taizong"
+msgid "taizong"
+msgstr "Taizong"
+
+msgctxt "names.characters.uyghur"
+msgid "uyghur"
+msgstr "Uyghur"
+
+msgctxt "names.characters.vasudeva"
+msgid "vasudeva"
+msgstr "Vasudeva"
+
+msgctxt "names.characters.vilém"
+msgid "vilém"
+msgstr "William"
+
+msgctxt "names.characters.vima"
+msgid "vima"
+msgstr "Vima"
+
+msgctxt "names.characters.voršila"
+msgid "voršila"
+msgstr "Vorsila"
+
+msgctxt "names.characters.wen"
+msgid "wen"
+msgstr "Wen"
+
+msgctxt "names.characters.wu"
+msgid "wu"
+msgstr "Wu"
+
+msgctxt "names.characters.xiao"
+msgid "xiao"
+msgstr "Xiao"
+
+msgctxt "names.characters.yagbe_u_seyon"
+msgid "yagbe_u_seyon"
+msgstr "Yagbe I Seyon"
+
+msgctxt "names.characters.yelu"
+msgid "yelu"
+msgstr "Yelu"
+
+msgctxt "names.characters.yilie"
+msgid "ylie"
+msgstr "Yilie"
+
+msgctxt "names.characters.zhilugu"
+msgid "zhilugu"
+msgstr "Zhilugu"
+
+msgctxt "names.characters.zhong"
+msgid "zhong"
+msgstr "Zhong"
+
+msgctxt "names.characters.zoë"
+msgid "zoë"
+msgstr "Zoe"

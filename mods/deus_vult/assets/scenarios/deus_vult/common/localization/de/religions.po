@@ -30,6 +30,10 @@ msgctxt "content.religions.islam_ibadi.Name"
 msgid "Ibadi Islamic"
 msgstr "Ibaditischer Islam"
 
+msgctxt "content.religions.islam_almohad.Name"
+msgid "Almohad Islamic"
+msgstr "Almohadischer Islam"
+
 msgctxt "content.religions.pagan_baltic.Name"
 msgid "Baltic Paganism"
 msgstr "Baltisches Heidentum"

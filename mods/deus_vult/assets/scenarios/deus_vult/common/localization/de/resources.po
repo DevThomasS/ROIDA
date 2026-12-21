@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "content.resources.salt.Name"
+msgid "Salt"
+msgstr "Salz"
+
+msgctxt "content.resources.gold.Name"
+msgid "Gold"
+msgstr "Gold"
+
+msgctxt "content.resources.iron.Name"
+msgid "Iron"
+msgstr "Eisen"
+
+msgctxt "content.resources.timber.Name"
+msgid "Timber"
+msgstr "Holz"
+
+msgctxt "content.resources.CandymanUpdate.Name"
+msgid "SHOULD NOT SEE THIS - USED AS A HACK TO PREVENT WIP BUILDINGS"
+msgstr "SHOULD NOT SEE THIS - USED AS A HACK TO PREVENT WIP BUILDINGS"
