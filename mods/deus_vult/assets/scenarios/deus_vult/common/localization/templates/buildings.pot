@@ -150,19 +150,19 @@ msgctxt "content.buildings.market_square.Description"
 msgid "A central marketplace for regular exchange."
 msgstr ""
 
-msgctxt "content.buildings.mercantile_district.Name"
+msgctxt "content.buildings.mercantile_religious_district.Name"
 msgid "Mercantile District"
 msgstr ""
 
-msgctxt "content.buildings.mercantile_district.Description"
+msgctxt "content.buildings.mercantile_religious_district.Description"
 msgid "A district of merchants and workshops serving regional trade."
 msgstr ""
 
-msgctxt "content.buildings.grand_district.Name"
+msgctxt "content.buildings.grand_religious_district.Name"
 msgid "Grand District"
 msgstr ""
 
-msgctxt "content.buildings.grand_district.Description"
+msgctxt "content.buildings.grand_religious_district.Description"
 msgid "A large commercial district drawing traders from afar."
 msgstr ""
 
@@ -174,300 +174,788 @@ msgctxt "content.buildings.grand_exchange.Description"
 msgid "A major exchange for merchants and long-distance trade."
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_chapel.Name"
+msgctxt "content.buildings.christian_latin_temple_shrine.Name"
 msgid "Latin Chapel"
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_chapel.Description"
-msgid "A small place of worship serving the local community."
+msgctxt "content.buildings.christian_latin_temple_shrine.Description"
+msgid "A modest chapel serving the worship and devotional life of the Latin Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_church.Name"
+msgctxt "content.buildings.christian_latin_temple.Name"
 msgid "Latin Church"
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_church.Description"
-msgid "A parish church for worship and the local clergy."
+msgctxt "content.buildings.christian_latin_temple.Description"
+msgid "A parish church providing regular worship and a home for the local clergy."
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_large_church.Name"
+msgctxt "content.buildings.christian_latin_large_temple.Name"
 msgid "Latin Large Church"
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_large_church.Description"
-msgid "A larger church that serves the surrounding district."
+msgctxt "content.buildings.christian_latin_large_temple.Description"
+msgid "A substantial church serving the surrounding district and its congregations."
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_cathedral.Name"
+msgctxt "content.buildings.christian_latin_great_temple.Name"
 msgid "Latin Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_cathedral.Description"
-msgid "A cathedral that anchors religious life across the region."
+msgctxt "content.buildings.christian_latin_great_temple.Description"
+msgid "A cathedral anchoring the ecclesiastical life of the Latin Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_grand_cathedral.Name"
+msgctxt "content.buildings.christian_latin_grand_temple.Name"
 msgid "Latin Grand Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_latin_grand_cathedral.Description"
-msgid "A great cathedral that draws clergy and pilgrims from afar."
+msgctxt "content.buildings.christian_latin_grand_temple.Description"
+msgid "A great cathedral drawing clergy, scholars, and pilgrims from across the region."
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_chapel.Name"
+msgctxt "content.buildings.christian_latin_religious_ghetto.Name"
+msgid "Latin Christian Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.christian_latin_religious_ghetto.Description"
+msgid "A recognized ghetto where Latin Christian residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.christian_latin_religious_district.Name"
+msgid "Latin Christian District"
+msgstr ""
+
+msgctxt "content.buildings.christian_latin_religious_district.Description"
+msgid "An established Latin Christian district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.christian_byzantine_temple_shrine.Name"
 msgid "Byzantine Chapel"
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_chapel.Description"
-msgid "A small place of worship serving the local community."
+msgctxt "content.buildings.christian_byzantine_temple_shrine.Description"
+msgid "A modest chapel serving the worship and devotional life of the Byzantine Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_church.Name"
+msgctxt "content.buildings.christian_byzantine_temple.Name"
 msgid "Byzantine Church"
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_church.Description"
-msgid "A parish church for worship and the local clergy."
+msgctxt "content.buildings.christian_byzantine_temple.Description"
+msgid "A parish church providing regular worship and a home for the local clergy."
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_katholikon.Name"
+msgctxt "content.buildings.christian_byzantine_large_temple.Name"
 msgid "Byzantine Katholikon"
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_katholikon.Description"
-msgid "A larger church that serves the surrounding district."
+msgctxt "content.buildings.christian_byzantine_large_temple.Description"
+msgid "A substantial katholikon serving the surrounding district and its congregations."
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_cathedral.Name"
+msgctxt "content.buildings.christian_byzantine_great_temple.Name"
 msgid "Byzantine Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_cathedral.Description"
-msgid "A cathedral that anchors religious life across the region."
+msgctxt "content.buildings.christian_byzantine_great_temple.Description"
+msgid "A cathedral anchoring the ecclesiastical life of the Byzantine Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_patriarchal_cathedral.Name"
+msgctxt "content.buildings.christian_byzantine_grand_temple.Name"
 msgid "Byzantine Patriarchal Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_byzantine_patriarchal_cathedral.Description"
-msgid "A major cathedral and seat of senior clergy."
+msgctxt "content.buildings.christian_byzantine_grand_temple.Description"
+msgid "A major cathedral and seat of senior Byzantine clergy, drawing worshippers and pilgrims from afar."
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_chapel.Name"
+msgctxt "content.buildings.christian_byzantine_religious_ghetto.Name"
+msgid "Byzantine Christian Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.christian_byzantine_religious_ghetto.Description"
+msgid "A recognized ghetto where Byzantine Christian residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.christian_byzantine_religious_district.Name"
+msgid "Byzantine Christian District"
+msgstr ""
+
+msgctxt "content.buildings.christian_byzantine_religious_district.Description"
+msgid "An established Byzantine Christian district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.christian_oriental_temple_shrine.Name"
 msgid "Oriental Chapel"
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_chapel.Description"
-msgid "A small place of worship serving the local community."
+msgctxt "content.buildings.christian_oriental_temple_shrine.Description"
+msgid "A modest chapel serving the worship and devotional life of the Oriental Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_church.Name"
+msgctxt "content.buildings.christian_oriental_temple.Name"
 msgid "Oriental Church"
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_church.Description"
-msgid "A parish church for worship and the local clergy."
+msgctxt "content.buildings.christian_oriental_temple.Description"
+msgid "A parish church providing regular worship and a home for the local clergy."
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_katholikon.Name"
+msgctxt "content.buildings.christian_oriental_large_temple.Name"
 msgid "Oriental Katholikon"
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_katholikon.Description"
-msgid "A larger church that serves the surrounding district."
+msgctxt "content.buildings.christian_oriental_large_temple.Description"
+msgid "A substantial katholikon serving the surrounding district and its congregations."
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_cathedral.Name"
+msgctxt "content.buildings.christian_oriental_great_temple.Name"
 msgid "Oriental Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_cathedral.Description"
-msgid "A cathedral that anchors religious life across the region."
+msgctxt "content.buildings.christian_oriental_great_temple.Description"
+msgid "A cathedral anchoring the ecclesiastical life of the Oriental Christian community."
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_patriarchal_cathedral.Name"
+msgctxt "content.buildings.christian_oriental_grand_temple.Name"
 msgid "Oriental Patriarchal Cathedral"
 msgstr ""
 
-msgctxt "content.buildings.christian_oriental_patriarchal_cathedral.Description"
-msgid "A major cathedral and seat of senior clergy."
+msgctxt "content.buildings.christian_oriental_grand_temple.Description"
+msgid "A major cathedral and seat of senior Oriental clergy, drawing worshippers and pilgrims from afar."
 msgstr ""
 
-msgctxt "content.buildings.musalla.Name"
-msgid "Musalla"
+msgctxt "content.buildings.christian_oriental_religious_ghetto.Name"
+msgid "Oriental Christian Ghetto"
 msgstr ""
 
-msgctxt "content.buildings.musalla.Description"
-msgid "A place for communal prayer close to the settlement."
+msgctxt "content.buildings.christian_oriental_religious_ghetto.Description"
+msgid "A recognized ghetto where Oriental Christian residents sustain their worship, customs, and communal institutions."
 msgstr ""
 
-msgctxt "content.buildings.mosque.Name"
-msgid "Mosque"
+msgctxt "content.buildings.christian_oriental_religious_district.Name"
+msgid "Oriental Christian District"
 msgstr ""
 
-msgctxt "content.buildings.mosque.Description"
-msgid "A mosque for regular worship and religious instruction."
+msgctxt "content.buildings.christian_oriental_religious_district.Description"
+msgid "An established Oriental Christian district with a larger congregation and enduring communal institutions."
 msgstr ""
 
-msgctxt "content.buildings.jami_mosque.Name"
-msgid "Jami Mosque"
+msgctxt "content.buildings.islam_sunni_temple_shrine.Name"
+msgid "Sunni Musalla"
 msgstr ""
 
-msgctxt "content.buildings.jami_mosque.Description"
-msgid "A congregational mosque serving the wider district."
+msgctxt "content.buildings.islam_sunni_temple_shrine.Description"
+msgid "A prayer space serving the daily worship of the local Sunni Muslim community."
 msgstr ""
 
-msgctxt "content.buildings.great_mosque.Name"
-msgid "Great Mosque"
+msgctxt "content.buildings.islam_sunni_temple.Name"
+msgid "Sunni Mosque"
 msgstr ""
 
-msgctxt "content.buildings.great_mosque.Description"
-msgid "A major mosque for worship and public gathering."
+msgctxt "content.buildings.islam_sunni_temple.Description"
+msgid "A mosque providing regular congregational prayer and religious instruction."
 msgstr ""
 
-msgctxt "content.buildings.grand_mosque.Name"
-msgid "Grand Mosque"
+msgctxt "content.buildings.islam_sunni_large_temple.Name"
+msgid "Sunni Jami Mosque"
 msgstr ""
 
-msgctxt "content.buildings.grand_mosque.Description"
-msgid "A prominent center of worship and religious learning."
+msgctxt "content.buildings.islam_sunni_large_temple.Description"
+msgid "A congregational mosque serving worshippers from across the surrounding district."
 msgstr ""
 
-msgctxt "content.buildings.shia_musalla.Name"
+msgctxt "content.buildings.islam_sunni_great_temple.Name"
+msgid "Sunni Great Mosque"
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_great_temple.Description"
+msgid "A major mosque hosting large gatherings and the religious life of the district."
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_grand_temple.Name"
+msgid "Sunni Grand Mosque"
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_grand_temple.Description"
+msgid "A prominent center of Sunni worship, learning, and communal gathering."
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_religious_ghetto.Name"
+msgid "Sunni Muslim Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_religious_ghetto.Description"
+msgid "A recognized ghetto where Sunni Muslim residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_religious_district.Name"
+msgid "Sunni Muslim District"
+msgstr ""
+
+msgctxt "content.buildings.islam_sunni_religious_district.Description"
+msgid "An established Sunni Muslim district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.islam_shia_temple_shrine.Name"
 msgid "Shia Musalla"
 msgstr ""
 
-msgctxt "content.buildings.shia_musalla.Description"
-msgid "A place for communal prayer close to the settlement."
+msgctxt "content.buildings.islam_shia_temple_shrine.Description"
+msgid "A prayer space serving the daily worship of the local Shia Muslim community."
 msgstr ""
 
-msgctxt "content.buildings.shia_mosque.Name"
+msgctxt "content.buildings.islam_shia_temple.Name"
 msgid "Shia Mosque"
 msgstr ""
 
-msgctxt "content.buildings.shia_mosque.Description"
-msgid "A mosque for regular worship and religious instruction."
+msgctxt "content.buildings.islam_shia_temple.Description"
+msgid "A mosque providing regular congregational prayer and religious instruction."
 msgstr ""
 
-msgctxt "content.buildings.shia_jami_mosque.Name"
+msgctxt "content.buildings.islam_shia_large_temple.Name"
 msgid "Shia Jami Mosque"
 msgstr ""
 
-msgctxt "content.buildings.shia_jami_mosque.Description"
-msgid "A congregational mosque serving the wider district."
+msgctxt "content.buildings.islam_shia_large_temple.Description"
+msgid "A congregational mosque serving Shia worshippers from across the surrounding district."
 msgstr ""
 
-msgctxt "content.buildings.shia_great_mosque.Name"
+msgctxt "content.buildings.islam_shia_great_temple.Name"
 msgid "Shia Great Mosque"
 msgstr ""
 
-msgctxt "content.buildings.shia_great_mosque.Description"
-msgid "A major mosque for worship and public gathering."
+msgctxt "content.buildings.islam_shia_great_temple.Description"
+msgid "A major mosque hosting large gatherings and the religious life of the district."
 msgstr ""
 
-msgctxt "content.buildings.shia_grand_mosque.Name"
+msgctxt "content.buildings.islam_shia_grand_temple.Name"
 msgid "Shia Grand Mosque"
 msgstr ""
 
-msgctxt "content.buildings.shia_grand_mosque.Description"
-msgid "A prominent center of worship and religious learning."
+msgctxt "content.buildings.islam_shia_grand_temple.Description"
+msgid "A prominent center of Shia worship, learning, and communal gathering."
 msgstr ""
 
-msgctxt "content.buildings.ibadi_musalla.Name"
+msgctxt "content.buildings.islam_shia_religious_ghetto.Name"
+msgid "Shia Muslim Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.islam_shia_religious_ghetto.Description"
+msgid "A recognized ghetto where Shia Muslim residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.islam_shia_religious_district.Name"
+msgid "Shia Muslim District"
+msgstr ""
+
+msgctxt "content.buildings.islam_shia_religious_district.Description"
+msgid "An established Shia Muslim district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.islam_ibadi_temple_shrine.Name"
 msgid "Ibadi Musalla"
 msgstr ""
 
-msgctxt "content.buildings.ibadi_musalla.Description"
-msgid "A place for communal prayer close to the settlement."
+msgctxt "content.buildings.islam_ibadi_temple_shrine.Description"
+msgid "A prayer space serving the daily worship of the local Ibadi Muslim community."
 msgstr ""
 
-msgctxt "content.buildings.ibadi_mosque.Name"
+msgctxt "content.buildings.islam_ibadi_temple.Name"
 msgid "Ibadi Mosque"
 msgstr ""
 
-msgctxt "content.buildings.ibadi_mosque.Description"
-msgid "A mosque for regular worship and religious instruction."
+msgctxt "content.buildings.islam_ibadi_temple.Description"
+msgid "A mosque providing regular congregational prayer and religious instruction."
 msgstr ""
 
-msgctxt "content.buildings.ibadi_jami_mosque.Name"
+msgctxt "content.buildings.islam_ibadi_large_temple.Name"
 msgid "Ibadi Jami Mosque"
 msgstr ""
 
-msgctxt "content.buildings.ibadi_jami_mosque.Description"
-msgid "A congregational mosque serving the wider district."
+msgctxt "content.buildings.islam_ibadi_large_temple.Description"
+msgid "A congregational mosque serving Ibadi worshippers from across the surrounding district."
 msgstr ""
 
-msgctxt "content.buildings.ibadi_great_mosque.Name"
+msgctxt "content.buildings.islam_ibadi_great_temple.Name"
 msgid "Ibadi Great Mosque"
 msgstr ""
 
-msgctxt "content.buildings.ibadi_great_mosque.Description"
-msgid "A major mosque for worship and public gathering."
+msgctxt "content.buildings.islam_ibadi_great_temple.Description"
+msgid "A major mosque hosting large gatherings and the religious life of the district."
 msgstr ""
 
-msgctxt "content.buildings.ibadi_grand_mosque.Name"
+msgctxt "content.buildings.islam_ibadi_grand_temple.Name"
 msgid "Ibadi Grand Mosque"
 msgstr ""
 
-msgctxt "content.buildings.ibadi_grand_mosque.Description"
-msgid "A prominent center of worship and religious learning."
+msgctxt "content.buildings.islam_ibadi_grand_temple.Description"
+msgid "A prominent center of Ibadi worship, learning, and communal gathering."
 msgstr ""
 
-msgctxt "content.buildings.pagan_baltic_shrine.Name"
-msgid "Pagan Baltic Shrine"
+msgctxt "content.buildings.islam_ibadi_religious_ghetto.Name"
+msgid "Ibadi Muslim Ghetto"
 msgstr ""
 
-msgctxt "content.buildings.pagan_baltic_shrine.Description"
-msgid "A local site for worship and communal rites."
+msgctxt "content.buildings.islam_ibadi_religious_ghetto.Description"
+msgid "A recognized ghetto where Ibadi Muslim residents sustain their worship, customs, and communal institutions."
 msgstr ""
 
-msgctxt "content.buildings.pagan_baltic_sacred_grove.Name"
-msgid "Pagan Baltic Sacred Grove"
+msgctxt "content.buildings.islam_ibadi_religious_district.Name"
+msgid "Ibadi Muslim District"
 msgstr ""
 
-msgctxt "content.buildings.pagan_baltic_sacred_grove.Description"
-msgid "A larger sacred site where neighboring communities gather."
+msgctxt "content.buildings.islam_ibadi_religious_district.Description"
+msgid "An established Ibadi Muslim district with a larger congregation and enduring communal institutions."
 msgstr ""
 
-msgctxt "content.buildings.pagan_african_shrine.Name"
-msgid "Pagan African Shrine"
+msgctxt "content.buildings.islam_almohad_temple_shrine.Name"
+msgid "Almohad Musalla"
 msgstr ""
 
-msgctxt "content.buildings.pagan_african_shrine.Description"
-msgid "A local site for worship and communal rites."
+msgctxt "content.buildings.islam_almohad_temple_shrine.Description"
+msgid "A prayer space serving the daily worship of the local Almohad Muslim community."
 msgstr ""
 
-msgctxt "content.buildings.pagan_african_sacred_grove.Name"
-msgid "Pagan African Sacred Grove"
+msgctxt "content.buildings.islam_almohad_temple.Name"
+msgid "Almohad Mosque"
 msgstr ""
 
-msgctxt "content.buildings.pagan_african_sacred_grove.Description"
-msgid "A larger sacred site where neighboring communities gather."
+msgctxt "content.buildings.islam_almohad_temple.Description"
+msgid "A mosque providing regular congregational prayer and religious instruction."
 msgstr ""
 
-msgctxt "content.buildings.pagan_tengri_shrine.Name"
-msgid "Pagan Tengri Shrine"
+msgctxt "content.buildings.islam_almohad_large_temple.Name"
+msgid "Almohad Jami Mosque"
 msgstr ""
 
-msgctxt "content.buildings.pagan_tengri_shrine.Description"
-msgid "A local site for worship and communal rites."
+msgctxt "content.buildings.islam_almohad_large_temple.Description"
+msgid "A congregational mosque serving Almohad worshippers from across the surrounding district."
 msgstr ""
 
-msgctxt "content.buildings.pagan_tengri_sacred_grove.Name"
-msgid "Pagan Tengri Sacred Grove"
+msgctxt "content.buildings.islam_almohad_great_temple.Name"
+msgid "Almohad Great Mosque"
 msgstr ""
 
-msgctxt "content.buildings.pagan_tengri_sacred_grove.Description"
-msgid "A larger sacred site where neighboring communities gather."
+msgctxt "content.buildings.islam_almohad_great_temple.Description"
+msgid "A major mosque hosting large gatherings and the religious life of the district."
 msgstr ""
 
-msgctxt "content.buildings.judaism_synagogue.Name"
+msgctxt "content.buildings.islam_almohad_grand_temple.Name"
+msgid "Almohad Grand Mosque"
+msgstr ""
+
+msgctxt "content.buildings.islam_almohad_grand_temple.Description"
+msgid "A prominent center of Almohad worship, learning, and communal gathering."
+msgstr ""
+
+msgctxt "content.buildings.islam_almohad_religious_ghetto.Name"
+msgid "Almohad Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.islam_almohad_religious_ghetto.Description"
+msgid "A recognized ghetto where Almohad residents sustain their religious practices and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.islam_almohad_religious_district.Name"
+msgid "Almohad District"
+msgstr ""
+
+msgctxt "content.buildings.islam_almohad_religious_district.Description"
+msgid "An established Almohad district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_temple_shrine.Name"
+msgid "Baltic Sacred Shrine"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_temple_shrine.Description"
+msgid "A local sacred place for Baltic rites, offerings, and communal worship."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_temple.Name"
+msgid "Baltic Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_temple.Description"
+msgid "A permanent temple serving the ritual life of the surrounding Baltic communities."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_large_temple.Name"
+msgid "Baltic Great Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_large_temple.Description"
+msgid "A major temple where people gather for seasonal rites and ceremonies."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_great_temple.Name"
+msgid "Baltic Grand Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_great_temple.Description"
+msgid "A renowned sanctuary drawing worshippers from across the region."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_grand_temple.Name"
+msgid "Baltic High Sanctuary"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_grand_temple.Description"
+msgid "A pre-eminent Baltic sanctuary and center of major communal rites."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_religious_ghetto.Name"
+msgid "Baltic Pagan Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_religious_ghetto.Description"
+msgid "A recognized ghetto where Baltic pagan residents maintain their rites, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_religious_district.Name"
+msgid "Baltic Pagan District"
+msgstr ""
+
+msgctxt "content.buildings.pagan_baltic_religious_district.Description"
+msgid "An established Baltic pagan district with a larger community and enduring ritual institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_temple_shrine.Name"
+msgid "African Sacred Shrine"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_temple_shrine.Description"
+msgid "A local sacred place for African traditional rites, offerings, and communal worship."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_temple.Name"
+msgid "African Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_temple.Description"
+msgid "A permanent temple serving the ritual life of the surrounding communities."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_large_temple.Name"
+msgid "African Great Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_large_temple.Description"
+msgid "A major temple where people gather for seasonal rites and ceremonies."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_great_temple.Name"
+msgid "African Grand Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_great_temple.Description"
+msgid "A renowned sanctuary drawing worshippers from across the region."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_grand_temple.Name"
+msgid "African High Sanctuary"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_grand_temple.Description"
+msgid "A pre-eminent sanctuary and center of major communal rites."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_religious_ghetto.Name"
+msgid "African Pagan Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_religious_ghetto.Description"
+msgid "A recognized ghetto where adherents of African traditional religions maintain their rites, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_religious_district.Name"
+msgid "African Pagan District"
+msgstr ""
+
+msgctxt "content.buildings.pagan_african_religious_district.Description"
+msgid "An established district with a larger community and enduring ritual institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_temple_shrine.Name"
+msgid "Tengri Shrine"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_temple_shrine.Description"
+msgid "A local sacred place for Tengri worship, offerings, and communal rites."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_temple.Name"
+msgid "Tengri Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_temple.Description"
+msgid "A permanent temple serving the ritual life of the surrounding Tengri communities."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_large_temple.Name"
+msgid "Tengri Great Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_large_temple.Description"
+msgid "A major temple where people gather for seasonal rites and ceremonies."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_great_temple.Name"
+msgid "Tengri Grand Temple"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_great_temple.Description"
+msgid "A renowned sanctuary drawing worshippers from across the region."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_grand_temple.Name"
+msgid "Tengri High Sanctuary"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_grand_temple.Description"
+msgid "A pre-eminent Tengri sanctuary and center of major communal rites."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_religious_ghetto.Name"
+msgid "Tengri Pagan Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_religious_ghetto.Description"
+msgid "A recognized ghetto where Tengri adherents maintain their rites, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_religious_district.Name"
+msgid "Tengri Pagan District"
+msgstr ""
+
+msgctxt "content.buildings.pagan_tengri_religious_district.Description"
+msgid "An established Tengri district with a larger community and enduring ritual institutions."
+msgstr ""
+
+msgctxt "content.buildings.judaism_temple_shrine.Name"
 msgid "Synagogue"
 msgstr ""
 
-msgctxt "content.buildings.judaism_synagogue.Description"
-msgid "A place of worship for Jewish communities."
+msgctxt "content.buildings.judaism_temple_shrine.Description"
+msgid "A synagogue serving the worship and communal life of the local Jewish population."
+msgstr ""
+
+msgctxt "content.buildings.judaism_temple.Name"
+msgid "Great Synagogue"
+msgstr ""
+
+msgctxt "content.buildings.judaism_temple.Description"
+msgid "A substantial synagogue providing space for a growing congregation and religious study."
+msgstr ""
+
+msgctxt "content.buildings.judaism_large_temple.Name"
+msgid "Congregational Synagogue"
+msgstr ""
+
+msgctxt "content.buildings.judaism_large_temple.Description"
+msgid "A major congregational synagogue serving Jewish residents from across the district."
+msgstr ""
+
+msgctxt "content.buildings.judaism_great_temple.Name"
+msgid "Grand Synagogue"
+msgstr ""
+
+msgctxt "content.buildings.judaism_great_temple.Description"
+msgid "A prominent synagogue and center of Jewish worship, learning, and communal life."
+msgstr ""
+
+msgctxt "content.buildings.judaism_grand_temple.Name"
+msgid "Chief Synagogue"
+msgstr ""
+
+msgctxt "content.buildings.judaism_grand_temple.Description"
+msgid "A leading synagogue drawing worshippers and scholars from across the region."
+msgstr ""
+
+msgctxt "content.buildings.judaism_religious_ghetto.Name"
+msgid "Jewish Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.judaism_religious_ghetto.Description"
+msgid "A recognized ghetto where Jewish residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.judaism_religious_district.Name"
+msgid "Jewish District"
+msgstr ""
+
+msgctxt "content.buildings.judaism_religious_district.Description"
+msgid "An established Jewish district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_temple_shrine.Name"
+msgid "Zoroastrian Fire Shrine"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_temple_shrine.Description"
+msgid "A sacred place where Zoroastrians tend ritual fires and gather for worship."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_temple.Name"
+msgid "Zoroastrian Fire Temple"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_temple.Description"
+msgid "A fire temple serving the religious life of the local Zoroastrian community."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_large_temple.Name"
+msgid "Great Fire Temple"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_large_temple.Description"
+msgid "A major fire temple supporting a larger congregation and its religious observances."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_great_temple.Name"
+msgid "Atash Bahram"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_great_temple.Description"
+msgid "A highly revered fire sanctuary and center of Zoroastrian worship."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_grand_temple.Name"
+msgid "Grand Atash Bahram"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_grand_temple.Description"
+msgid "A foremost fire sanctuary drawing Zoroastrian worshippers from across the region."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_religious_ghetto.Name"
+msgid "Zoroastrian Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_religious_ghetto.Description"
+msgid "A recognized ghetto where Zoroastrian residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_religious_district.Name"
+msgid "Zoroastrian District"
+msgstr ""
+
+msgctxt "content.buildings.zoroastrianism_religious_district.Description"
+msgid "An established Zoroastrian district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_temple_shrine.Name"
+msgid "Hindu Shrine"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_temple_shrine.Description"
+msgid "A local shrine serving the devotional practices of the Hindu community."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_temple.Name"
+msgid "Hindu Temple"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_temple.Description"
+msgid "A temple providing a permanent place for worship and religious observance."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_large_temple.Name"
+msgid "Large Hindu Temple"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_large_temple.Description"
+msgid "A substantial temple serving worshippers from the surrounding settlements."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_great_temple.Name"
+msgid "Great Hindu Temple"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_great_temple.Description"
+msgid "A major temple and center of pilgrimage, learning, and communal worship."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_grand_temple.Name"
+msgid "Grand Hindu Temple"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_grand_temple.Description"
+msgid "A renowned temple drawing devotees from across the region."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_religious_ghetto.Name"
+msgid "Hindu Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_religious_ghetto.Description"
+msgid "A recognized ghetto where Hindu residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.hinduism_religious_district.Name"
+msgid "Hindu District"
+msgstr ""
+
+msgctxt "content.buildings.hinduism_religious_district.Description"
+msgid "An established Hindu district with a larger congregation and enduring communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_temple_shrine.Name"
+msgid "Buddhist Shrine"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_temple_shrine.Description"
+msgid "A local shrine serving the devotional practices of the Buddhist community."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_temple.Name"
+msgid "Buddhist Temple"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_temple.Description"
+msgid "A temple providing a permanent place for worship and religious observance."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_large_temple.Name"
+msgid "Buddhist Monastery"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_large_temple.Description"
+msgid "A monastery supporting Buddhist worship, study, and monastic life."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_great_temple.Name"
+msgid "Great Buddhist Monastery"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_great_temple.Description"
+msgid "A major monastery and center of Buddhist learning and religious practice."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_grand_temple.Name"
+msgid "Grand Buddhist Monastery"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_grand_temple.Description"
+msgid "A renowned monastic institution drawing teachers, students, and pilgrims from afar."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_religious_ghetto.Name"
+msgid "Buddhist Ghetto"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_religious_ghetto.Description"
+msgid "A recognized ghetto where Buddhist residents sustain their worship, customs, and communal institutions."
+msgstr ""
+
+msgctxt "content.buildings.buddhism_religious_district.Name"
+msgid "Buddhist District"
+msgstr ""
+
+msgctxt "content.buildings.buddhism_religious_district.Description"
+msgid "An established Buddhist district with a larger community and enduring religious institutions."
 msgstr ""
 
 msgctxt "content.buildings.fairground.Name"

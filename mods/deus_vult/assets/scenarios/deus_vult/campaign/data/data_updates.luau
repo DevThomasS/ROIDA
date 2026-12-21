@@ -972,6 +972,7 @@ data:extend({
         -- Chain intentionally left out; programmatic building addition below. 
         chain_level = 0,
         required_development = "town",
+        required_resource = "CandymanUpdate", -- TODO: Placeholder for a future mechanic requiring some % of the population to be of a specific religion.
     },
     {
         type = "building_template",
@@ -982,7 +983,8 @@ data:extend({
         modifiers = { land_trade_income = 25, sea_trade_income = 15, population_growth = 1.0 },
         -- Chain intentionally left out; programmatic building addition below. 
         chain_level = 1,
-        required_development = "town",
+        required_development = "city",
+        required_resource = "CandymanUpdate", -- TODO: Placeholder for a future mechanic requiring some % of the population to be of a specific religion.
     },
 })
 
@@ -1062,45 +1064,35 @@ data:extend(infrastructure_buildings)
 local religious_buildings = {}
 
 local function add_religious_buildings(buildings, religion, factions)
-    local temple_buildings = {
-        { suffix = "shrine",       template = "temple_shrine" },
-        { suffix = "temple",       template = "temple" },
-        { suffix = "large_temple", template = "large_temple" },
-        { suffix = "great_temple", template = "great_temple" },
-        { suffix = "grand_temple", template = "grand_temple" },
-    }
+    local temple_templates = { "temple_shrine", "temple", "large_temple", "great_temple", "grand_temple", }
 
-    for _, building in ipairs(temple_buildings) do
-        local id = religion .. "_" .. building.suffix
+    for _, template in ipairs(temple_templates) do
+        local id = religion .. "_" .. template
 
         table.insert(buildings, {
             type = "building",
             id = id,
             text_id = id,
-            template = building.template,
+            template = template,
             factions = factions,
             religion_drift = religion,
-            icon_path = "campaign/cards/buildings/" .. religion .. "_" .. building.template .. ".png",
+            icon_path = "campaign/cards/buildings/" .. id .. ".png",
         })
     end
+    local community_templates = { "religious_ghetto", "religious_district", }
 
-    local community_buildings = {
-        { suffix = "ghetto",   template = "religious_ghetto" },
-        { suffix = "district", template = "religious_district" },
-    }
+    for _, template in ipairs(community_templates) do
+        local id = religion .. "_" .. template
 
-    for _, building in ipairs(community_buildings) do
-        local id = religion .. "_" .. building.suffix
-        
         table.insert(buildings, {
             type = "building",
             id = id,
             text_id = id,
-            template = building.template,
+            template = template,
             factions = exclude_factions(all_factions, factions),
             religion_drift = religion,
-            chain = religion .. "_community",
-            icon_path = "campaign/cards/buildings/" .. religion .. "_" .. building.template .. ".png",
+            chain = religion .. "_religious_community",
+            icon_path = "campaign/cards/buildings/" .. id .. ".png",
         })
     end
 end
@@ -1475,6 +1467,16 @@ data:extend({
 --  15) RESOURCES - campaign/data/resources.luau
 --  no changes.
 -- ==============================================================================================================
+
+data:extend({
+    {
+        type = "resource",
+        id = "CandymanUpdate", -- DO NOT REDEEM! This is a placeholder resource to hide WIP content from the player.
+        map_marker = "#76a075",
+        base_price = 0,
+        visual = "iron",
+    },
+})
 
 -- ==============================================================================================================
 --  16) SCENE - campaign/data/scene.luau
@@ -3570,9 +3572,7 @@ data:extend({
 --  Partial edit; mostly additive.
 -- ==============================================================================================================
 
--- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
--- EDITS:
--- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ==========================              Edits              ==========================
 data.raw.starting_character.rus_iaroslav = nil   -- now leader of Turov
 data.raw.starting_character.rus_yaroslava = nil   -- replaced by rus_gytha
 
@@ -3580,9 +3580,7 @@ data.raw.starting_character.rus_vladimir.territory = "severia"  -- Moved, since 
 data.raw.starting_character.rus_vladimir.age = 47
 data.raw.starting_character.rus_vladimir.spouse = "rus_gytha"
 
--- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
--- ADDITIONS:
--- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- =========================             Additions             =========================
 data:extend({
     {
         type = "starting_character",
