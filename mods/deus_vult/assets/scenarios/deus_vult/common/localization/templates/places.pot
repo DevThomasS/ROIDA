@@ -1763,7 +1763,7 @@ msgid "Lower Daugava"
 msgstr ""
 
 msgctxt "content.places.lower_daugava.City"
-msgid "Riga Port"
+msgid "Riga"
 msgstr ""
 
 msgctxt "content.places.dvina.Name"
@@ -2052,4 +2052,28 @@ msgstr ""
 
 msgctxt "content.places.bahrain.City"
 msgid "Manama"
+msgstr ""
+
+msgctxt "content.places.xinjiang.Name"
+msgid "Xinjiang"
+msgstr ""
+
+msgctxt "content.places.xinjiang.City"
+msgid "Kashgar"
+msgstr ""
+
+msgctxt "content.places.perm.Name"
+msgid "Great Perm"
+msgstr ""
+
+msgctxt "content.places.perm.City"
+msgid "Perm"
+msgstr "Perm"
+
+msgctxt "content.places.rajashan.Name"
+msgid "rajashan"
+msgstr ""
+
+msgctxt "content.places.rajashan.City"
+msgid "Ajayameru"
 msgstr ""

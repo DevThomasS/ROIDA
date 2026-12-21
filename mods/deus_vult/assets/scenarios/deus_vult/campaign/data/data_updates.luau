@@ -904,6 +904,65 @@ data:extend({
         required_resource = "iron",
         armour_upgrade = "mail",
     },
+--     {
+--         type = "building",
+--         id = "alchemy",
+--         text_id = "alchemy",
+--         cost = 3000,
+--         rounds_to_complete = 5,
+--         icon_path = "campaign/cards/buildings/alchemy_alchemy_0.png",
+--         factions = zoroastrianism_factions,
+--         chain = "alchemy",
+--         chain_level = 0,
+--         required_development = "city",
+--         required_resource = "sulfur",
+--         -- TODO: Add fire arrows, greek fire, & naffatun; available at game start
+--     },
+--     {
+--         type = "building",
+--         id = "early_gunpowder",
+--         text_id = "early_gunpowder",
+--         cost = 3000,
+--         rounds_to_complete = 8,
+--         icon_path = "campaign/cards/buildings/alchemy_early_gunpowder_1.png",
+--         factions = all_factions,
+--         chain = "alchemy",
+--         chain_level = 1,
+--         required_development = "city",
+--         required_resource = { "sulfur", "saltpeter" },
+--         required_technology = "early_gunpowder",
+--         -- TODO: Add fire lances
+--     },
+--     {
+--         type = "building",
+--         id = "middle_gunpowder",
+--         text_id = "middle_gunpowder",
+--         cost = 3000,
+--         rounds_to_complete = 12,
+--         icon_path = "campaign/cards/buildings/alchemy_middle_gunpowder_2.png",
+--         factions = all_factions,
+--         chain = "alchemy",
+--         chain_level = 2,
+--         required_development = "city",
+--         required_resource = { "sulfur", "saltpeter" },
+--         required_technology = "middle_gunpowder",
+--         -- TODO: Add first handcannons
+--     },
+--     {
+--         type = "building",
+--         id = "late_gunpowder",
+--         text_id = "late_gunpowder",
+--         cost = 3000,
+--         rounds_to_complete = 18,
+--         icon_path = "campaign/cards/buildings/alchemy_late_gunpowder_3.png",
+--         factions = all_factions,
+--         chain = "alchemy",
+--         chain_level = 3,
+--         required_development = "city",
+--         required_resource = { "sulfur", "saltpeter" },
+--         required_technology = "late_gunpowder",
+--         -- TODO: Add first artillery
+--    },
 -- ==========================           Religion Templates           ==========================
     {
         type = "building_template",
@@ -1786,6 +1845,7 @@ add_starting_armies(starting_armies, "fin", {
 })
 -- ==============              Yugra                ==============
 add_starting_armies(starting_armies, "ygr", {
+    { territory = "perm",               units = { "spearmen_nomadic", "longbowmen_nomadic" } },
     { territory = "mansi",              units = { "spearmen_nomadic", "longbowmen_nomadic" } },
     { territory = "khanty",             units = { "spearmen_nomadic", "longbowmen_nomadic" } },
 })
@@ -1939,12 +1999,14 @@ add_starting_armies(starting_armies, "gzv", {
 -- ==============              Rajputs              ==============
 add_starting_armies(starting_armies, "raj", {
     { territory = "hindustan",          units = { "spearmen_indian", "longbowmen_indian" } },
-    { territory = "maharashtra",        units = { "spearmen_indian", "spearmen_indian" } },
+    { territory = "maharashtra",        units = { "spearmen_indian" } },
     { territory = "malwa",              units = { "spearmen_indian" } },
+    { territory = "rajashan",           units = { "spearmen_indian", "spearmen_indian" } },
 })
 -- ==============              Qarakhanids          ==============
 add_starting_armies(starting_armies, "qrk", {
     { territory = "zhetysu",            units = { "spearmen_altai", "longbowmen_altai" } },
+    { territory = "xinjiang",            units = { "spearmen_altai", "longbowmen_altai" } },
     { territory = "syr_daria",          units = { "spearmen_altai", "spearmen_altai" } },
 })
 
@@ -2925,8 +2987,26 @@ data:extend({
 
 -- ==============================================================================================================
 --  23) TECHNOLOGIES - campaign/data/technologies.luau
---  no changes.
+--  Purely additive. WIP Gunpowder techs. Aim for 0.2 release.
 -- ==============================================================================================================
+
+-- data:extend({
+--     {
+--         type = "technology",
+--         id = "early_gunpowder",
+--         first_round = 30,
+--     },
+--     {
+--         type = "technology",
+--         id = "middle_gunpowder",
+--         first_round = 50,
+--     },
+--     {
+--         type = "technology",
+--         id = "late_gunpowder",
+--         first_round = 80,
+--     },
+-- })
 
 -- ==============================================================================================================
 --  24) TERRITORIES - campaign/data/territories.luau
@@ -3648,8 +3728,18 @@ data:extend({
     },
     {
         type = "territory",
-        id = "khanty",
+        id = "perm",
         color = "#5959eb",
+        population = { nobles = 380, townsfolk = 1050, peasants = 1743 },
+        fertility = "barren",
+        buildings = { { chain = "castle", level = 0 } },
+        plague_stricken = false,
+        religions = { { id = "pagan_baltic", percent = 85 }, { id = "christian_latin", percent = 15 } },
+    },
+    {
+        type = "territory",
+        id = "khanty",
+        color = "#eb5990",
         population = { nobles = 380, townsfolk = 1050, peasants = 1743 },
         fertility = "barren",
         buildings = { { chain = "castle", level = 0 } },
@@ -5317,6 +5407,20 @@ data:extend({
     {
         type = "territory",
         id = "malwa",
+        color = "#e5eb59",
+        population = { nobles = 1200, townsfolk = 3300, peasants = 5500 },
+        fertility = "average",
+        buildings = { { chain = "castle", level = 1 } },
+        plague_stricken = false,
+        religions = {
+            { id = "islam_sunni", percent = 85 },
+            { id = "islam_shia", percent = 10 },
+            { id = "christian_byzantine", percent = 5 },
+        },
+    },
+    {
+        type = "territory",
+        id = "rajashan",
         color = "#eb59ae",
         population = { nobles = 1200, townsfolk = 3300, peasants = 5500 },
         fertility = "average",
@@ -5332,6 +5436,20 @@ data:extend({
         type = "territory",
         id = "zhetysu",
         color = "#7759eb",
+        population = { nobles = 1200, townsfolk = 3300, peasants = 5500 },
+        fertility = "average",
+        buildings = { { chain = "castle", level = 1 } },
+        plague_stricken = false,
+        religions = {
+            { id = "islam_sunni", percent = 85 },
+            { id = "islam_shia", percent = 10 },
+            { id = "christian_byzantine", percent = 5 },
+        },
+    },
+    {
+        type = "territory",
+        id = "xinjiang",
+        color = "#59baeb",
         population = { nobles = 1200, townsfolk = 3300, peasants = 5500 },
         fertility = "average",
         buildings = { { chain = "castle", level = 1 } },
