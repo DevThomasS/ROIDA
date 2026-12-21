@@ -83,6 +83,7 @@ data.raw.faction.zir.culture = "berber"
 data.raw.faction.bsu.culture = "arabic"
 data.raw.faction.fat.culture = "arabic"
 data.raw.faction.vbg.culture = "turkic"
+data.raw.faction.rus.culture = "russian"
 
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 -- ADDITIONS:
@@ -362,7 +363,7 @@ data:extend({
         start_territories = { "ilmen", "peipus", "zavolochye", "torzhok" },
         capital = "ilmen",
         starting_money = 5000,
-        culture = "slavic",
+        culture = "russian",
         religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
@@ -390,7 +391,7 @@ data:extend({
         start_territories = { "pripyat", "polesia", "volhynia" },
         capital = "pripyat",
         starting_money = 5000,
-        culture = "slavic",
+        culture = "russian",
         religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
@@ -418,7 +419,7 @@ data:extend({
         start_territories = { "meshchera", "zalesye", "novosil" },
         capital = "meshchera",
         starting_money = 5000,
-        culture = "slavic",
+        culture = "russian",
         religion = "christian_byzantine",
         charge_horn_sounds = {
             "battle/audio/horns/charge_horn_2_1.wav",
