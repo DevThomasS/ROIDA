@@ -389,3 +389,11 @@ msgstr "Georgien"
 msgctxt "content.factions.grg.Description"
 msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
 msgstr "Unter der Krone der Bagrationiden hat Georgien das seljukische Joch abgeworfen und steht als die führende christliche Macht im Kaukasus. Ihr König befehligt eine reformierte Armee und die Loyalität der kumanischen Reiterfürsten, und ihre Händler und Mönche tragen georgischen Einfluss vom Schwarzen Meer bis zur Seidenstraße. Eine goldene Ära der Literatur, des Rechts und der Waffen hat begonnen."   
+
+msgctxt "content.factions.amh.Name"
+msgid "Almohads"
+msgstr ""
+
+msgctxt "content.factions.amh.Description"
+msgid "Born among the Berber tribes of the High Atlas, the Almohads are a religious reform movement that challenges the authority of the Almoravid dynasty. Inspired by the teachings of Ibn Tumart, their Mahdist leader, they preach the absolute unity of God and demand a return to what they regard as the pure foundations of Islam. Their followers are bound by fierce conviction and tribal loyalty, and their ambitions reach far beyond the mountain strongholds of Morocco. A new power is gathering in the Maghreb, one that may soon reshape the fate of North Africa and al-Andalus."
+msgstr "Unter den Berberstämmen des Hohen Atlas entstanden, sind die Almohaden eine religiöse Reformbewegung, die die Herrschaft der Dynastie der Almoraviden herausfordert. Inspiriert von den Lehren Ibn Tumarts, ihres Mahdi-Führers, predigen sie die absolute Einheit Gottes und fordern eine Rückkehr zu den ihrer Ansicht nach reinen Grundlagen des Islam. Ihre Anhänger eint ein unerschütterlicher Glaube und Stammesloyalität, und ihre Ambitionen reichen weit über die Bergfestungen Marokkos hinaus. Im Maghreb erhebt sich eine neue Macht, die schon bald das Schicksal Nordafrikas und al-Andalus' verändern könnte."

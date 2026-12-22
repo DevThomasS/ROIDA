@@ -2077,3 +2077,11 @@ msgstr "Раджашан"
 msgctxt "content.places.rajashan.City"
 msgid "Ajayameru"
 msgstr "Аджаямеру"
+
+msgctxt "content.places.tinmal.Name"
+msgid "Tinmal"
+msgstr "Тинмаль"
+
+msgctxt "content.places.tinmal.City"
+msgid "Tinmal"
+msgstr "Тинмаль"

@@ -254,14 +254,6 @@ msgctxt "content.buildings.christian_byzantine_patriarchal_cathedral.Description
 msgid "A major cathedral and seat of senior clergy."
 msgstr "Главный собор и кафедра высшего духовенства."
 
-msgctxt "content.buildings.christian_byzantine_chapel.Name"
-msgid "Byzantine Chapel"
-msgstr "Православная часовня"
-
-msgctxt "content.buildings.christian_byzantine_chapel.Description"
-msgid "A small place of worship serving the local community."
-msgstr "Небольшой храм, где собирается местная община."
-
 msgctxt "content.buildings.christian_oriental_church.Name"
 msgid "Oriental Church"
 msgstr "Ориентальная церковь"
@@ -413,22 +405,6 @@ msgstr "Ибадитская Главная мечеть"
 msgctxt "content.buildings.ibadi_grand_mosque.Description"
 msgid "A prominent center of worship and religious learning."
 msgstr "Важный центр богослужения и религиозного образования."
-
-msgctxt "content.buildings.pagan_baltic_shrine.Name"
-msgid "Pagan Baltic Shrine"
-msgstr "Святилище балтийских язычников"
-
-msgctxt "content.buildings.pagan_baltic_shrine.Description"
-msgid "A local site for worship and communal rites."
-msgstr "Местное святилище для поклонения и общих обрядов."
-
-msgctxt "content.buildings.pagan_baltic_sacred_grove.Name"
-msgid "Pagan Baltic Sacred Grove"
-msgstr "Священная роща балтийских язычников"
-
-msgctxt "content.buildings.pagan_baltic_sacred_grove.Description"
-msgid "A larger sacred site where neighboring communities gather."
-msgstr "Крупное святилище, где собираются жители соседних общин."
 
 msgctxt "content.buildings.pagan_baltic_shrine.Name"
 msgid "Pagan Baltic Shrine"

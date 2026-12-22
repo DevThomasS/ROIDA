@@ -389,3 +389,11 @@ msgstr "Грузия"
 msgctxt "content.factions.grg.Description"
 msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
 msgstr "Под короной Багратионов Грузия сбросила сельджукское иго и стала доминирующей христианской державой Кавказа. Её король командует реформированной армией и верностью куманских конных князей, а её торговцы и монахи несут грузинское влияние от Чёрного моря до Шёлкового пути. Началась золотая эпоха словесности, права и оружия."
+
+msgctxt "content.factions.amh.Name"
+msgid "Almohads"
+msgstr "Альмохады"
+
+msgctxt "content.factions.amh.Description"
+msgid "Born among the Berber tribes of the High Atlas, the Almohads are a religious reform movement that challenges the authority of the Almoravid dynasty. Inspired by the teachings of Ibn Tumart, their Mahdist leader, they preach the absolute unity of God and demand a return to what they regard as the pure foundations of Islam. Their followers are bound by fierce conviction and tribal loyalty, and their ambitions reach far beyond the mountain strongholds of Morocco. A new power is gathering in the Maghreb, one that may soon reshape the fate of North Africa and al-Andalus."
+msgstr "Возникнув среди берберских племён Высокого Атласа, альмохады представляют собой религиозное реформаторское движение, бросившее вызов власти династии Альморавидов. Вдохновлённые учением Ибн Тумарта, своего лидера-махди, они проповедуют абсолютное единство Бога и требуют возвращения к тому, что считают чистыми основами ислама. Их последователей объединяют пламенная вера и племенная преданность, а их амбиции простираются далеко за пределы горных оплотов Марокко. В Магрибе набирает силу новая держава, которой вскоре, возможно, суждено изменить судьбу Северной Африки и аль-Андалуса."

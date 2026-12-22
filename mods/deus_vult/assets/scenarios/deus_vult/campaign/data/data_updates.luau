@@ -1152,6 +1152,7 @@ local function add_religious_buildings(buildings, religion, factions)
             religion_drift = religion,
             chain = religion .. "_religious_community",
             icon_path = "campaign/cards/buildings/" .. id .. ".png",
+            required_resource = religion .. "_resource",
         })
     end
 end
@@ -1524,14 +1525,105 @@ data:extend({
 
 -- ==============================================================================================================
 --  15) RESOURCES - campaign/data/resources.luau
---  no changes.
+--  Added invisible resources for religious communities.
 -- ==============================================================================================================
 
 data:extend({
     {
         type = "resource",
-        id = "CandymanUpdate", -- DO NOT REDEEM! This is a placeholder resource to hide WIP content from the player.
-        map_marker = "#76a075",
+        id = "christian_latin_resource",
+        map_marker = "#d3d200",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "christian_byzantine_resource",
+        map_marker = "#9f00ff",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "christian_oriental_resource",
+        map_marker = "#ff0054",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "islam_sunni_resource",
+        map_marker = "#00ff02",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "islam_shia_resource",
+        map_marker = "#70bd00",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "islam_ibadi_resource",
+        map_marker = "#4dff7e",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "islam_almohad_resource",
+        map_marker = "#b7ff00",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "pagan_baltic_resource",
+        map_marker = "#3a737d",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "pagan_african_resource",
+        map_marker = "#007589",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "pagan_tengri_resource",
+        map_marker = "#8ceeff",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "judaism_resource",
+        map_marker = "#2b2bbd",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "zoroastrianism_resource",
+        map_marker = "#553c3c",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "hinduism_resource",
+        map_marker = "#ac5252",
+        base_price = 0,
+        visual = "iron",
+    },
+    {
+        type = "resource",
+        id = "buddhism_resource",
+        map_marker = "#daa4a4",
         base_price = 0,
         visual = "iron",
     },
@@ -1780,19 +1872,24 @@ add_starting_armies(starting_armies, "rum", {
     { territory = "cappadocia",         units = { "spearmen_turkic" } },
     { territory = "lycaonia",           units = { "longbowmen_turkic", "spearmen_turkic" } },
 })
--- ==============              Almohads             ==============
+-- ==============              Almoravids             ==============
 add_starting_armies(starting_armies, "alm", {
     { territory = "andarax",            units = { "spearmen_berber" } },
     { territory = "lower_guadiana",     units = { "spearmen_berber" } },
     { territory = "estremadura",        units = { "spearmen_berber" } },
     { territory = "balearics",          units = { "spearmen_berber" } },
-    { territory = "chelif",             units = { "spearmen_berber" } },
     { territory = "baetica",            units = { "spearmen_berber" } },
     { territory = "lower_guadalquivir", units = { "spearmen_berber" } },
     { territory = "elvira",             units = { "spearmen_berber" } },
     { territory = "morocco",            units = { "spearmen_berber" } },
     { territory = "maghreb",            units = { "spearmen_berber" } },
     { territory = "tingitana",          units = { "spearmen_berber" } },
+})
+-- ==============              Almohads             ==============
+add_starting_armies(starting_armies, "amh", {
+    { territory = "tinmal",             units = { "spearmen_berber", "halberdiers_berber", "longbowmen_berber" } },
+    { territory = "central_maghreb",    units = { "spearmen_berber" } },
+    { territory = "chelif",             units = { "spearmen_berber" } },
 })
 -- ==============              Hammadids            ==============
 add_starting_armies(starting_armies, "ham", {
@@ -6028,6 +6125,21 @@ data:extend({
             { id = "pagan_baltic", percent = 55 },
             { id = "islam_sunni", percent = 40 },
             { id = "christian_byzantine", percent = 5 },
+        },
+    },
+    {
+        type = "territory",
+        id = "tinmal",
+        color = "#a05394",
+        population = { nobles = 360, townsfolk = 1000, peasants = 1662 },
+        fertility = "average",
+        buildings = { { chain = "castle", level = 0 } },
+        plague_stricken = false,
+        religions = {
+            { id = "islam_almohad", percent = 50 },
+            { id = "islam_sunni", percent = 30 },
+            { id = "christian_byzantine", percent = 15 },
+            { id = "pagan_african", percent = 5 },
         },
     },
 })

@@ -17,23 +17,9 @@ trace.json
 .vs/
 
 # Unmoddable assets
-assets/assets.egapkg
-assets/shaders.egspkg
-assets/scenarios/grand_campaign/
+assets/
 mods/README.txt
 EULA.txt
 licenses.txt
 RuleOfIronDarkAge.exe
 steam_api64.dll
-assets/core/battle
-assets/core/campaign
-assets/core/common
-assets/core/main_menu/ui
-assets/core/main_menu/localization/de/main_menu.po
-assets/core/main_menu/localization/de/scenarios.po
-assets/core/main_menu/localization/fr/main_menu.po
-assets/core/main_menu/localization/fr/scenarios.po
-assets/core/main_menu/localization/ru/main_menu.po
-assets/core/main_menu/localization/ru/scenarios.po
-assets/core/main_menu/localization/templates/main_menu.pot
-assets/core/main_menu/localization/templates/scenarios.pot

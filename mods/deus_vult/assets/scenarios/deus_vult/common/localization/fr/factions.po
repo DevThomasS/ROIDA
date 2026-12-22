@@ -389,3 +389,11 @@ msgstr "Géorgie"
 msgctxt "content.factions.grg.Description"
 msgid "Under the Bagrationi crown, Georgia has shed the Seljuk yoke and stands as the dominant Christian power in the Caucasus. Its king commands a reformed army and the loyalty of the Cuman horse-lords, and its merchants and monks carry Georgian influence from the Black Sea to the Silk Road. A golden age of letters, law, and arms has begun."
 msgstr "Sous la couronne des Bagrationides, la Géorgie a secoué le joug seldjoukide et se dresse comme la puissance chrétienne dominante du Caucase. Son roi commande une armée réformée et la loyauté des seigneurs cavaliers kumanes, et ses marchands et moines portent l'influence géorgienne de la mer Noire jusqu'à la Route de la Soie. Un âge d'or des lettres, du droit et des armes a commencé."
+
+msgctxt "content.factions.amh.Name"
+msgid "Almohads"
+msgstr "Almohades"
+
+msgctxt "content.factions.amh.Description"
+msgid "Born among the Berber tribes of the High Atlas, the Almohads are a religious reform movement that challenges the authority of the Almoravid dynasty. Inspired by the teachings of Ibn Tumart, their Mahdist leader, they preach the absolute unity of God and demand a return to what they regard as the pure foundations of Islam. Their followers are bound by fierce conviction and tribal loyalty, and their ambitions reach far beyond the mountain strongholds of Morocco. A new power is gathering in the Maghreb, one that may soon reshape the fate of North Africa and al-Andalus."
+msgstr "Né au sein des tribus berbères du Haut Atlas, le mouvement almohade est un courant de réforme religieuse qui conteste l'autorité de la dynastie almoravide. Inspirés par les enseignements d'Ibn Toumert, leur chef mahdi, ses adeptes prêchent l'unicité absolue de Dieu et exigent un retour à ce qu'ils considèrent comme les fondements purs de l'islam. Ils sont unis par une foi ardente et une loyauté tribale, tandis que leurs ambitions dépassent largement les bastions montagneux du Maroc. Une nouvelle puissance s'affirme au Maghreb, qui pourrait bientôt bouleverser le destin de l'Afrique du Nord et d'al-Andalus."
