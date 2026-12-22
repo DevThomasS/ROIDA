@@ -27,6 +27,9 @@ Feel free to use anything in this mod for works of your own. A mention in your o
 >- General UI mods, such as *Realm Reforms*, *Diplomacy Relook, Centered Battle UI*, Music Mods, & *City Overlay Relook*
 ## Known Issues
 ---
+> [!warning] Localization seems to be broken:  
+> - Changing to any language other than English will cause the game to be unable to launch from Steam. You can fix this by editing the language in:
+	- "..\AppData\Roaming\EisengeistStudio\studio.eisengeist.roi.darkage\settings.json"
 Check out the repo: https://github.com/DevThomasS/ROIDA/issues.
 
 ## Mod-Specific Mechanics
