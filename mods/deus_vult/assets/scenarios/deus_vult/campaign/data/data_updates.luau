@@ -1500,13 +1500,13 @@ data:extend({
     {
         type = "religion",
         id = "judaism",
-        religious_leader_can_marry = false,
+        religious_leader_can_marry = true,
         religious_leader_uses_oldest_male_succession = false,
     },
     {
         type = "religion",
         id = "zoroastrianism",
-        religious_leader_can_marry = false,
+        religious_leader_can_marry = true,
         religious_leader_uses_oldest_male_succession = false,
     },
     {
@@ -1528,104 +1528,124 @@ data:extend({
 --  Added invisible resources for religious communities.
 -- ==============================================================================================================
 
+local dir = "campaign/objects/invisible/"
+
+local function material(albedo)
+    return {
+        albedo = dir .. albedo,
+        normal = dir .. "invisible_normal.ktx2",
+        metallic_roughness = dir .. "invisible_mr.ktx2",
+        color = "rgb(255, 255, 255)",
+    }
+end
+data.settings.campaign_scene.objects.resources.invisible = {
+    mesh = dir .. "invisible.glb",
+    lod_meshes = {},
+    lod_distances = {},
+    material = material("invisible_albedo.ktx2"),
+    winter_material = material("invisible_winter_albedo.ktx2"),
+    scale = 0.001, -- to make it invisible
+    y_offset = -10.0,
+}
+
 data:extend({
     {
         type = "resource",
         id = "christian_latin_resource",
         map_marker = "#d3d200",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "christian_byzantine_resource",
         map_marker = "#9f00ff",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "christian_oriental_resource",
         map_marker = "#ff0054",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "islam_sunni_resource",
         map_marker = "#00ff02",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "islam_shia_resource",
         map_marker = "#70bd00",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "islam_ibadi_resource",
         map_marker = "#4dff7e",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "islam_almohad_resource",
         map_marker = "#b7ff00",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "pagan_baltic_resource",
         map_marker = "#3a737d",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "pagan_african_resource",
         map_marker = "#007589",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "pagan_tengri_resource",
         map_marker = "#8ceeff",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "judaism_resource",
         map_marker = "#2b2bbd",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "zoroastrianism_resource",
         map_marker = "#553c3c",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "hinduism_resource",
         map_marker = "#ac5252",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
     {
         type = "resource",
         id = "buddhism_resource",
         map_marker = "#daa4a4",
         base_price = 0,
-        visual = "iron",
+        visual = "invisible", -- Bandaid fix for no "require_religion x.x" building parameter
     },
 })
 
